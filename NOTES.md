@@ -9,9 +9,10 @@ ROM: 256 KB, MBC1, no RAM. Header/global checksums valid.
 - code->glyph index table: ROM 0x26AF (1 byte per code). Glyph addr = bank15:0x7529 + 16*idx.
 - Message = sequence of: [0x80+len][chars][terminator]  (terminator 01=newline, 0C=page wait,
   0D=end, other <0x10 rare), plus tags: 10 aa bb 11 (speaker/portrait), 12 xx.
-- Decompressed into ring buffer at RAM $DD00 (128 bytes) by LZSS routine at 0x1A63..0x1B9F.
-- LZSS: flag byte, bit=1 literal, bit=0 -> 2 bytes: pos=b0|((b1>>4)<<8), len=(b1&0xF)+3;
-  4096-byte ring at $C800, write pointer starts at 4078.
+- Decompressed output window at RAM $DD00 (128 bytes => HARD LIMIT: message <= 128 bytes, tested) by LZSS routine at 0x1A63..0x1B9F.
+- LZSS (Okumura style): flag byte LSB first, bit=1 literal, bit=0 -> 2 bytes: pos=b0|((b1>>4)<<8),
+  len=(b1&0xF)+3. Ring buffer is 2048 bytes at $C800-CFFF, PRE-FILLED WITH 0x20, write pointer starts
+  at 2030. (v1 of the tools wrongly used 4096/zero-fill and mis-decoded ~14 bytes per stream.)
 - Stream = [S: table size in bytes][S/2 LE words = cumulative decompressed offsets][LZSS data].
 - Master stream index: 37 entries x (bank, addrLo, addrHi) at file offset 0x1C613.
 - 37 streams, 1565 messages, 57,008 decompressed bytes. Banks 1,2,4,5,7,8,9.
@@ -32,3 +33,11 @@ ROM: 256 KB, MBC1, no RAM. Header/global checksums valid.
 experiments/ holds the one-off tracing scripts used to find the glyph loader (0x0341),
 glyph queue builder (0x05E0-0x06D0), print-char routine (0x214F) and LZSS decoder (0x1A63).
 They expect the ROM as ./conan.gb and are kept as worked examples of the hook/trace workflow.
+
+## Verified facts (in-game tests)
+- Max line 12 glyphs, 3 lines per page, message <= 128 bytes (129 breaks: blank page, skips message).
+- Streams can be relocated: ROM expanded to 512KB (hdr 0x148=04), streams in banks 16+, table at 0x1C613 repointed.
+- Identity rebuild (all 37 streams recompressed with romtool.lzss_encode + relocated): 30/30 screens identical.
+- Control codes seen: 0F xx, 16 xx, 12 xx, 13 xx, 10 aa bb 11 (tag), inline 07 (variable?). Preserved verbatim.
+## New files
+- romtool.py: lzss_encode (matches game ratio 99.9%), build_stream, build_rom (pack+repoint+checksums)
