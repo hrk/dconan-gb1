@@ -19,6 +19,16 @@ ROM: 256 KB, MBC1, no RAM. Header/global checksums valid.
 
 ## Tools (python3, no deps beyond stdlib; PyBoy only used for cross-checking)
 - sm83.py  : tracing emulator (bit-exact VRAM vs PyBoy at 900 frames), hooks + VRAM/WRAM write logs
-- dis.py   : SM83 disassembler  (python3 dis.py rom bank addr len)
+- gbdis.py : SM83 disassembler  (python3 gbdis.py rom bank addr len)
 - lzss.py  : decoder matching the game's routine
 - script_io.py : stream loader, tokenizer (lossless), text <-> bytes
+
+## Usage
+    export CONAN_ROM=/path/to/original.gb      # default: ./conan.gb
+    python3 sm83.py rom.gb 300                  # run 300 frames headless (timing check)
+    python3 gbdis.py rom.gb 0 0x1A63 0x80         # disassemble bank 0 @1A63, 0x80 bytes
+    python3 chain.py                            # discover/validate script streams
+    python3 -c "from script_io import *; print(stream_entries())"
+experiments/ holds the one-off tracing scripts used to find the glyph loader (0x0341),
+glyph queue builder (0x05E0-0x06D0), print-char routine (0x214F) and LZSS decoder (0x1A63).
+They expect the ROM as ./conan.gb and are kept as worked examples of the hook/trace workflow.
