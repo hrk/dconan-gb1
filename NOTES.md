@@ -41,3 +41,12 @@ They expect the ROM as ./conan.gb and are kept as worked examples of the hook/tr
 - Control codes seen: 0F xx, 16 xx, 12 xx, 13 xx, 10 aa bb 11 (tag), inline 07 (variable?). Preserved verbatim.
 ## New files
 - romtool.py: lzss_encode (matches game ratio 99.9%), build_stream, build_rom (pack+repoint+checksums)
+
+## Translation workflow (v3)
+- translation/sNN.txt : one editable file per stream ('# JP |' comments + English lines; see translate_tool.py docstring)
+- python3 build_patch.py translation conan_en.gb conan_en.ips  -> validates (12 glyphs/line, 3 lines/page, 128 B/msg),
+  recompresses, relocates streams to banks 16+, applies the English font, fixes checksums, writes ROM + IPS.
+- Untranslated (TODO) messages keep original JP bytes (they will look garbled once the English font is applied).
+- fonttool.py: glyph art (ASCII) for a-z and punctuation; overwrites unused hiragana glyph slots 0x34-0x58.
+- tl_write.py + tl_s00.py: example of writing a stream's translation from a Python dict.
+- Codes DB/DC = ( ) (thought-bubble brackets) -- fixed in chartab.py.

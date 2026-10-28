@@ -41,14 +41,13 @@ def detokenize(tokens):
         else: o.append(k[1])
     return bytes(o)
 def chars_to_str(b):
-    return ''.join(CH.get(c,'{%02X}'%c) if c!=0xdc else '「」' for c in b)
+    return ''.join(CH.get(c,'{%02X}'%c) for c in b)
 def str_to_chars(s):
     out=bytearray();i=0
     while i<len(s):
         if s[i]=='{':
             j=s.index('}',i); out.append(int(s[i+1:j],16)); i=j+1
         else:
-            if s[i] in ('「','」'): out.append(0xdc); i+= 1; continue
             out.append(REV[s[i]]); i+=1
     return bytes(out)
 def tokens_to_text(tokens):

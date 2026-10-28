@@ -1,0 +1,542 @@
+# STREAM 00  (bank 4 @4000)  -- 45 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S00.M000 ---
+# JP | おっちゃんと オレの
+# JP | もとに 1つうの
+# JP | しょうたいじょうが きた
+# JP | {PAGE}
+# JP | あたらしく オープンする
+# JP | わだいの ゆうえんち
+# JP | そこの オーナーからだ
+Uncle and I
+received an
+invitation
+{PAGE}
+The owner of
+the hot new
+park sent it
+
+--- S00.M001 ---
+# JP | あなたがたの かつやくは
+# JP | いつも しんぶんや
+# JP | テレビで みています
+# JP | {PAGE}
+# JP | つきましては ぜひ
+# JP | あなたがたを
+# JP | しょうたい したいのです
+We see your
+work in the
+news and TV.
+{PAGE}
+So we'd like
+to invite
+all of you.
+
+--- S00.M002 ---
+# JP | みなさまで どうぞ
+# JP | いらしてください
+# JP | おまち しています
+# JP | {PAGE}
+# JP | {T:00,00}
+# JP | そんな ないようの
+# JP | しょうたいじょう だった
+Please come,
+all of you.
+Awaiting you
+{PAGE}
+{T:00,00}
+That's what
+the letter
+said.
+
+--- S00.M003 ---
+# JP | オレたち だけじゃなく
+# JP | あゆみたちも おなじ
+# JP | ものを もらったらしい
+# JP | {PAGE}
+# JP | {T:04,02}
+# JP | おもしろそうだね
+# JP | コナンくん
+Not only us,
+the kids got
+one as well.
+{PAGE}
+{T:04,02}
+Sounds fun,
+Conan!
+
+--- S00.M004 ---
+# JP | {T:03,02}
+# JP | オレたちも ゆうめいに
+# JP | なった もんだな
+# JP | {PAGE}
+# JP | {T:05,02}
+# JP | たのしみ ですね
+# JP | かしきりで
+# JP | あそべるなんて
+{T:03,02}
+We've become
+famous, huh?
+{PAGE}
+{T:05,02}
+So exciting!
+Our own park
+to play in!
+
+--- S00.M005 ---
+# JP | {T:00,00}
+# JP | じつは オレも
+# JP | たのしみだ
+# JP | {PAGE}
+# JP | なにか とてつもない
+# JP | じけんが おこりそうな
+# JP | きが する
+# JP | {PAGE}
+# JP | みんなで やくそくして
+# JP | つぎの にちようびに
+# JP | でかけることに なった
+{T:00,00}
+Honestly,
+so am I.
+{PAGE}
+I sense some
+huge case is
+coming...
+{PAGE}
+We promised
+to go next
+Sunday.
+
+--- S00.M006 ---
+# JP | ようこそ みなさん
+# JP | わたしが オーナーの
+# JP | のぶはら げんじです
+# JP | {PAGE}
+# JP | {T:07,00}
+# JP | じつは みなさんに
+# JP | おねがいしたい ことが
+# JP | あるんです
+Welcome all!
+I'm Genji
+Nobuhara.
+{PAGE}
+{T:07,00}
+Actually, I
+have a favor
+to ask you.
+
+--- S00.M007 ---
+# JP | どうやら わたしは
+# JP | いのちを ねらわれて
+# JP | いるようなのです
+# JP | {PAGE}
+# JP | そこで めいたんていの
+# JP | あなたたちに
+# JP | たすけて いただきたい
+Apparently,
+my life is
+in danger.
+{PAGE}
+So I'd like
+your help,
+detectives.
+
+--- S00.M008 ---
+# JP | どうか よろしく
+# JP | おねがい いたします
+# JP | {R:0D}
+I'm begging
+you, please.
+{R:0D}
+
+--- S00.M009 ---
+# JP | {T:07,02}
+# JP | ハッハッハ
+# JP | そんなこと ないですよ
+# JP | みなさん
+# JP | {PAGE}
+# JP | せっかく ゆうえんちに
+# JP | きたのですから
+# JP | あそんでいって ください
+{T:07,02}
+Ha ha ha!
+Don't worry,
+everyone!
+{PAGE}
+Since you're
+at the park,
+do have fun!
+
+--- S00.M010 ---
+# JP | {T:07,00}
+# JP | そのまえに ほかのひとも
+# JP | あなたたちに
+# JP | あいたがって いたんです
+# JP | {PAGE}
+# JP | {T:07,02}
+# JP | みんなにも ひとこと
+# JP | こえを かけてやって
+# JP | ください
+{T:07,00}
+First, some
+others want
+to meet you.
+{PAGE}
+{T:07,02}
+Please say a
+word to each
+of them.
+
+--- S00.M011 ---
+# JP | わたしは せいびしの
+# JP | しらいし みずほって
+# JP | いいます
+# JP | {PAGE}
+# JP | きょうは みなさんに
+# JP | あえるのを
+# JP | たのしみに していました
+I'm Mizuho
+Shiraishi, a
+mechanic.
+{PAGE}
+I was eager
+to meet you
+all today.
+
+--- S00.M012 ---
+# JP | ・・・はじめまして
+# JP | {PAGE}
+# JP | せいびしの
+# JP | ほりぐち けんです
+...Nice to
+meet you.
+{PAGE}
+I'm Ken
+Horiguchi,
+a mechanic.
+
+--- S00.M013 ---
+# JP | はじめまして
+# JP | いつも しんぶんで
+# JP | はいけん しています
+# JP | {PAGE}
+# JP | ちちに たのんで
+# JP | つれてきて もらいました
+# JP | のぶはら まことです
+Nice to meet
+you! I read
+of you often
+{PAGE}
+Dad brought
+me along.
+{PAGE}
+I'm Makoto
+Nobuhara.
+
+--- S00.M014 ---
+# JP | はじめまして
+# JP | めいたんていの みなさん
+# JP | {PAGE}
+# JP | せっけいしの
+# JP | ふじもと たえこです
+Nice to meet
+you, famous
+detectives.
+{PAGE}
+I'm Taeko
+Fujimoto,
+a designer.
+
+--- S00.M015 ---
+# JP | やあ はじめまして
+# JP | あなたたちに あえるのが
+# JP | たのしみ でしたよ
+# JP | {PAGE}
+# JP | ゆうえんち せっけいの
+# JP | そうせきにんしゃ
+# JP | おおくぼ えいじです
+Well, hello!
+I've waited
+to meet you!
+{PAGE}
+Eiji Okubo,
+the park's
+lead planner
+
+--- S00.M016 ---
+# JP | うれしい ほんものの
+# JP | たんていさんに
+# JP | あえる なんて
+# JP | {PAGE}
+# JP | どうしても あいたくて
+# JP | パパに たのんだの
+# JP | のぶはら みどりです
+Yay! Real
+detectives!
+I'm so happy
+{PAGE}
+I begged Dad
+to bring me!
+{PAGE}
+I'm Midori
+Nobuhara!
+
+--- S00.M017 ---
+# JP | はじめまして
+# JP | ひしょを しております
+# JP | たむら やすおです
+# JP | {PAGE}
+# JP | きょうは たのしんで
+# JP | いって くださいね
+Hello! I'm
+Yasuo Tamura
+secretary.
+{PAGE}
+Please enjoy
+yourselves!
+
+--- S00.M018 ---
+# JP | みんな あなたたちに
+# JP | あいたかったんですよ
+# JP | あいさつを どうぞ
+All of them
+wanted to
+meet you.
+{PAGE}
+Go ahead and
+say hello.
+
+--- S00.M019 ---
+# JP | それでは わたしが
+# JP | みなさんを
+# JP | あんない しましょう
+# JP | {PAGE}
+# JP | どこでも きょうみのある
+# JP | アトラクションに
+# JP | はいって ください
+Now, let me
+show you
+around.
+{PAGE}
+Feel free to
+try any ride
+you like.
+
+--- S00.M020 ---
+# JP | だめよ コナンくん
+# JP | みんなに ちゃんと
+# JP | あいさつ しなさい
+Conan, no!
+Say hello to
+everyone!
+
+--- S00.M021 ---
+# JP | なにを してるんです
+# JP | さあ どこでも
+# JP | ごあんない しますよ
+What's this?
+Come, I'll
+guide you!
+
+--- S00.M022 ---
+# JP | まさか おかえりに
+# JP | なるなんて
+# JP | いいませんよね・・・
+You're not
+leaving now,
+are you...?
+
+--- S00.M023 ---
+# JP | ここは
+# JP | ホラーハウス です
+# JP | {R:0D}
+This is the
+Horror House
+{R:0D}
+
+--- S00.M024 ---
+# JP | ここは
+# JP | きょだいめいろ です
+This is the
+Giant Maze
+
+--- S00.M025 ---
+# JP | ここは
+# JP | コースターのりば です
+# JP | {R:0D}
+This is the
+Coaster Ride
+{R:0D}
+
+--- S00.M026 ---
+# JP | そっちは
+# JP | でぐち ですよ
+That way is
+the exit.
+
+--- S00.M027 ---
+# JP | ここには むかし
+# JP | ぼちが ありましてね
+# JP | {PAGE}
+# JP | わだいづくりの ため
+# JP | わざわざ ホラーハウスに
+# JP | したんですよ
+A graveyard
+once stood
+here.
+{PAGE}
+We made it a
+Horror House
+for the buzz
+
+--- S00.M028 ---
+# JP | なにを してるんです？
+# JP | さあ いきましょう
+What are you
+doing? Come
+along!
+
+--- S00.M029 ---
+# JP | あっ いけない！
+# JP | きょうの ゴルフを
+# JP | キャンセル しそこねた！
+Oh no!
+I forgot to
+cancel golf!
+
+--- S00.M030 ---
+# JP | なんだと！？ たむら！！
+# JP | だいぶ まえに
+# JP | いいつけた はずだぞ！！
+What?!
+Tamura!!
+{PAGE}
+I told you
+long ago!!
+
+--- S00.M031 ---
+# JP | まったく おまえと
+# JP | きたら・・・
+# JP | くど くど くど・・・
+Honestly,
+you...
+Nag, nag...
+
+--- S00.M032 ---
+# JP | ながく なりそうだな
+# JP | おい コナン
+# JP | さきに すすむぞ
+Looks like a
+long one...
+Hey Conan,
+{PAGE}
+let's go on
+ahead.
+
+--- S00.M033 ---
+# JP | も もうしわけ
+# JP | ありません・・・
+I-I'm so
+sorry...
+
+--- S00.M034 ---
+# JP | なんだったんだ？
+# JP | いまのは・・・
+# JP | まあ いいか
+What was
+that about?
+Oh well.
+
+--- S00.M035 ---
+# JP | なんだ・・・
+# JP | あそばせて くれるんじゃ
+# JP | なかったんですね
+Huh...
+I thought we
+could play.
+
+--- S00.M036 ---
+# JP | ちぇっ
+# JP | つまんねーの
+Aw man,
+so boring!
+
+--- S00.M037 ---
+# JP | せっかく たのしみに
+# JP | してたのに・・・
+# JP | ざんねんだね コナンくん
+I'd been so
+excited...
+{PAGE}
+Too bad,
+Conan!
+
+--- S00.M038 ---
+# JP | はは・・・ そうだね
+# JP | （おめーらと いっしょに
+# JP |  してほしく ねーよ）
+Heh... yeah.
+(Don't count
+me in, guys)
+
+--- S00.M039 ---
+# JP | {T:12,00}
+# JP | {C:00}
+# JP | おい そこの おまえ！
+# JP | オレの まねをしろ！
+{T:12,00}
+{C:00}
+Hey, you!
+Do as I do!
+
+--- S00.M040 ---
+# JP | {T:12,00}
+# JP | {C:00}
+# JP | よお！
+# JP | また あったな！
+{T:12,00}
+{C:00}
+Yo! We meet
+again!
+
+--- S00.M041 ---
+# JP | かがみに うつるときの
+# JP | ようりょうで
+# JP | まねを しろよ！
+Copy me like
+a reflection
+in a mirror!
+
+--- S00.M042 ---
+# JP | {C:00}
+# JP | へえ・・・
+# JP | なかなか やるじゃん
+# JP | なら つぎは どうかな？
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{C:00}
+Heh...
+Not bad!
+How's this?
+{PAGE}
+{R:13}
+{R:00}
+
+--- S00.M043 ---
+# JP | そっちは
+# JP | きょだいめいろ の
+# JP | でぐち ですよ
+That way is
+the Giant
+Maze exit.
+
+--- S00.M044 ---
+# JP | そっちは
+# JP | ホラーハウス の
+# JP | でぐち ですよ
+That way is
+the Horror
+House exit.

@@ -54,7 +54,7 @@ def fix_header(R):
     R[0x14E]=g>>8; R[0x14F]=g&0xFF
 def build_rom(orig, streams, table_off=0x1c613, first_bank=16, nbanks_total=32):
     """streams: list of list[bytes] (messages). Packs into banks first_bank.. and repoints table."""
-    R=bytearray(orig); R+=bytearray([0xFF])*(nbanks_total*0x4000-len(R))
+    R=bytearray(orig); R+=bytearray(nbanks_total*0x4000-len(R))   # zero pad (IPS-friendly)
     codes={0x02:0x00,0x04:0x01,0x08:0x02,0x10:0x03,0x20:0x04,0x40:0x05}  # banks->0x148
     R[0x148]={2:0,4:1,8:2,16:3,32:4,64:5}[nbanks_total]
     bank=first_bank; off=0; placed=[]
