@@ -50,3 +50,10 @@ They expect the ROM as ./conan.gb and are kept as worked examples of the hook/tr
 - fonttool.py: glyph art (ASCII) for a-z and punctuation; overwrites unused hiragana glyph slots 0x34-0x58.
 - tl_write.py + tl_s00.py: example of writing a stream's translation from a Python dict.
 - Codes DB/DC = ( ) (thought-bubble brackets) -- fixed in chartab.py.
+
+## Line terminators with meaning (found while translating)
+- <08> as a line terminator = insert a character NAME at that point (e.g. "But <08>" / "is dead"). Keep room for a
+  name (JP names are <=4 kana; English up to ~7 letters is assumed -- verify in game).
+- {R:0F}{R:02}/{R:03}/... precede choice prompts (" Yes"/" No way<0A>") and special windows; keep their order.
+- Validator allows pages with more than 3 lines only if the original message already had that many.
+- Portrait tag 7 = Genji Nobuhara (owner), 12 = mirror-room taunter (stream 1), 20 = detective badge icon.

@@ -1,0 +1,572 @@
+# STREAM 06  (bank 4 @6152)  -- 50 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S06.M000 ---
+# JP | パパ・・・ ほんとに
+# JP | のろわれてたのかな・・・
+Daddy...
+Was it truly
+cursed...?
+
+--- S06.M001 ---
+# JP | ・・・きみ
+# JP | コナンくん だっけ？
+# JP | {PAGE}
+# JP | あぶないから きみも
+# JP | うえに いったほうが
+# JP | いいよ・・・
+...Conan,
+was it?
+{PAGE}
+It's risky,
+You'd better
+go up too...
+
+--- S06.M002 ---
+# JP | うん
+# JP | おにいさんたちも ね
+Yeah,
+you all too.
+
+--- S06.M003 ---
+# JP | ・・・ありがと
+# JP | コナンくん・・・
+# JP | {PAGE}
+# JP | それじゃあ みどり
+# JP | うえに あがろう
+...Thanks,
+Conan...
+{PAGE}
+Come on,
+Midori,
+let's go up.
+
+--- S06.M004 ---
+# JP | ・・・ブツ ブツ ブツ
+# JP | ・・・・・・・・・・
+...Mutter...
+..........
+
+--- S06.M005 ---
+# JP | ・・・だいじょうぶか？
+# JP | このひと・・・
+...Is he OK?
+That man...
+
+--- S06.M006 ---
+# JP | あれ？
+# JP | なんか へんだな・・・
+# JP | {R:0C}
+# JP | {T:00,01}
+# JP | {R:0F}
+# JP | {R:04}
+# JP | {R:16}
+# JP | {R:09}
+# JP | こ これは！！<03>
+# JP | {R:00}
+Huh?
+That's odd…
+{R:0C}
+{T:00,01}
+{R:0F}
+{R:04}
+{R:16}
+{R:09}
+T-this is!!<03>
+{R:00}
+
+--- S06.M007 ---
+# JP | オーナー！ たえこ！
+# JP | みずほも・・・
+Owner! Taeko
+Mizuho...
+
+--- S06.M008 ---
+# JP | ひいっ！！
+# JP | み みずほが・・・
+# JP | みずほが！！
+Eeek!!
+M-Mizuho...
+Mizuho!!
+
+--- S06.M009 ---
+# JP | なんてことだ・・・
+# JP | 3にん とも・・・！
+# JP | {PAGE}
+# JP | と とにかく
+# JP | はんにんが まだ
+# JP | どこかに いるかもしれん
+# JP | {PAGE}
+# JP | ここは いったん
+# JP | ぜんいんで いっかしょに
+# JP | ひなん しよう！
+How awful...
+All three…!
+{PAGE}
+Anyway, the
+culprit may
+be nearby!
+{PAGE}
+Let's all
+regroup in
+one place!
+
+--- S06.M010 ---
+# JP | ・・・・・・・・・・
+..........
+
+--- S06.M011 ---
+# JP | コナン！
+# JP | なにを している！？
+# JP | おまえも くるんだ！！
+Conan!
+What are you
+doing? Come!
+
+--- S06.M012 ---
+# JP | どうしたの？ おとうさん
+# JP | きゅうに みんなを
+# JP | あつめたり して・・・
+Dad, what's
+up? Why call
+everyone...?
+
+--- S06.M013 ---
+# JP | ・・・いなくなった
+# JP | ひとたちが くびだけに
+# JP | されて いたんだ・・・
+The missing
+were reduced
+to heads...
+
+--- S06.M014 ---
+# JP | ええっ！？
+What!?
+
+--- S06.M015 ---
+# JP | はんにんは まだ
+# JP | どこかに ひそんで
+# JP | いるかも しれん
+# JP | {PAGE}
+# JP | きけん だから
+# JP | ぜったいに ひとりでは
+# JP | うごかないで・・・
+The killer
+may still be
+lurking...
+{PAGE}
+It's risky,
+so don't go
+off alone...
+
+--- S06.M016 ---
+# JP | ふざけるな！
+# JP | こんな ところで
+# JP | じっとして いられるか！
+Forget it!
+I can't just
+sit here!
+
+--- S06.M017 ---
+# JP | おおくぼさん！
+# JP | おちついて・・・
+Mr. Okubo!
+Calm down...
+
+--- S06.M018 ---
+# JP | オレが はんにんを
+# JP | さがしだして・・・
+# JP | {PAGE}
+# JP | あいつの・・・
+# JP | たえこの かたきを
+# JP | うってやる！
+I'll track
+down the
+culprit...
+{PAGE}
+For her...
+I'll avenge
+Taeko!
+
+--- S06.M019 ---
+# JP | ま まて！！
+# JP | ひとりで うごいたら
+# JP | きけんだ！！
+W-wait!!
+Going alone
+is risky!!
+
+--- S06.M020 ---
+# JP | おおくぼ！！
+# JP | まて！！
+Okubo!!
+Wait!!
+
+--- S06.M021 ---
+# JP | おい！！
+# JP | おまえもだ！！
+# JP | そんな かってに・・・
+# JP | {PAGE}
+# JP | {T:02,00}
+# JP | まったく
+# JP | どいつも こいつも・・・
+# JP | {PAGE}
+# JP | あいては たんじかんで
+# JP | ひとの くびを
+# JP | ぶったぎる やつだぞ
+Hey!!
+You too!!
+Don't go off
+{PAGE}
+{T:02,00}
+Honestly,
+every one of
+you...
+{PAGE}
+This guy can
+behead a man
+in no time!
+
+--- S06.M022 ---
+# JP | どんな ほうほうで
+# JP | おそってくるか
+# JP | わからんのに・・・
+# JP | {PAGE}
+# JP | しかたない・・・
+# JP | らん！ ここをたのむぞ！
+# JP | したよりは あんぜんだ！
+No idea how
+he'll attack
+us, but...
+{PAGE}
+Fine... Ran,
+stay here!
+{PAGE}
+It's safer
+than below!
+
+--- S06.M023 ---
+# JP | はい！
+Yes!
+
+--- S06.M024 ---
+# JP | したより あんぜんか
+# JP | ・・・たしかにな
+# JP | {PAGE}
+# JP | げんたたちが いままで
+# JP | のんきに あそんでいた
+# JP | くらいだからな・・・
+Safer than
+below, huh?
+...True.
+{PAGE}
+Genta's gang
+just played
+till now...
+
+--- S06.M025 ---
+# JP | ブツ ブツ ブツ・・・
+# JP | やっぱり のろいだ・・・
+# JP | のろい なんだよお・・・
+Mumble...
+A curse...
+Cursed...
+
+--- S06.M026 ---
+# JP | おっちゃんに いわれて
+# JP | しかたなく あがって
+# JP | きたが
+# JP | {PAGE}
+# JP | やっぱり あの くび
+# JP | よく しらべるべき
+# JP | だったよな・・・
+I came up
+since Uncle
+said so, but
+{PAGE}
+I should've
+checked that
+head more...
+
+--- S06.M027 ---
+# JP | それに オーナーと
+# JP | たえこさんの
+# JP | からだは みたけど・・・
+# JP | {PAGE}
+# JP | もうひとつの からだは
+# JP | みていない・・・
+# JP | なんか ひっかかるな
+The owner's
+and Taeko's
+bodies, but
+{PAGE}
+I never saw
+the third.
+Feels off.
+
+--- S06.M028 ---
+# JP | ・・・おちついて
+# JP | かんがえてみる
+# JP | ひつようが あるな
+...I need to
+calm down
+and think.
+
+--- S06.M029 ---
+# JP | コナンくん
+# JP | おとなしく ここに
+# JP | いましょうね
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | わかった かな？
+# JP |  うん
+# JP |  いやだ<0A>
+# JP | {R:00}
+Conan, let's
+stay here
+quietly.
+{PAGE}
+{R:0F}
+{R:02}
+Got it?
+ Yes
+ No way<0A>
+{R:00}
+
+--- S06.M030 ---
+# JP | コナンくん
+# JP | なにか あったの？
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | ねえ ねえ おしえてよ
+# JP |  じつは・・・
+# JP |  なんでも ない<0A>
+# JP | {R:00}
+Conan, did
+something
+happen?
+{PAGE}
+{R:0F}
+{R:02}
+Tell me!
+ Actually...
+ Nothing<0A>
+{R:00}
+
+--- S06.M031 ---
+# JP | なーんだ つまんないの
+Aw, that's
+boring.
+
+--- S06.M032 ---
+# JP | やんなっちゃうよな
+# JP | せっかく あそんで
+# JP | いたのに・・・
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | あーあ ハラ へったな
+# JP |  そういえば・・・
+# JP |  なんにも ない<0A>
+# JP | {R:00}
+This stinks!
+I was having
+fun...
+{PAGE}
+{R:0F}
+{R:02}
+I'm starving
+ Oh, right…
+ Got nothing<0A>
+{R:00}
+
+--- S06.M033 ---
+# JP | しってるよ そんなこと
+# JP | おまえ オレを
+# JP | ナメてんのか？
+I know that!
+Think I'm
+stupid?
+
+--- S06.M034 ---
+# JP | なにか あらたな
+# JP | じけんでも
+# JP | おこったんですか？
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | おしえて くださいよ
+# JP |  じつは・・・
+# JP |  なんでも ない<0A>
+# JP | {R:00}
+Did a new
+case happen?
+{PAGE}
+{R:0F}
+{R:02}
+Tell me!
+ Actually...
+ Nothing<0A>
+{R:00}
+
+--- S06.M035 ---
+# JP | なんだ そうですか
+# JP | ・・・ホッ
+Oh, I see.
+...Whew.
+
+--- S06.M036 ---
+# JP | とうさん だけじゃなく
+# JP | ほかのひとまで
+# JP | ころされて しまうなんて
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:03}
+# JP | そりゃあ とうさんは
+# JP | ああいう せいかくだから
+# JP | わるく いわれてたけど
+Not just Dad
+but others
+murdered too
+{PAGE}
+{R:0F}
+{R:03}
+Sure, Father
+was prickly,
+and disliked
+
+--- S06.M037 ---
+# JP | ころされて しまうほど
+# JP | うらまれて いたなんて
+# JP | ぼくには おもえない
+# JP | {PAGE}
+# JP | ・・・やっぱり
+# JP | のろわれて いるのかな
+I doubt he
+was hated so
+much to die.
+{PAGE}
+...Maybe we
+really are
+cursed?
+
+--- S06.M038 ---
+# JP | わたしの あしは
+# JP | こうつうじこで
+# JP | けがを したものなの
+# JP | {PAGE}
+# JP | けがを したあと
+# JP | パパは すごく
+# JP | わたしを しんぱいして
+My leg was
+hurt in a
+car crash.
+{PAGE}
+After that,
+Daddy fussed
+over me.
+
+--- S06.M039 ---
+# JP | わたしの わがままも
+# JP | いっぱい きいて
+# JP | くれたのよ
+# JP | {PAGE}
+# JP | ・・・でも
+# JP | そのせいで パパが
+# JP | あんな めに・・・
+Daddy let me
+have my way
+so often...
+{PAGE}
+...Yet that
+is why Daddy
+met this end
+
+--- S06.M040 ---
+# JP | きっと わがままばかり
+# JP | いった ばちが
+# JP | あたったんだわ・・・
+I must be
+paying for
+my whims...
+
+--- S06.M041 ---
+# JP | コナンくん！
+# JP | そとに でたら
+# JP | だめだってば！
+Conan! You
+can't go out
+there!
+
+--- S06.M042 ---
+# JP | だいじょうぶ だよ
+# JP |  トイレに いく
+# JP |  オレが じけんを とく<0A>
+# JP | {R:00}
+I'm fine,
+ Restroom
+ Solve case<0A>
+{R:00}
+
+--- S06.M043 ---
+# JP | なんだ・・・
+# JP | でも はやく
+# JP | もどって いらっしゃいね
+Oh... Come
+back soon,
+okay?
+
+--- S06.M044 ---
+# JP | ・・・きっさしつに
+# JP | はいったら もう
+# JP | らんが だしてくれないな
+...Once I go
+in the cafe,
+Ran won't
+{PAGE}
+let me out
+again.
+
+--- S06.M045 ---
+# JP | あれ？
+# JP | 3つの くびが
+# JP | なくなっている・・・
+Huh? The
+three heads
+are gone...
+
+--- S06.M046 ---
+# JP | ん？ おい コナン
+# JP | なんで こんなところに
+# JP | いるんだ？
+# JP | {PAGE}
+# JP | はやく らんの
+# JP | ところに もどれ
+# JP | ここは あぶねーんだ
+Hm? Hey,
+Conan, why
+are you here
+{PAGE}
+Get back to
+Ran, quick.
+It's unsafe!
+
+--- S06.M047 ---
+# JP | 3つの くびが
+# JP | なくなっている・・・
+The three
+heads are
+gone...
+
+--- S06.M048 ---
+# JP | それにしても・・・
+# JP | おおくぼの やつ
+# JP | どこへ きえたんだ？
+Even so...
+Where did
+Okubo go?
+
+--- S06.M049 ---

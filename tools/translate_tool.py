@@ -136,7 +136,15 @@ def make_template_file(stream_idx, path, glossary_note=''):
 def validate(lines_bytes_pairs=None):
     pass
 
-def check_message(m):
+def max_page_lines(m):
+    page=0; mx=0
+    for k in tokenize(m):
+        if k[0]=='line':
+            page+=1
+            if k[2] in (0x0C,0x0D): mx=max(mx,page); page=0
+    return max(mx,page)
+
+def check_message(m, maxpage=3):
     """structural checks on encoded message; returns list of problems"""
     probs = []
     if len(m) > 128: probs.append('message %d bytes > 128' % len(m))
@@ -146,9 +154,9 @@ def check_message(m):
             if len(k[1]) > 12: probs.append('line of %d glyphs > 12' % len(k[1]))
             page += 1
             if k[2] in (0x0C, 0x0D):
-                if page > 3: probs.append('page with %d lines > 3' % page)
+                if page > maxpage: probs.append('page with %d lines > %d' % (page, maxpage))
                 page = 0
-    if page > 3: probs.append('unterminated page with %d lines' % page)
+    if page > maxpage: probs.append('unterminated page with %d lines' % page)
     return probs
 
 if __name__ == '__main__':

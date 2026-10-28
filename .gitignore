@@ -1,1 +1,3 @@
 /rom/
+/tools/*.gb
+/tools/__pycache__

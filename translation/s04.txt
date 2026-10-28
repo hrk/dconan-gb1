@@ -1,0 +1,504 @@
+# STREAM 04  (bank 4 @54BC)  -- 54 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S04.M000 ---
+# JP | ああっ！！
+# JP | くっそー！！
+Aaah!!
+Dammit!!
+
+--- S04.M001 ---
+# JP | おい おまえが
+# JP | はなしかけるから
+# JP | やられちまったじゃねーか
+Hey! Talking
+to me got me
+killed!
+
+--- S04.M002 ---
+# JP | やったー！！
+# JP | このめんも クリアだ！！
+Yay!!
+Cleared this
+level too!!
+
+--- S04.M003 ---
+# JP | ボク このゲームは
+# JP | とくい なんですよ
+This game is
+my forte!
+
+--- S04.M004 ---
+# JP | あーん
+# JP | また とれなかった
+# JP | ・・・
+Awww...
+Lost again
+...
+
+--- S04.M005 ---
+# JP | でもね このゲーム
+# JP | いまは タダで やってて
+# JP | いいって ラッキーだね
+But the game
+is free now,
+lucky us!
+
+--- S04.M006 ---
+# JP | いつもは みんな
+# JP | めを はなすと
+# JP | すぐ いなくなるけど
+# JP | {PAGE}
+# JP | ここだと ゲームに
+# JP | むちゅうに なってるから
+# JP | あんしんよね
+Kids always
+run off when
+I look away,
+{PAGE}
+Here they're
+hooked on
+games. Phew!
+
+--- S04.M007 ---
+# JP | フム・・・
+# JP | なるほど
+Hmm...
+I see.
+
+--- S04.M008 ---
+# JP | オーナーが きえたのは
+# JP | あなたがたの すがたが
+# JP | みえなくなるころ でした
+# JP | {PAGE}
+# JP | オーナーは あなたがたの
+# JP | あとを おっていき
+# JP | わたしは
+The owner
+disappeared
+as you left
+{PAGE}
+He followed
+you, and I
+
+--- S04.M009 ---
+# JP | すこし たってから
+# JP | オーナーを おいかけて
+# JP | いったのですが・・・
+I went after
+him a bit
+later, but…
+
+--- S04.M010 ---
+# JP | パパ・・・
+# JP | だいじょうぶ かしら
+# JP | ・・・
+Daddy...
+Is he okay?
+...
+
+--- S04.M011 ---
+# JP | だいじょうぶだよ みどり
+# JP | とうさんなら そのうち
+# JP | ひょっこり あらわれるよ
+Don't worry,
+Midori. Dad
+will turn up
+
+--- S04.M012 ---
+# JP | どこへ いっちまったんだ
+# JP | オーナーは・・・
+# JP | {PAGE}
+# JP | まあ このまま
+# JP | いなくなって くれれば
+# JP | オレは たすかるけどな
+Where'd the
+owner go...?
+{PAGE}
+Well, if he
+stayed gone,
+I'd be safe.
+
+--- S04.M013 ---
+# JP | なにしろ ひどい
+# JP | ブサイクとの みあいを
+# JP | すすめられちまって・・・
+# JP | {PAGE}
+# JP | おっと！ オレが
+# JP | こんなこと いったなんて
+# JP | もうりさんには いうなよ
+He's pushing
+a blind date
+with a hag…
+{PAGE}
+Oops! Don't
+tell Mouri I
+said that!
+
+--- S04.M014 ---
+# JP | ・・・ここは
+# JP | かんけい なさそうだ
+...Nothing
+of note here
+
+--- S04.M015 ---
+# JP | オレと おおくぼは
+# JP | オーナーが きえたとき
+# JP | {PAGE}
+# JP | いっしょに もちばで
+# JP | てんけん していたんだよ
+# JP | でも そんなことより
+Okubo and I
+were on our
+rounds when
+{PAGE}
+the owner
+vanished.
+But anyway,
+
+--- S04.M016 ---
+# JP | ほかを てんけんしていた
+# JP | たえこさんと みずほが
+# JP | みあたらないんだ
+Taeko and
+Mizuho were
+elsewhere,
+{PAGE}
+and neither
+is anywhere.
+
+--- S04.M017 ---
+# JP | きゃあああっ！！
+# JP | パ パパ！！
+Eeeek!!
+D-Daddy!!
+
+--- S04.M018 ---
+# JP | な なんだ！？
+# JP | なにか あったのか！？
+W-what!?
+What is it!?
+
+--- S04.M019 ---
+# JP | オ オーナーの
+# JP | くびが ない・・・
+The owner's
+head is
+gone...
+
+--- S04.M020 ---
+# JP | とうさん・・・
+# JP | だれが こんなことを
+# JP | ・・・
+Daddy...
+Who would do
+this...?
+
+--- S04.M021 ---
+# JP | の のろいだ・・・
+A c-curse...
+
+--- S04.M022 ---
+# JP | え！？
+Huh!?
+
+--- S04.M023 ---
+# JP | や やっぱり これは
+# JP | ぼちを つぶした
+# JP | のろい なんだ・・・！！
+I knew it!
+It's a curse
+for razing
+{PAGE}
+the graves!!
+
+--- S04.M024 ---
+# JP | たむらさん
+# JP | おちついて ください
+# JP | これは じけんです
+# JP | {PAGE}
+# JP | なにものかが
+# JP | のぶはら オーナーを
+# JP | さつがい したのです
+Mr. Tamura,
+calm down.
+It's a case.
+{PAGE}
+Someone has
+murdered Mr.
+Nobuhara.
+
+--- S04.M025 ---
+# JP | もうりさん！
+# JP | じつは・・・
+Mr. Mouri!
+Actually...
+
+--- S04.M026 ---
+# JP | なに！？
+# JP | じょせい ふたりが
+# JP | いなくなった だと！？
+# JP | {PAGE}
+# JP | {T:02,00}
+# JP | ウーム・・・
+# JP | まさか とは おもうが
+# JP | ・・・
+What!?
+Two women
+are gone!?
+{PAGE}
+{T:02,00}
+Hmm...
+I hope not,
+but...
+
+--- S04.M027 ---
+# JP | なんだよ その
+# JP | まさかってのは・・・
+What do you
+mean by 'I
+hope not'?
+
+--- S04.M028 ---
+# JP | ころされて いるか
+# JP | あるいは・・・
+Either they
+were killed,
+or maybe...
+
+--- S04.M029 ---
+# JP | まさか たえこさんや
+# JP | みずほが はんにんだと
+# JP | いうのか！？
+So Taeko or
+Mizuho is
+the killer!?
+
+--- S04.M030 ---
+# JP | あるいは と
+# JP | いっている だけですよ
+# JP | とにかく
+# JP | {PAGE}
+# JP | みんなで てわけして
+# JP | いなくなった ひとたちを
+# JP | さがしましょう
+I just said
+'or', that's
+all. Anyway,
+{PAGE}
+Let's split
+up and find
+the missing.
+
+--- S04.M031 ---
+# JP | おっちゃんの いうように
+# JP | これは のろいじゃなく
+# JP | さつじんじけんだ
+# JP | {PAGE}
+# JP | だとすると はんにんは
+# JP | どうやって あんなに
+# JP | たんじかんで
+He's right:
+no curse,
+it's murder.
+{PAGE}
+Then how did
+the culprit,
+so quickly
+
+--- S04.M032 ---
+# JP | オーナーの くびを
+# JP | きったんだろう？
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | ・・・おちついて
+# JP | かんがえてみる
+# JP | ひつようが あるな
+behead the
+owner?
+{PAGE}
+{R:0F}
+{R:02}
+...I need to
+calm down
+and think.
+
+--- S04.M033 ---
+# JP | スタートボタンを おして
+# JP | あたらしい コマンドを
+# JP | つかってみよう
+Press START
+and try the
+new command!
+
+--- S04.M034 ---
+# JP | なにが あったんだ！？
+What's going
+on!?
+
+--- S04.M035 ---
+# JP | ・・・ここは
+# JP | かんけい なさそうだ
+...Nothing
+of note here
+
+--- S04.M036 ---
+# JP | と とうさん・・・
+# JP | ・・・！！
+F-Father...
+...!!
+
+--- S04.M037 ---
+# JP | パ・・・
+# JP | パパが・・・
+Da...
+Daddy's...
+
+--- S04.M038 ---
+# JP | なんて こった・・・
+How awful...
+
+--- S04.M039 ---
+# JP | ・・・オーナー
+...Owner
+
+--- S04.M040 ---
+# JP | だ・・・
+# JP | だんなさま・・・
+M-Master...
+
+--- S04.M041 ---
+# JP | まったく・・・
+# JP | せわの やける
+# JP | おんなども だぜ
+Honestly...
+Women are
+such a pain!
+
+--- S04.M042 ---
+# JP | みずほ・・・
+# JP | どこに いったんだ？
+Mizuho...
+Where did
+you go?
+
+--- S04.M043 ---
+# JP | しかし ここの
+# JP | にんぎょうは
+# JP | よく できとるな・・・
+Still, these
+dolls are
+well made...
+
+--- S04.M044 ---
+# JP | ・・・・・・・・・・
+..........
+
+--- S04.M045 ---
+# JP | ・・・とうさん・・・
+...Father...
+
+--- S04.M046 ---
+# JP | ・・・やっぱり
+# JP | ぼちの のろいだ・・・
+# JP | {PAGE}
+# JP | おまけに かいがいから
+# JP | ゆにゅうした あの
+# JP | ゾンビの にんぎょう
+...It's the
+graveyard
+curse...
+{PAGE}
+Worse, that
+zombie doll
+from abroad
+
+--- S04.M047 ---
+# JP | ・・・それに あのはこ
+# JP | ・・・ふるいど・・・
+# JP | だんとうだい・・・
+# JP | {PAGE}
+# JP | わたしが あれほど
+# JP | はんたい したのに
+# JP | ・・・・・・・・・・
+...That box,
+old well...
+guillotine
+{PAGE}
+I argued so
+hard against
+it, yet...
+
+--- S04.M048 ---
+# JP | ん？
+# JP | この にんぎょう
+# JP | なんか へんだな
+# JP | {PAGE}
+# JP | {T:00,01}
+# JP | {R:0F}
+# JP | {R:04}
+# JP | {R:16}
+# JP | {R:0A}
+# JP | あっ！
+# JP | これは ほんものの
+# JP | したい・・・！？
+# JP | {PAGE}
+# JP | た たいへんだ！
+# JP | だれか！
+# JP | だれか きてくれ！！
+Hm? This
+doll looks
+kind of odd
+{PAGE}
+{T:00,01}
+{R:0F}
+{R:04}
+{R:16}
+{R:0A}
+Ah! This is
+a real
+corpse...!?
+{PAGE}
+T-terrible!
+Somebody!
+Come quick!!
+
+--- S04.M049 ---
+# JP | これは・・・
+# JP | いなくなった じょせいの
+# JP | うちの ひとりか？
+This is...
+one of the
+missing two?
+
+--- S04.M050 ---
+# JP | た たえこ・・・！？
+# JP | この ようふくは
+# JP | たえこの ものだ！！
+T-Taeko...!?
+That outfit
+is Taeko's!!
+
+--- S04.M051 ---
+# JP | なんだって！？
+# JP | じゃあ・・・
+What!?
+Then...
+
+--- S04.M052 ---
+# JP | たえこさんが ころされた
+# JP | ということは
+# JP | みずほも・・・！！
+If Taeko was
+killed, then
+Mizuho...!!
+
+--- S04.M053 ---
+# JP | いかん！！
+# JP | いそいで みずほさんを
+# JP | さがそう！！
+Damn!!
+We must find
+Mizuho now!!

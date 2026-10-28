@@ -51,7 +51,7 @@ def main(tdir='translation', out_rom='conan_en.gb', out_ips='conan_en.ips'):
                 errors.append('S%02d.M%03d unsupported character %s' % (si, mi, ex)); continue
             except Exception as ex:
                 errors.append('S%02d.M%03d %s' % (si, mi, ex)); continue
-            probs = check_message(m)
+            probs = check_message(m, max(3, max_page_lines(streams[si][mi])))
             if probs: errors.append('S%02d.M%03d %s' % (si, mi, '; '.join(probs))); continue
             streams[si][mi] = m; done += 1
     total = sum(len(s) for s in streams)

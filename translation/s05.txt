@@ -1,0 +1,457 @@
+# STREAM 05  (bank 4 @5B4C)  -- 47 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S05.M000 ---
+# JP | オーナーは
+# JP | しんでるじゃ ねーか！！<00>
+The owner is
+dead!!<00>
+
+--- S05.M001 ---
+# JP | よーし いつもどおり
+# JP | おっちゃんを ねむらせて
+# JP | {R:0F}
+# JP | {R:02}
+# JP | ・・・え！？
+Nap time for
+Uncle…
+{R:0F}
+{R:02}
+...Huh!?
+
+--- S05.M002 ---
+# JP | ハーッハッハ！
+# JP | なんて かんたんな
+# JP | じけん なんだ
+# JP | {PAGE}
+# JP | {T:02,00}
+# JP | はんにんは さいごまで
+# JP | オーナーと いっしょに
+# JP | いた・・・
+Ha ha ha!
+What an easy
+case this is
+{PAGE}
+{T:02,00}
+The culprit
+stayed with
+the owner...
+
+--- S05.M003 ---
+# JP | たむらさん！
+# JP | あなただ！！
+Mr. Tamura!
+It's you!!
+
+--- S05.M004 ---
+# JP | な なんですって！？
+# JP | わたしが！？
+W-what!?
+Me!?
+
+--- S05.M005 ---
+# JP | しらばっくれても むだだ
+# JP | あなた いがいに
+# JP | かんがえられないんだ
+# JP | {PAGE}
+# JP | さーて・・・
+# JP | けいびいんが この
+# JP | みっしつに きがつくまで
+Playing dumb
+is useless.
+Only you fit
+{PAGE}
+Now then...
+Until guards
+find us here
+
+--- S05.M006 ---
+# JP | こいつを ふんじばって
+# JP | おきましょう！
+Let's bind
+him up now!
+
+--- S05.M007 ---
+# JP | ちがう！
+# JP | わ わたしじゃない！！
+# JP | ちがうんだ！！
+No! I-it's
+not me!!
+I didn't!!
+
+--- S05.M008 ---
+# JP | な なんか・・・
+# JP | ちがうような きが
+# JP | してきたぞ・・・<00>
+S-something…
+feels wrong…<00>
+
+--- S05.M009 ---
+# JP | よーし いつもどおり
+# JP | おっちゃんを ねむらせて
+# JP | ・・・
+Time to put
+Uncle to
+sleep...
+
+--- S05.M010 ---
+# JP | {R:0F}
+# JP | {R:07}
+# JP | パシュッ！
+# JP | ・・・<0F>
+# JP | {R:08}
+# JP | プスッ
+{R:0F}
+{R:07}
+Pshh!
+...<0F>
+{R:08}
+Poke!
+
+--- S05.M011 ---
+# JP | ふにゃ・・・？
+# JP | ・・・ZZZ・・・
+Huh...?
+...ZZZ...
+
+--- S05.M012 ---
+# JP | はんにんが わかりました
+# JP | {R:08}
+# JP | {R:01}
+# JP | あなたです！
+I solved it!
+{R:08}
+{R:01}
+It's you!
+
+--- S05.M013 ---
+# JP | なんだって！？
+What did you
+say!?
+
+--- S05.M014 ---
+# JP | どうして！？
+# JP | なんで そうなるのよ！？
+Why!?
+How do you
+get that!?
+
+--- S05.M015 ---
+# JP | ・・・あなたたち じつは
+# JP | ほんとうの おやこじゃ
+# JP | ないでしょう？
+# JP | {PAGE}
+# JP | あまりにも かおが
+# JP | にていない！
+You aren't
+truly father
+and child?
+{PAGE}
+Your faces
+look nothing
+alike!
+
+--- S05.M016 ---
+# JP | しつれいね！ わたしも
+# JP | にいさまも にてなくても
+# JP | ほんとうの おやこよ！
+How rude!
+My brother
+and I look
+{PAGE}
+different,
+but we're
+real family!
+
+--- S05.M017 ---
+# JP | ・・・って ことは
+# JP | オレの すいりミス！？<00>
+...Meaning
+my deduction
+was wrong!?<00>
+
+--- S05.M018 ---
+# JP | はあ！？
+Huh!?
+
+--- S05.M019 ---
+# JP | なんで！？
+Why!?
+
+--- S05.M020 ---
+# JP | わたしの カンですが
+# JP | たぶん まちがいない
+# JP | さあ かんねんしなさい！
+It's a hunch
+but I'm sure
+Now confess!
+
+--- S05.M021 ---
+# JP | オレと おおくぼは
+# JP | じけんのとき もちばを
+# JP | てんけん してたぜ！？
+Okubo and I
+were on our
+rounds, see?
+
+--- S05.M022 ---
+# JP | そうだよ！！
+# JP | オーナーの こどもたちも
+# JP | そのことは しってるぞ！
+Right!!
+The owner's
+kids know!
+
+--- S05.M023 ---
+# JP | さあ かんねんして
+# JP | ・・・あ あれ！？
+# JP | いない・・・
+Now, confess
+...Huh!?
+Gone...
+
+--- S05.M024 ---
+# JP | たえこも みずほも
+# JP | さっきから みかけないぞ
+No sign of
+Taeko or
+Mizuho.
+
+--- S05.M025 ---
+# JP | どこに いったんだ？
+Where did
+they go?
+
+--- S05.M026 ---
+# JP | おとうさん たいへんよ！
+Dad! This is
+terrible!
+
+--- S05.M027 ---
+# JP | な・・・
+# JP | なんだって！？<00>
+W-what...
+Say what!?<00>
+
+--- S05.M028 ---
+# JP | オーナーが
+# JP | わたしたちの まえから
+# JP | すがたを けして
+# JP | {PAGE}
+# JP | くびだけの すがたで
+# JP | あらわれた ときですが
+As the owner
+disappeared
+before us,
+{PAGE}
+and then
+appeared as
+just a head,
+
+--- S05.M029 ---
+# JP | そのあと からだだけ
+# JP | そとに ほうりだして
+# JP | のろいのえんしゅつをした
+The body was
+tossed out
+for a curse.
+
+--- S05.M030 ---
+# JP | このとき くびは
+# JP | つながって いたんですよ
+# JP | {PAGE}
+# JP | ていでんに なったのは
+# JP | そのことを さとられない
+# JP | ように するためです
+The head was
+still joined
+at the time.
+{PAGE}
+The blackout
+was to hide
+that fact.
+
+--- S05.M031 ---
+# JP | このとき くびは
+# JP | よくできた つくりもの
+# JP | だったんですよ
+# JP | {PAGE}
+# JP | ほんものの したいは
+# JP | かくし あとで くびを
+# JP | きったのでしょう
+The head was
+a well-made
+fake.
+{PAGE}
+He hid the
+body, then
+beheaded it.
+
+--- S05.M032 ---
+# JP | たえこさんの
+# JP | からだだけが みつかり
+# JP | {PAGE}
+# JP | そのあとに 3つの
+# JP | くびを はっけんした
+# JP | ときですが
+About Taeko:
+just a body
+was found.
+{PAGE}
+Later we saw
+three heads.
+
+--- S05.M033 ---
+# JP | このとき はんにんは
+# JP | したいの からだだけを
+# JP | どこかにかくし
+# JP | {PAGE}
+# JP | この ホラーハウスに
+# JP | のろいが かかっている
+# JP | ということを
+# JP | {PAGE}
+# JP | きょうちょう して
+# JP | みせたかったんです
+At that time
+the culprit
+hid the body
+{PAGE}
+to make this
+Horror House
+seem cursed.
+
+--- S05.M034 ---
+# JP | このとき はんにんは
+# JP | じぶんを ようぎから
+# JP | はずすため
+# JP | {PAGE}
+# JP | ころされた ように
+# JP | みせかけたんです
+To avoid
+suspicion,
+the culprit
+{PAGE}
+faked their
+own murder.
+
+--- S05.M035 ---
+# JP | あのとき みた からだは
+# JP | たえこさん ではなく
+# JP | みずほさん だったんです
+The body was
+Mizuho's,
+not Taeko's.
+
+--- S05.M036 ---
+# JP | おおくぼさんの
+# JP | したいの ことですが
+# JP | {PAGE}
+# JP | なぜか くびが
+# JP | なかった
+# JP | {PAGE}
+# JP | わたしは このことから
+# JP | はんこうの どうきが
+# JP | みえて きたんです
+Okubo's body
+{PAGE}
+Oddly, there
+was no head.
+{PAGE}
+That reveals
+the motive
+of the crime
+
+--- S05.M037 ---
+# JP | そんな！！
+# JP | だって <08>
+# JP | は
+# JP | しんでるんだぜ！？
+No way!!
+But <08>
+is dead,
+you know!?
+
+--- S05.M038 ---
+# JP | いえ いきています
+# JP | なんらかの トリックで
+# JP | しんだように みせただけ
+Still alive:
+a trick
+faked death.
+
+--- S05.M039 ---
+# JP | カラクリは こうです
+Here's how
+it was done
+
+--- S05.M040 ---
+# JP | ここまでは すいり
+# JP | できたが ほかにも
+# JP | わからない なぞが ある
+That much I
+deduced, but
+more remain.
+
+--- S05.M041 ---
+# JP | それを <08>
+# JP | に
+# JP | せつめいして
+# JP | もらいましょう
+Let <08>
+explain it
+to us.
+
+--- S05.M042 ---
+# JP | さあ <08>
+# JP | {R:01}
+# JP | でて いらっしゃい！
+Now, <08>
+{R:01}
+come on out!
+
+--- S05.M043 ---
+# JP | しかし <08>
+# JP | は
+# JP | でて こなかった
+# JP | {PAGE}
+# JP | ぜんいんで さがしたが
+# JP | ムダ だった
+But <08>
+didn't
+come out.
+{PAGE}
+We all
+searched,
+in vain.
+
+--- S05.M044 ---
+# JP | そのうち けいびいんが
+# JP | みっしつに きづいて
+# JP | けいさつを よんでくれた
+# JP | {PAGE}
+# JP | オレたちは けいさつに
+# JP | いろいろ きかれたが
+A guard soon
+noticed us,
+alerted the
+{PAGE}
+police. They
+asked us a
+lot, but...
+
+--- S05.M045 ---
+# JP | ひ・・・ ひとが
+# JP | ホラーハウスの なかで
+# JP | しんでるわ！ 3にんも！
+P-people...
+Three bodies
+in the house
+
+--- S05.M046 ---
+# JP | そんな！！
+# JP | だって みずほは
+# JP | しんでるんだぜ！？
+No way!!
+But Mizuho
+is dead!?
