@@ -1,0 +1,575 @@
+# STREAM 01  (bank 4 @46D3)  -- 52 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S01.M000 ---
+# JP | あれ？
+# JP | こりゃあ よくできた
+# JP | にんぎょう だな
+# JP | {PAGE}
+# JP | とくに これなんか
+# JP | オーナーに そっくりだな
+# JP | ・・・ん？
+Huh?
+This doll is
+well made.
+{PAGE}
+This looks
+just like
+the owner...
+{PAGE}
+...Hm?
+
+--- S01.M001 ---
+# JP | こっ これは・・・！
+# JP | ほ ほんものの
+# JP | オーナーの くび！？
+Th-this...!
+The owner's
+real head!?
+
+--- S01.M002 ---
+# JP | な なんだ！？
+# JP | いきなり まっくらに
+# JP | なったぞ！？
+W-what!?
+It suddenly
+went black!?
+
+--- S01.M003 ---
+# JP | どうなってるの！？
+# JP | ていでん かしら！？
+What's going
+on!? A power
+outage!?
+
+--- S01.M004 ---
+# JP | いやあっ！！
+# JP | こわいよー！！
+Eeek!!
+I'm scared!!
+
+--- S01.M005 ---
+# JP | あ・・・
+# JP | でんきが ついた
+Oh...
+The lights
+came back on
+
+--- S01.M006 ---
+# JP | あれ・・・？
+# JP | くびが なくなってる
+Huh...?
+The head is
+gone!
+
+--- S01.M007 ---
+# JP | おとうさんたら・・・
+# JP | みまちがい なんじゃ
+# JP | ないの？
+Oh, Dad...
+You imagined
+it, right?
+
+--- S01.M008 ---
+# JP | ちょっと まって
+# JP | みまちがいじゃ ない
+# JP | みたいだよ
+# JP | {PAGE}
+# JP | ほら
+# JP | くびの あったところに
+# JP | ちが ついてる
+Hold on,
+it wasn't a
+mistake.
+{PAGE}
+Look, blood
+is where the
+head was.
+
+--- S01.M009 ---
+# JP | ん・・・？
+# JP | おお たしかに・・・
+# JP | ほんものの ちの ようだ
+Hm...?
+Indeed. It's
+real blood.
+
+--- S01.M010 ---
+# JP | おとうさん！
+# JP | いりぐちが あかないわ！
+Dad! The
+entrance is
+stuck shut!
+
+--- S01.M011 ---
+# JP | なんだって！？
+What did you
+say!?
+
+--- S01.M012 ---
+# JP | マジかよ！？
+# JP | でんわせんも
+# JP | きられちまってるんだぜ
+No way!? The
+phone lines
+are cut too!
+
+--- S01.M013 ---
+# JP | わたしの もっている
+# JP | けいたいでんわも
+# JP | ちかでは つうじません
+My mobile
+doesn't work
+underground.
+
+--- S01.M014 ---
+# JP | ひじょうぐちは！？
+What about
+emergency
+exits!?
+
+--- S01.M015 ---
+# JP | ひじょうぐちも ぜんぶ
+# JP | カギが かかって いたよ
+Emergency
+exits are
+locked, too.
+
+--- S01.M016 ---
+# JP | ・・・じゃあ ボクらは
+# JP | とじこめられて
+# JP | しまったんですね
+...Then we
+are trapped,
+aren't we?
+
+--- S01.M017 ---
+# JP | そ そんな！！
+N-no way!!
+
+--- S01.M018 ---
+# JP | とにかく おちついて
+# JP | これから みなさんに
+# JP | いろいろと おききします
+Anyway, calm
+down, all.
+{PAGE}
+I'll ask you
+some things.
+
+--- S01.M019 ---
+# JP | しっている ことは
+# JP | なんでも はなして
+# JP | もらいますよ
+# JP | {PAGE}
+# JP | なにが さんこうに
+# JP | なるか わかりません
+# JP | からね
+Tell me all
+you know,
+everything.
+{PAGE}
+Anything may
+turn out to
+be useful.
+
+--- S01.M020 ---
+# JP | おい コナン！
+# JP | オレたちで おばけを
+# JP | たいじ しようぜ！
+Hey Conan!
+Let's beat
+that ghost!
+
+--- S01.M021 ---
+# JP | え！？
+# JP | だって これは
+# JP | さつじん じけん・・・
+Huh!?
+But this is
+murder...
+
+--- S01.M022 ---
+# JP | なに いってるのよ
+# JP | コナンくん！ これは
+# JP | おばけの しわざよ！
+Silly Conan!
+A ghost did
+this!
+
+--- S01.M023 ---
+# JP | ボクは そんな
+# JP | ひかがくてきな ことは
+# JP | しんじて いませんが
+# JP | {PAGE}
+# JP | げんたくんが いこうって
+# JP | きかないから・・・
+I don't buy
+unscientific
+stuff, but
+{PAGE}
+Genta won't
+take no for
+an answer...
+
+--- S01.M024 ---
+# JP | みつひこ！
+# JP | おまえ ほんとは
+# JP | こわいんだろう！？
+Mitsuhiko!
+You're just
+scared!?
+
+--- S01.M025 ---
+# JP | なっ なにを・・・！
+# JP | そんなこと ありません！
+W-what...!
+That's not
+true at all!
+
+--- S01.M026 ---
+# JP | （おばけの しわざだ
+# JP |  なんて いってるんじゃ
+# JP |  やくに たたねーな）
+(Blaming it
+on a ghost?
+Useless.)
+
+--- S01.M027 ---
+# JP | はは・・・
+# JP | オレ やっぱり
+# JP | やめとくよ
+Heh heh...
+Maybe I'll
+skip it.
+
+--- S01.M028 ---
+# JP | なんだよ
+# JP | おまえも おばけが
+# JP | こわいのか？
+Huh? You're
+scared of
+ghosts too?
+
+--- S01.M029 ---
+# JP | そうじゃ ないけど・・・
+That's not
+it, but...
+
+--- S01.M030 ---
+# JP | コナンくんが いかない
+# JP | なら やめようよ
+If Conan
+isn't going,
+let's skip.
+
+--- S01.M031 ---
+# JP | ホラーハウス よりも
+# JP | うえにある ゲーム
+# JP | センターに いきましょう
+Let's go to
+the arcade
+above here.
+
+--- S01.M032 ---
+# JP | おお！ そっちのほうが
+# JP | おもしろそうだな
+# JP | じゃあな コナン！
+Oh! Sounds
+more fun!
+Bye, Conan!
+
+--- S01.M033 ---
+# JP | コナンくん！
+# JP | こんなところで
+# JP | なに してるのよ！
+# JP | {PAGE}
+# JP | あゆみちゃんたちは・・・
+# JP | {T:01,01}
+# JP | え？ ゲームセンターに
+# JP | いっちゃったの！？
+Conan!
+What are you
+doing here?!
+{PAGE}
+Ayumi...?
+{T:01,01}
+They went to
+the arcade!?
+
+--- S01.M034 ---
+# JP | もう・・・ コナンくんは
+# JP | おとうさんの そばから
+# JP | はなれちゃ だめよ！
+Conan...
+Don't leave
+Dad's side!
+
+--- S01.M035 ---
+# JP | ・・・ここは
+# JP | かんけい なさそうだ
+...This spot
+seems to be
+unrelated.
+
+--- S01.M036 ---
+# JP | ・・・でぐち か
+# JP | やっぱり いりぐちから
+# JP | しらべたいな
+Exit...? I'd
+rather check
+the entrance
+
+--- S01.M037 ---
+# JP | ・・・
+# JP | いりぐちは あいて
+# JP | いないんだった・・・
+...Right,
+the entrance
+is locked...
+
+--- S01.M038 ---
+# JP | おい コナン！
+# JP | きこえるか！？
+Hey Conan!
+Can you hear
+me!?
+
+--- S01.M039 ---
+# JP | うわっ！
+# JP | びっくり した・・・
+# JP | トランシーバーか
+# JP | {PAGE}
+# JP | {T:00,00}
+# JP | あがさ はかせから
+# JP | もらった バッジ
+# JP | あいつらも もってたのか
+Whoa! That
+scared me...
+Transceiver?
+{PAGE}
+{T:00,00}
+Dr. Agasa's
+badge. They
+have it too?
+
+--- S01.M040 ---
+# JP | そういえば はかせが
+# JP | いってたっけな・・・
+Now I recall
+the Doc said
+so...
+
+--- S01.M041 ---
+# JP | これは
+# JP | たんてい バッジ じゃ
+# JP | {PAGE}
+# JP | {T:14,02}
+# JP | ちょう こがた
+# JP | トランシーバー ないぞう
+# JP | じゃよ
+This is the
+Detective
+Badge!
+{PAGE}
+{T:14,02}
+Comes with a
+tiny radio
+built in!
+
+--- S01.M042 ---
+# JP | ここの ゲーム
+# JP | けっこう おもしれーぞ！
+# JP | じゃあな！
+These games
+are pretty
+fun! Later!
+
+--- S01.M043 ---
+# JP | げんたの やつ
+# JP | いうだけ いって
+# JP | きっちまった・・・
+Genta just
+talked and
+hung up...
+
+--- S01.M044 ---
+# JP | {C:00}
+# JP | ブラボー！ すごいね
+# JP | おまえ！ ・・・でも
+# JP | こんどは むりだろ？
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{C:00}
+Bravo! Nice
+moves. But
+again? Nope!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S01.M045 ---
+# JP | {C:00}
+# JP | {R:0F}
+# JP | {R:0D}
+# JP | ・・・グレイト！
+# JP | すごすぎるよ おまえ！
+# JP | さすがに まいったぜ！
+# JP | {PAGE}
+# JP | がんばれよ！
+# JP | それじゃあ またな！
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{C:00}
+{R:0F}
+{R:0D}
+...Great!
+Too good!
+I give up!
+{PAGE}
+Good luck!
+See ya!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S01.M046 ---
+# JP | {C:00}
+# JP | {R:0F}
+# JP | {R:0B}
+# JP | きゃはははっ！
+# JP | まちがえて やんの！
+# JP | やーい まぬけ！
+# JP | {PAGE}
+# JP | おまえが まねできた
+# JP | かいすうは <07>
+# JP | かいだ！
+# JP | まあ きにするなよな！
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{C:00}
+{R:0F}
+{R:0B}
+Hee hee hee!
+You blew it!
+Ha, loser!
+{PAGE}
+Your score:
+{07} times!
+Cheer up!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S01.M047 ---
+# JP | {C:00}
+# JP | {R:0F}
+# JP | {R:0B}
+# JP | きゃはははっ！
+# JP | まちがえて やんの！
+# JP | やーい まぬけ！
+# JP | {PAGE}
+# JP | ぜんぜん
+# JP | まね できねーじゃん！
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{C:00}
+{R:0F}
+{R:0B}
+Hee hee hee!
+You blew it!
+Ha, loser!
+{PAGE}
+You can't
+copy me at
+all!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S01.M048 ---
+# JP | {C:00}
+# JP | フッフッフ・・・
+# JP | おいつかねーで やんの
+# JP | トロいね おまえ！
+# JP | {PAGE}
+# JP | おまえが まねできた
+# JP | かいすうは <07>
+# JP | かいだ！
+# JP | まあ きにするなよな！
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{C:00}
+Heh heh...
+Fall behind?
+Too slow!
+{PAGE}
+Your score:
+{07} times!
+Cheer up!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S01.M049 ---
+# JP | {C:00}
+# JP | フッフッフ・・・
+# JP | おいつかねーで やんの
+# JP | トロいね おまえ！
+# JP | {PAGE}
+# JP | ぜんぜん
+# JP | まね できねーじゃん！
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{C:00}
+Heh heh...
+Fall behind?
+Too slow!
+{PAGE}
+You can't
+copy me at
+all!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S01.M050 ---
+# JP | オーナーの あたまの
+# JP | かたちが へんだったよ
+# JP | なぐられたのかな
+The owner's
+head looked
+misshapen.
+{PAGE}
+Was he
+beaten up?
+
+--- S01.M051 ---
+# JP | ウーム・・・ ぼくさつの
+# JP | あと くびを きって
+# JP | ここに おいたのか
+# JP | {PAGE}
+# JP | ・・・と すると
+# JP | くびは どこへ
+# JP | いったんだ？
+# JP | {PAGE}
+# JP | とにかく けいさつに
+# JP | れんらくして おこう
+Killed, then
+beheaded and
+left here?
+{PAGE}
+...So where
+did the head
+go?
+{PAGE}
+Anyway, call
+the police
+now.
