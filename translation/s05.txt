@@ -368,9 +368,9 @@ of the crime
 # JP | は
 # JP | しんでるんだぜ！？
 No way!!
-But <08>
-is dead,
-you know!?
+So <08>
+{R:01}
+is dead!?
 
 --- S05.M038 ---
 # JP | いえ いきています
@@ -398,9 +398,10 @@ more remain.
 # JP | に
 # JP | せつめいして
 # JP | もらいましょう
-Let <08>
-explain it
-to us.
+So <08>
+{R:01}
+will explain
+it to us.
 
 --- S05.M042 ---
 # JP | さあ <08>
@@ -418,8 +419,9 @@ come on out!
 # JP | ぜんいんで さがしたが
 # JP | ムダ だった
 But <08>
-didn't
-come out.
+{R:01}
+didn't come
+out.
 {PAGE}
 We all
 searched,

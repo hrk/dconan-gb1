@@ -57,3 +57,9 @@ They expect the ROM as ./conan.gb and are kept as worked examples of the hook/tr
 - {R:0F}{R:02}/{R:03}/... precede choice prompts (" Yes"/" No way<0A>") and special windows; keep their order.
 - Validator allows pages with more than 3 lines only if the original message already had that many.
 - Portrait tag 7 = Genji Nobuhara (owner), 12 = mirror-room taunter (stream 1), 20 = detective badge icon.
+
+## CORRECTION: terminators 07/08 (found in stream 7/8 review)
+Line terminator 07 = insert a NUMBER, 08 = insert a NAME, inline: the next line continues on the SAME screen row
+(that's why a 'page' can show 4+ JP lines but only 3 rows). A raw {R:01} forces the new row. Row budget:
+prefix + value + suffix <= 12 glyphs. Raw {R:08}/{R:0E} bytes (top-level) also insert names.
+build check: a control-token comparison (JP vs EN) caught 3 mismatches; intentional differences are listed in open_points.md.

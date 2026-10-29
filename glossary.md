@@ -14,7 +14,7 @@ are split across lines when a 12-glyph line cannot hold the full name.
 | 05 | Mitsuhiko Tsuburaya | |
 | 07 | Genji Nobuhara (park owner) | |
 | 11 | woman, long black hair | identify from context |
-| 12 | stern man / mirror-room taunter | identify from context |
+| 12 | Ken Horiguchi (mechanic) -- verified in stream 7 | also used by the mirror-room taunter in stream 1 |
 | 17 | Shinichi Kudo | |
 | 18 | ghost | |
 | 20 | butterfly | |

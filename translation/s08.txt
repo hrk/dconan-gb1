@@ -1,0 +1,538 @@
+# STREAM 08  (bank 4 @6ED0)  -- 55 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S08.M000 ---
+# JP | ええっ！？
+What!?
+
+--- S08.M001 ---
+# JP | なぞの おおい
+# JP | じけんだが あなたいがい
+# JP | かんがえられないんだ
+Many puzzles
+remain, but
+it's you.
+
+--- S08.M002 ---
+# JP | さあ せつめいして
+# JP | もらいましょうか
+# JP | {R:08}
+# JP | ！
+Now explain,
+{R:08}
+!
+
+--- S08.M003 ---
+# JP | う・・・ うあ・・・
+# JP | うわあああああっ！！
+U-ugh...
+Waaaaah!!
+
+--- S08.M004 ---
+# JP | な なんだ！？
+W-what!?
+
+--- S08.M005 ---
+# JP | ・・・そのご みんなで
+# JP | あばれる たむらを
+# JP | とりおさえた
+# JP | {PAGE}
+# JP | そのうち けいびいんが
+# JP | みっしつに きづいて
+# JP | けいさつを よんでくれた
+...We then
+pinned down
+wild Tamura.
+{PAGE}
+A guard soon
+noticed us &
+got police.
+
+--- S08.M006 ---
+# JP | オレたちは けいさつに
+# JP | いろいろと きかれ
+# JP | たむらは たいほされたが
+Police asked
+us a lot and
+{PAGE}
+arrested
+Tamura, but
+
+--- S08.M007 ---
+# JP | けっきょく なにも
+# JP | わからず この じけんは
+# JP | めいきゅういりと なった<00>
+No answers
+were found:
+cold case...<00>
+
+--- S08.M008 ---
+# JP | みそこないましたよ
+# JP | もうり たんてい・・・
+I misjudged
+you, Mouri…
+
+--- S08.M009 ---
+# JP | めいたんてい だなんて
+# JP | ウソだったのね・・・
+# JP | ひどいわ！！
+A famous
+detective?
+All lies...
+{PAGE}
+How awful!!
+
+--- S08.M010 ---
+# JP | まったく・・・
+# JP | このこたちは あんたらと
+# JP | おなじで
+# JP | {PAGE}
+# JP | きょう はじめて
+# JP | ここに きたんだ
+Honestly...
+These kids
+like you two
+{PAGE}
+They first
+came here
+today!
+
+--- S08.M011 ---
+# JP | しかも ころされたのは
+# JP | このこたちの
+# JP | ちちおや だぞ
+# JP | {PAGE}
+# JP | どうやって ころすって
+# JP | いうんだよ
+And who died
+is their own
+father!
+{PAGE}
+How could
+they do it?
+
+--- S08.M012 ---
+# JP | （や やばい！
+# JP |  ぜんぜん ちがった
+# JP |  みたいだぞ！）
+# JP | {PAGE}
+# JP | {T:00,03}
+# JP | ・・・と いうのは
+# JP | じょうだんで じつは
+# JP | まだ わかりません
+(Uh-oh!
+ I was way
+ off!)
+{PAGE}
+{T:00,03}
+...Kidding!
+I don't know
+yet, really.
+
+--- S08.M013 ---
+# JP | ・・・そうか
+# JP | なら もう つまらん
+# JP | じょうだんは よすんだな
+...I see.
+Then no more
+dumb jokes.
+
+--- S08.M014 ---
+# JP | （ホッ・・・
+# JP |  うまく ごまかせたな）
+(Phew...
+ Fooled them
+ nicely)
+
+--- S08.M015 ---
+# JP | ばかばかしい・・・
+# JP | つきあって いられん
+Ridiculous…
+I won't play
+along.
+
+--- S08.M016 ---
+# JP | まって くださいよ
+# JP | ほりぐちさん
+# JP | {PAGE}
+# JP | はっきり いいます
+# JP | あんな ちからわざ
+# JP | あなたいがい むりですよ
+Please wait,
+Horiguchi.
+{PAGE}
+Frankly,
+only you are
+that strong.
+
+--- S08.M017 ---
+# JP | ・・・すきに しろ
+# JP | オレは やってない
+# JP | しらべれば すぐわかる
+Think what
+you like.
+Not guilty.
+{PAGE}
+Investigate
+and you'll
+know soon.
+
+--- S08.M018 ---
+# JP | そのうち けいびいんが
+# JP | みっしつに きづいて
+# JP | けいさつを よんでくれた
+A guard soon
+noticed us &
+got police.
+
+--- S08.M019 ---
+# JP | もうり こごろうの
+# JP | すいりと あって
+# JP | ほりぐちは
+# JP | {PAGE}
+# JP | いったんは たいほ
+# JP | されたが すぐに
+# JP | しゃくほうと なった
+As Kogoro
+deduced,
+Horiguchi
+{PAGE}
+was arrested
+briefly, but
+soon freed.
+
+--- S08.M020 ---
+# JP | ・・・けいぶ たちは
+# JP | ぜんりょくで じけんに
+# JP | とりくんで いたが
+# JP | {PAGE}
+# JP | けっきょく なにも
+# JP | わからず この じけんは
+# JP | めいきゅういりと なった<00>
+The police
+worked hard
+on the case,
+{PAGE}
+but learned
+nothing. It
+went cold...<00>
+
+--- S08.M021 ---
+# JP | さあ かんねんして・・・
+# JP | ・・・あ あれ！
+# JP | いない・・・
+# JP | {PAGE}
+# JP | まいったな・・・
+# JP | さがして こないと
+# JP | ・・・
+Now, confess
+...Huh!?
+Gone...
+{PAGE}
+Damn...
+I'll have to
+find them...
+
+--- S08.M022 ---
+# JP | ふう・・・
+# JP | ・・・しっかり しろよ
+# JP | めいたんてい
+Phew...
+Get a grip,
+Detective.
+
+--- S08.M023 ---
+# JP | あなたです・・・
+# JP | って オーナーは
+# JP | もう しんでるぞ
+It's you...
+The owner is
+dead!
+
+--- S08.M024 ---
+# JP | ・・・・・・・・・・
+..........
+
+--- S08.M025 ---
+# JP | ・・・ブツ ブツ ブツ
+# JP | ・・・・・・・・・・
+...Mutter...
+..........
+
+--- S08.M026 ---
+# JP | きこえない フリをしても
+# JP | ムダですよ たむらさん
+# JP | {PAGE}
+# JP | はじめから あなたが
+# JP | いちばん
+# JP | あやしかったんだ
+Playing deaf
+is useless,
+Mr. Tamura.
+{PAGE}
+You were the
+top suspect
+all along.
+
+--- S08.M027 ---
+# JP | さあ かんねんして
+# JP | もらいましょうか！
+Now, time to
+confess!
+
+--- S08.M028 ---
+# JP | ！
+# JP | ・・・っっ！
+!
+...Nnh!
+
+--- S08.M029 ---
+# JP | ・・・？
+# JP | ようすが へんだな
+...?
+Seems odd.
+
+--- S08.M030 ---
+# JP | ・・・・・・・・・・
+# JP | {PAGE}
+# JP | {T:0C,01}
+# JP | ！？
+..........
+{PAGE}
+{T:0C,01}
+!?
+
+--- S08.M031 ---
+# JP | そ そんな！！<00>
+N-no way!!<00>
+
+--- S08.M032 ---
+# JP | ええっ！？
+What!?
+
+--- S08.M033 ---
+# JP | そんな！！
+No way!!
+
+--- S08.M034 ---
+# JP | ・・・たぶん あなたは
+# JP | {R:0E}
+# JP | と ふたりで
+# JP | この けいかくを たてた
+# JP | {PAGE}
+# JP | もっとも あやしいのは
+# JP | その くるまいすの
+# JP | なかだ
+...You and
+{R:0E}
+ made
+this plan.
+{PAGE}
+Most dubious
+is in the
+wheelchair.
+
+--- S08.M035 ---
+# JP | （・・・まてよ あんな
+# JP |  ところに そいつが
+# JP |  あったとして・・・）
+# JP | {PAGE}
+# JP | （ぶんかいした それを
+# JP |  くむには じかんが
+# JP |  かかりすぎる・・・）
+(...Wait. If
+ it was put
+ there...)
+{PAGE}
+(Assembling
+ it takes
+ too long)
+
+--- S08.M036 ---
+# JP | ごめんなさい
+# JP | やっぱり いまの
+# JP | ナシに して！
+Sorry!
+Forget what
+I said!
+
+--- S08.M037 ---
+# JP | このあと オレたちは
+# JP | けいさつに
+# JP | たすけられたが・・・
+# JP | {PAGE}
+# JP | おっちゃんは しばらく
+# JP | めんぼく まるつぶれに
+# JP | なっちまった・・・
+# JP | {PAGE}
+# JP | ・・・ごめんな
+# JP | おっちゃん・・・<00>
+Later the
+police saved
+us, but...
+{PAGE}
+Uncle lost
+face for
+a while...
+{PAGE}
+...Sorry,
+Uncle...<00>
+
+--- S08.M038 ---
+# JP | かくれても むだです
+# JP | さあ おとなしく
+# JP | でてきなさい！
+# JP | {PAGE}
+# JP | ・・・・・・・・・・
+Hiding is
+useless! Now
+come out!
+{PAGE}
+..........
+
+--- S08.M039 ---
+# JP | きゃあああっ！！
+Eeeek!!
+
+--- S08.M040 ---
+# JP | らん！？
+# JP | どうしたんだ！？
+Ran!?
+What is it!?
+
+--- S08.M041 ---
+# JP | おとうさん たいへんよ！
+# JP | {PAGE}
+# JP | い・・・ いま そこに
+# JP | おとこの ひとの
+# JP | したいが・・・！！
+Dad! It's
+awful!
+{PAGE}
+J-just now,
+a man's body
+was there!!
+
+--- S08.M042 ---
+# JP | な なんだって！？<00>
+W-what!?<00>
+
+--- S08.M043 ---
+# JP | なんだって！？
+What!?
+
+--- S08.M044 ---
+# JP | つまり
+# JP | こういうこと ですよ
+In other
+words, it's
+like this.
+
+--- S08.M045 ---
+# JP | じつは <08>
+# JP | は
+# JP | いきて いるんですよ
+Yes, <08>
+{R:01}
+is alive!
+
+--- S08.M046 ---
+# JP | さあ でてきて
+# JP | もらいましょうか
+# JP | {R:08}
+# JP | ！
+Come on out,
+{R:08}
+!
+
+--- S08.M047 ---
+# JP | オレたちは ひっしに
+# JP | たえこさんを さがした
+# JP | {PAGE}
+# JP | しばらくして
+# JP | ほりぐちさんが
+# JP | ホラーハウスで
+We searched
+desperately
+for Taeko...
+{PAGE}
+Soon after,
+Horiguchi,
+at the House
+
+--- S08.M048 ---
+# JP | ちかへ いける
+# JP | かいだんを はっけんした
+# JP | {PAGE}
+# JP | そこで オレたちが
+# JP | みたものは・・・
+found stairs
+going below.
+{PAGE}
+What we saw
+there was...
+
+--- S08.M049 ---
+# JP | だんとうだいの そばで
+# JP | おおくぼさんの くびを
+# JP | だきしめ
+# JP | {PAGE}
+# JP | いきたえていた
+# JP | たえこさんの
+# JP | すがた だった・・・
+By the
+guillotine,
+Okubo's head
+{PAGE}
+was clutched
+by Taeko,
+dead there.
+
+--- S08.M050 ---
+# JP | なぜ かのじょが
+# JP | ひとを 3にんも
+# JP | ころしたのか・・・
+# JP | {PAGE}
+# JP | どんな りゆうが
+# JP | あったのかは
+# JP | けっきょく わからず
+Why did she
+kill three
+people...?
+{PAGE}
+What reason
+she had was
+never known,
+
+--- S08.M051 ---
+# JP | じけんは たえこさんが
+# JP | はんにんと いうことしか
+# JP | わからなかった・・・<00>
+We only knew
+Taeko was
+the killer…<00>
+
+--- S08.M052 ---
+# JP | そうだよ！ オーナー
+# JP | だけは かんぺきに
+# JP | しんでたじゃ ねーか！<00>
+Right! Only
+the owner
+truly died!<00>
+
+--- S08.M053 ---
+# JP | し しんでる！！
+D-dead!!
+
+--- S08.M054 ---
+# JP | そこには なくなった
+# JP | はずの だんとうだいが
+# JP | {R:0F}
+# JP | {R:02}
+# JP | ・・・？
+The vanished
+guillotine…
+{R:0F}
+{R:02}
+...?

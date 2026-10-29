@@ -1,0 +1,506 @@
+# STREAM 07  (bank 4 @6868)  -- 44 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S07.M000 ---
+# JP | ・・・コナン だっけ？
+# JP | {PAGE}
+# JP | こどもが こんなところに
+# JP | くるもんじゃ ないぞ
+...Conan,
+was it?
+{PAGE}
+This is no
+place for a
+child.
+
+--- S07.M001 ---
+# JP | ごめんなさい
+# JP | ところで おじさんは
+# JP | なにを してるの？
+Sorry! What
+are you up
+to, mister?
+
+--- S07.M002 ---
+# JP | ・・・おにいさん だろ？
+...Call me
+big brother,
+got it?
+
+--- S07.M003 ---
+# JP | ご ごめんなさい
+S-sorry!
+
+--- S07.M004 ---
+# JP | まあ いい・・・
+# JP | ちょっとな・・・
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:03}
+# JP | ・・・ここに あった
+# JP | だんとうだいが
+# JP | なくなっている・・・
+Forget it...
+Just looking
+{PAGE}
+{R:0F}
+{R:03}
+...The
+guillotine's
+gone…
+
+--- S07.M005 ---
+# JP | だんとうだい？
+# JP | ギロチンの こと？
+Scaffold?
+You mean the
+guillotine?
+
+--- S07.M006 ---
+# JP | ああ・・・ オーナーが
+# JP | がいこくで ゆにゅうした
+# JP | いわくつきだ そうだ
+# JP | {PAGE}
+# JP | ・・・どこへ
+# JP | いったんだろう？
+Yeah. Owner
+imported it,
+a cursed one
+{PAGE}
+...Where did
+it go?
+
+--- S07.M007 ---
+# JP | ・・・ここに あった
+# JP | だんとうだいが
+# JP | なくなっている・・・
+# JP | {PAGE}
+# JP | ・・・どこへ
+# JP | いったんだろう？
+...The
+guillotine's
+gone...
+{PAGE}
+...Where did
+it go?
+
+--- S07.M008 ---
+# JP | ちょっと このはこを
+# JP | しらべてみるか・・・
+Let me check
+this box...
+
+--- S07.M009 ---
+# JP | あれ？
+# JP | くびを おく ばしょに
+# JP | あなが あいている
+# JP | {PAGE}
+# JP | はこの なかに
+# JP | ちが・・・？
+# JP | くらくて よく みえない
+Huh? There's
+a hole where
+heads go...
+{PAGE}
+Blood in the
+box...? Too
+dark to see.
+
+--- S07.M010 ---
+# JP | きゃあああっ！！
+# JP | だ だれか！！
+Eeeek!!
+S-somebody!!
+
+--- S07.M011 ---
+# JP | らん！？
+# JP | なにか あったのか！？<03>
+# JP | {R:00}
+Ran!?
+What is it!?<03>
+{R:00}
+
+--- S07.M012 ---
+# JP | コナンくんが おそいから
+# JP | しんぱいで ようすを
+# JP | みに きたら・・・
+Conan was so
+late, so I
+came to see,
+{PAGE}
+and then...
+
+--- S07.M013 ---
+# JP | したいが あったって
+# JP | わけか・・・
+So there was
+a body...
+
+--- S07.M014 ---
+# JP | こ このふくは
+# JP | おおくぼ・・・
+That outfit
+is Okubo's
+
+--- S07.M015 ---
+# JP | なに！？
+# JP | ということは
+# JP | おおくぼさんも・・・
+What!?
+That means
+Okubo too...
+
+--- S07.M016 ---
+# JP | みんな
+# JP | ここにいては あぶない
+# JP | ひなん するぞ
+It's unsafe
+here. We're
+moving out!
+
+--- S07.M017 ---
+# JP | でも・・・！！
+But...!!
+
+--- S07.M018 ---
+# JP | だいじょうぶさ
+# JP | よるに なっても
+# JP | いりぐちが あかなければ
+# JP | {PAGE}
+# JP | そとにいる けいびいんが
+# JP | なんらかの てを
+# JP | うって くれるだろう
+# JP | {PAGE}
+# JP | それまで なんとか
+# JP | もちこたえるんだ
+It's okay.
+If the door
+stays shut
+{PAGE}
+after dark,
+the guards
+outside will
+{PAGE}
+act somehow.
+Until then,
+hold out.
+
+--- S07.M019 ---
+# JP | ・・・・・・・・・・
+..........
+
+--- S07.M020 ---
+# JP | はじめに オーナーの
+# JP | くびを みたのは
+# JP | あの はこの うえ・・・
+# JP | {PAGE}
+# JP | そのあと いりぐちの
+# JP | ちかくで からだが
+# JP | はっけん される・・・
+First the
+owner's head
+on the box
+{PAGE}
+Then a body
+found near
+the entrance
+
+--- S07.M021 ---
+# JP | つぎに たえこさんの
+# JP | からだだけが
+# JP | みつかり・・・
+# JP | {PAGE}
+# JP | そのあと また
+# JP | はこのうえに くびが
+# JP | 3つ おいてあった・・・
+Next, only
+Taeko's body
+was found...
+{PAGE}
+Then three
+heads sat on
+the box...
+
+--- S07.M022 ---
+# JP | そして こんどは
+# JP | おおくぼさんが
+# JP | くびを きられている
+# JP | {PAGE}
+# JP | これで オレたちが
+# JP | もくげきした
+# JP | したいは・・・
+And now
+Okubo's been
+beheaded...
+{PAGE}
+So far, the
+bodies we
+witnessed...
+
+--- S07.M023 ---
+# JP | くびが 3つ
+# JP | からだが 3つ・・・
+# JP | {PAGE}
+# JP | みずほさんの からだと
+# JP | おおくぼさんの くびを
+# JP | みていない・・・
+# JP | {PAGE}
+# JP | それに きえたという
+# JP | だんとうだい・・・
+3 heads,
+3 bodies...
+{PAGE}
+Unseen:
+Mizuho's
+body, and
+{PAGE}
+Okubo's head
+Plus the
+guillotine…
+
+--- S07.M024 ---
+# JP | だんとうだいの いちと
+# JP | はこの いち・・・
+# JP | {PAGE}
+# JP | でぐちと いりぐちは
+# JP | かなり ちかい いちに
+# JP | ある・・・
+Position of
+the scaffold
+and box...
+{PAGE}
+The exit and
+entrance are
+close by...
+
+--- S07.M025 ---
+# JP | ・・・おちついて
+# JP | かんがえてみる
+# JP | ひつようが あるな
+# JP | {PAGE}
+# JP | それと もういちど
+# JP | ホラーハウスを
+# JP | しらべて みよう
+...I need to
+calm down
+and think.
+{PAGE}
+Let's search
+the Horror
+House again.
+
+--- S07.M026 ---
+# JP | コナン！ あぶないから
+# JP | ひなんしろと
+# JP | いったのに！
+# JP | {PAGE}
+# JP | {T:02,00}
+# JP | しょうがない やつだな
+# JP | おい オレから
+# JP | はなれるなよ！
+Conan!
+I told you
+to evacuate!
+{PAGE}
+{T:02,00}
+Hopeless...
+Stay by me!
+
+--- S07.M027 ---
+# JP | ・・・また おまえか！
+# JP | {PAGE}
+# JP | はやく みんなの
+# JP | ところに もどれ！
+...Again?!
+{PAGE}
+Go back to
+the others
+right now!
+
+--- S07.M028 ---
+# JP | ほりぐちさん
+# JP | あなたも ひなん
+# JP | したほうが いい
+# JP | {PAGE}
+# JP | はんにんは どうやら
+# JP | じゅうぎょういん ばかり
+# JP | ねらっている ようだ
+Horiguchi,
+you should
+evacuate too
+{PAGE}
+The culprit
+is after the
+staff only.
+
+--- S07.M029 ---
+# JP | ええ・・・
+# JP | わかってます
+# JP | ・・・でも・・・
+# JP | {PAGE}
+# JP | オレも・・・
+# JP | おおくぼと
+# JP | おなじように・・・
+# JP | {PAGE}
+# JP | みずほの かたきを
+# JP | うちたいんです・・・
+Yes...
+I know...
+But...
+{PAGE}
+Like Okubo,
+I...
+{PAGE}
+I want to
+avenge
+Mizuho...
+
+--- S07.M030 ---
+# JP | （そうか
+# JP |  ほりぐちさんと
+# JP |  みずほさんは・・・）
+# JP | {PAGE}
+# JP | {T:00,00}
+# JP | ねえ おおくぼさんと
+# JP | たえこさんって
+# JP | つきあって いたの？
+(I see...
+ Horiguchi &
+ Mizuho...)
+{PAGE}
+{T:00,00}
+Were Okubo
+and Taeko
+dating?
+
+--- S07.M031 ---
+# JP | いや・・・
+# JP | つきあっていた
+# JP | わけじゃ ないんだ
+# JP | {PAGE}
+# JP | あいつは ちょうしが
+# JP | よくてな・・・
+# JP | うわきもの だった
+No...
+Not exactly
+dating.
+{PAGE}
+He was glib,
+a womanizer.
+
+--- S07.M032 ---
+# JP | ・・・そういえば
+# JP | あいつ みずほにも
+# JP | いいよって いたな・・・
+# JP | {PAGE}
+# JP | オレが いちど
+# JP | どなりつけた ことが
+# JP | あったっけ・・・
+Now that I
+think of it,
+he hit on
+{PAGE}
+Mizuho too…
+I yelled at
+him once...
+
+--- S07.M033 ---
+# JP | ・・・まあ いい
+# JP | いまは ひなんしたほうが
+# JP | よさそうだ・・・ いこう
+...Whatever.
+We'd better
+get out now.
+
+--- S07.M034 ---
+# JP | ん？
+# JP | どうしたんだ？ コナン
+Hm? What is
+it, Conan?
+
+--- S07.M035 ---
+# JP | おじさん ここ
+# JP | ぜったい あやしいと
+# JP | おもわない？
+Uncle, isn't
+this place
+suspicious?
+
+--- S07.M036 ---
+# JP | また おまえは・・・
+# JP | いまは それどころじゃ
+# JP | ないだろう
+You again...
+Not the time
+for this!
+
+--- S07.M037 ---
+# JP | ・・・もうりさん
+# JP | このこの いうことも
+# JP | もっともだ
+# JP | {PAGE}
+# JP | すこしでも あやしい
+# JP | ばしょは しらべて
+# JP | みましょう
+...Mouri,
+the kid has
+a point.
+{PAGE}
+Let's check
+any suspect
+place.
+
+--- S07.M038 ---
+# JP | ・・・・・・・・・・
+# JP | ・・・ん？
+# JP | {PAGE}
+# JP | {T:0C,02}
+# JP | もうりさん！
+# JP | これ うごきますよ！
+..........
+...Hm?
+{PAGE}
+{T:0C,02}
+Mr. Mouri!
+This moves!
+
+--- S07.M039 ---
+# JP | え？
+Huh?
+
+--- S07.M040 ---
+# JP | ほんとだ！
+# JP | ほりぐちさん
+# JP | うごかして みましょう！
+It does!
+Horiguchi,
+let's push!
+
+--- S07.M041 ---
+# JP | ええ！
+# JP | せーの・・・！
+Right! Heave
+ho...!
+
+--- S07.M042 ---
+# JP | こ こんなところに
+# JP | かいだんが・・・！？
+S-stairs in
+a place like
+this...!?
+
+--- S07.M043 ---
+# JP | と とにかく
+# JP | おりてみよう！
+# JP | {PAGE}
+# JP | ほりぐちさんは
+# JP | うえにいる みんなを
+# JP | よんできてくれ！
+A-anyway,
+let's go
+down!
+{PAGE}
+Horiguchi,
+fetch the
+others!

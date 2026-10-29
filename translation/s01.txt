@@ -458,8 +458,9 @@ Hee hee hee!
 You blew it!
 Ha, loser!
 {PAGE}
-Your score:
-{07} times!
+You mimicked
+me <07>
+ times!
 Cheer up!
 {PAGE}
 {R:13}
@@ -510,8 +511,9 @@ Heh heh...
 Fall behind?
 Too slow!
 {PAGE}
-Your score:
-{07} times!
+You mimicked
+me <07>
+ times!
 Cheer up!
 {PAGE}
 {R:13}
