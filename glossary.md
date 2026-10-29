@@ -13,9 +13,9 @@ are split across lines when a 12-glyph line cannot hold the full name.
 | 04 | Ayumi Yoshida | |
 | 05 | Mitsuhiko Tsuburaya | |
 | 07 | Genji Nobuhara (park owner) | |
-| 11 | woman, long black hair | identify from context |
+| 11 | Taeko Fujimoto (designer; the culprit) -- verified streams 9/10 | |
 | 12 | Ken Horiguchi (mechanic) -- verified in stream 7 | also used by the mirror-room taunter in stream 1 |
-| 17 | Shinichi Kudo | |
+| 17 | Shinichi Kudo (playable in the juggling mini-game) | |
 | 18 | ghost | |
 | 20 | butterfly | |
 | (letter icon) | invitation letter text | shown when no tag is set after the letter messages |
@@ -32,3 +32,6 @@ Amusement Park Murder Case").
 <=12 glyphs per line, 3 lines per page (JP has a few 4-5 line pages in special windows), <=128 bytes per message
 (each line costs len+2 bytes). Charset: A-Z a-z 0-9 ! ? , . ' " : ; - ( ) / & + …
 Thought bubbles in the JP are wrapped in （ ）; use ( ) in English.
+
+## Mini-game / UI terms (stream 11)
+Crane game (とるとるキャッチャー), Skateboard (たいかん スケボー), soccer-ball juggling, mirror-copy game. Jewel "Nile's Tear" (ナイルの なみだ, worth several hundred million yen -- price dropped for space).

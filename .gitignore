@@ -1,3 +1,4 @@
 /rom/
 /tools/*.gb
 /tools/__pycache__
+/tools/translation

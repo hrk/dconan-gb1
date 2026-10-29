@@ -1,0 +1,606 @@
+# STREAM 11  (bank 5 @4000)  -- 45 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S11.M000 ---
+# JP | とるとるキャッチャー だ
+# JP |  やって みる
+# JP |  やらない<0A>
+# JP | {R:00}
+Crane game!
+ Play
+ Skip<0A>
+{R:00}
+
+--- S11.M001 ---
+# JP | そうさの しかたか・・・
+# JP |  よまない
+# JP |  よむ<0A>
+# JP | {R:00}
+Controls...?
+ Skip
+ Read<0A>
+{R:00}
+
+--- S11.M002 ---
+# JP | まず じゅうじボタンの
+# JP | ひだりキーを
+# JP | おしっぱなしに する
+# JP | {PAGE}
+# JP | キーを はなした
+# JP | ところで
+# JP | レバーが とまる
+First, hold
+the D-pad
+to the left.
+{PAGE}
+Let go and
+the lever
+stops there.
+
+--- S11.M003 ---
+# JP | つぎに じゅうじボタンの
+# JP | うえキーを
+# JP | おしっぱなしに する
+# JP | {PAGE}
+# JP | キーを はなした
+# JP | ところで
+# JP | レバーが とまる
+Next, hold
+the D-pad
+upward.
+{PAGE}
+Let go and
+the lever
+stops there.
+
+--- S11.M004 ---
+# JP | あとは レバーが
+# JP | もどって くるのを まつ
+# JP | {PAGE}
+# JP | レバーを うまく
+# JP | そうさすれば けいひんは
+# JP | あなたのもの！ ・・・か
+Wait for the
+lever to
+return.
+{PAGE}
+Work it well
+to win the
+prize...huh?
+
+--- S11.M005 ---
+# JP | それじゃ やってみるか
+Let's try it
+
+--- S11.M006 ---
+# JP | {R:02}
+# JP | おーし つぎは・・・<00>
+{R:02}
+OK, next...<00>
+
+--- S11.M007 ---
+# JP | {R:02}
+# JP | ・・・・・・・・・・<00>
+{R:02}
+..........<00>
+
+--- S11.M008 ---
+# JP | {R:02}
+# JP | {T:00,02}
+# JP | {R:0F}
+# JP | {R:15}
+# JP | やった！<04>
+# JP | {R:20}
+# JP | {R:0C}
+# JP | {T:00,00}
+# JP | {R:00}
+{R:02}
+{T:00,02}
+{R:0F}
+{R:15}
+I did it!<04>
+{R:20}
+{R:0C}
+{T:00,00}
+{R:00}
+
+--- S11.M009 ---
+# JP | {R:04}
+# JP | {R:04}
+# JP | {R:02}
+# JP | {R:04}
+# JP | {R:04}
+# JP | {R:10}
+# JP | {R:00}
+# JP | {R:00}
+# JP | {R:04}
+# JP | {R:04}
+# JP | {R:11}
+# JP | {R:04}
+# JP | {R:04}
+# JP | {R:0F}
+# JP | {R:0B}
+# JP | {R:04}
+# JP | {R:04}
+# JP | チッ・・・
+# JP | しっぱい したぜ
+{R:04}
+{R:04}
+{R:02}
+{R:04}
+{R:04}
+{R:10}
+{R:00}
+{R:00}
+{R:04}
+{R:04}
+{R:11}
+{R:04}
+{R:04}
+{R:0F}
+{R:0B}
+{R:04}
+{R:04}
+Tch...
+Failed that.
+
+--- S11.M010 ---
+# JP | {T:00,01}
+# JP | こ・・・ これは！！
+# JP | じか すうおくえんの
+# JP | ナイルの なみだ！？
+# JP | {PAGE}
+# JP | {T:00,02}
+# JP | ・・・が こんなところに
+# JP | あるわけ ねーよな
+# JP | {PAGE}
+# JP | {T:00,00}
+# JP | {R:00}
+{T:00,01}
+Th-this...!!
+Nile's Tear,
+priceless!?
+{PAGE}
+{T:00,02}
+...As if!
+Not here.
+{PAGE}
+{T:00,00}
+{R:00}
+
+--- S11.M011 ---
+# JP | {T:00,00}
+# JP | サッカーボールは
+# JP | なにかに つかえそうだな
+{T:00,00}
+A soccer
+ball might
+be useful.
+
+--- S11.M012 ---
+# JP | もう おわりか
+# JP | けっかは
+# JP | {R:09}
+# JP | {R:02}
+# JP | {R:07}
+# JP | 0てん・・・
+Is it over?
+Result:
+{R:09}
+{R:02}
+{R:07}
+0 points...
+
+--- S11.M013 ---
+# JP | {T:00,02}
+# JP | {R:0F}
+# JP | {R:0D}
+# JP | やった！！
+# JP | パーフェクトだ！！<03>
+# JP | {R:00}
+{T:00,02}
+{R:0F}
+{R:0D}
+I did it!!
+Perfect!!<03>
+{R:00}
+
+--- S11.M014 ---
+# JP | {T:00,00}
+# JP | まあ ぼちぼち・・・
+# JP | って とこかな？<03>
+# JP | {R:00}
+{T:00,00}
+Not bad...
+I guess?<03>
+{R:00}
+
+--- S11.M015 ---
+# JP | {T:00,01}
+# JP | 1コも とれねーのに
+# JP | おわっちまったのかよ！？<03>
+# JP | {R:00}
+{T:00,01}
+I didn't get
+even one and
+it's over!?<03>
+{R:00}
+
+--- S11.M016 ---
+# JP | {R:02}
+# JP | わかったか？
+# JP |  わかった
+# JP |  わからない<0A>
+# JP | {R:00}
+{R:02}
+Got it?
+ Got it
+ No idea<0A>
+{R:00}
+
+--- S11.M017 ---
+# JP | ふう・・・ しかたねーな
+# JP | おしえて やるよ
+Phew...
+Fine, I'll
+teach you.
+
+--- S11.M018 ---
+# JP | {R:02}
+# JP | よーし つぎは・・・
+{R:02}
+OK, next...
+
+--- S11.M019 ---
+# JP | {R:0F}
+# JP | {R:14}
+# JP | こっちだ！
+# JP | ・・・やってみな<03>
+# JP | {R:00}
+{R:0F}
+{R:14}
+Over here!
+...Try it.<03>
+{R:00}
+
+--- S11.M020 ---
+# JP | {R:0F}
+# JP | {R:14}
+# JP | こっちだ！ いっとくけど
+# JP | かがみに うつるときの
+# JP | ようりょうだぜ いいか？<03>
+# JP | {R:00}
+{R:0F}
+{R:14}
+Over here!
+Act like a
+mirror, OK?<03>
+{R:00}
+
+--- S11.M021 ---
+# JP | {R:02}
+# JP | よーし さいごは・・・
+{R:02}
+OK, last...
+
+--- S11.M022 ---
+# JP | {R:02}
+# JP | OK！
+# JP | こういう ふうに
+# JP | まねするんだぜ
+{R:02}
+OK!
+Copy me
+like this!
+
+--- S11.M023 ---
+# JP | {R:0F}
+# JP | {R:14}
+# JP | まず オレが みぎを
+# JP | むいたら おまえも むく
+# JP | ・・・やってみな<03>
+# JP | {R:00}
+{R:0F}
+{R:14}
+When I turn
+right, so do
+you. Try it.<03>
+{R:00}
+
+--- S11.M024 ---
+# JP | {T:01,01}
+# JP | それを わたしに
+# JP | ちょーだい！
+# JP | {R:0C}
+# JP | {T:00,01}
+# JP | らんねーちゃん！？
+# JP | どっから あらわれた！？
+# JP | {PAGE}
+# JP | {T:01,02}
+# JP | ふっふっふ・・・
+# JP | {R:0D}
+{T:01,01}
+Give that
+to me!
+{R:0C}
+{T:00,01}
+Sis Ran!?
+Where from!?
+{PAGE}
+{T:01,02}
+Heh heh...
+{R:0D}
+
+--- S11.M025 ---
+# JP | {T:00,00}
+# JP | ・・・それ
+# JP | どーするの？
+# JP | {PAGE}
+# JP | {T:01,02}
+# JP | ふっふっふ・・・
+# JP | な・い・しょ！
+# JP | {PAGE}
+# JP | {T:00,00}
+# JP | {R:00}
+{T:00,00}
+...What are
+you doing
+with that?
+{PAGE}
+{T:01,02}
+Heh heh...
+Se-cret!
+{PAGE}
+{T:00,00}
+{R:00}
+
+--- S11.M026 ---
+# JP | {T:00,00}
+# JP | {C:00}
+# JP | たいかん スケボー だ
+# JP |  やって みる
+# JP |  やらない<0A>
+# JP | {R:00}
+{T:00,00}
+{C:00}
+Skateboard!
+ Try it
+ Skip it<0A>
+{R:00}
+
+--- S11.M027 ---
+# JP | そうさの しかたか・・・
+# JP |  よまない
+# JP |  よむ<0A>
+# JP | {R:00}
+Controls...?
+ Skip
+ Read<0A>
+{R:00}
+
+--- S11.M028 ---
+# JP | このゲームは
+# JP | ゴールまでの じかんを
+# JP | きそう ものです
+# JP | {PAGE}
+# JP | コースにある ポールを
+# JP | じゅうじキーを つかって
+# JP | ジグザグの うごきで
+This game is
+a race to
+the goal.
+{PAGE}
+Use D-pad to
+zigzag past
+the poles
+
+--- S11.M029 ---
+# JP | さあ キミも
+# JP | さっそく チャレンジ！
+# JP | ・・・か よーし いくぜ
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+Now you can
+try it too!
+...OK, go!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S11.M030 ---
+# JP | {T:00,02}
+# JP | {C:00}
+# JP | あーあ コースアウト
+# JP | しちまったぜ・・・
+# JP | ゲーム オーバーか
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{T:00,02}
+{C:00}
+Aww, I went
+off course…
+Game over.
+{PAGE}
+{R:13}
+{R:00}
+
+--- S11.M031 ---
+# JP | {T:00,02}
+# JP | {C:00}
+# JP | {R:00}
+{T:00,02}
+{C:00}
+{R:00}
+
+--- S11.M032 ---
+# JP | {T:11,00}
+# JP | {C:00}
+# JP | やっと とうじょう
+# JP | できたぜ・・・ いっつも
+# JP | コナンの まま だからな
+# JP | {PAGE}
+# JP | さーて・・・ やるか
+# JP |  いくぜ！
+# JP |  どう やるんだっけ<0A>
+# JP | {R:00}
+{T:11,00}
+{C:00}
+Finally...!
+Always stuck
+as Conan...
+{PAGE}
+Now then...
+ Let's go!
+ Controls?<0A>
+{R:00}
+
+--- S11.M033 ---
+# JP | えーっと・・・
+# JP | じゅうじキーで からだの
+# JP | むきと いちを かえて
+# JP | {PAGE}
+# JP | Aボタンで ボールを
+# JP | はじいて リフティングだ
+# JP | どのくらい つづくかな
+Um... D-pad
+turns and
+moves me,
+{PAGE}
+A hits the
+ball: juggle
+how long?
+
+--- S11.M034 ---
+# JP | {R:00}
+{R:00}
+
+--- S11.M035 ---
+# JP | ボールを おとすと
+# JP | ゲーム オーバーだ
+# JP | Aボタンで はじまるぜ！
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+Drop it and
+it's over.
+A to start!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S11.M036 ---
+# JP | {R:02}
+# JP | {T:11,00}
+# JP | {C:00}
+# JP | {R:00}
+{R:02}
+{T:11,00}
+{C:00}
+{R:00}
+
+--- S11.M037 ---
+# JP | うーん・・・
+# JP | ぜっふちょー って
+# JP | ヤツだな・・・
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+Hmm...
+Total slump,
+I'd say...
+{PAGE}
+{R:13}
+{R:00}
+
+--- S11.M038 ---
+# JP | ま・・・ まあ
+# JP | こーゆー ときも
+# JP | あるさ
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+W-well...
+this stuff
+happens.
+{PAGE}
+{R:13}
+{R:00}
+
+--- S11.M039 ---
+# JP | おっ！ やったあ！
+# JP | ここまで やれれば
+# JP | じょーでき かな
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+Yes! Getting
+this far is
+pretty good!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S11.M040 ---
+# JP | {R:0F}
+# JP | {R:15}
+# JP | おーっし
+# JP | ぜっこーちょー だぜ！！
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{R:0F}
+{R:15}
+All right!
+I'm in top
+form!!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S11.M041 ---
+# JP | こうごに つうか します
+# JP | うまく つうか しないと
+# JP | {PAGE}
+# JP | ペナルティと なり
+# JP | 3びょう かさん
+# JP | されます
+Go through
+alternately.
+If you miss,
+{PAGE}
+you get a
+3-second
+penalty.
+
+--- S11.M042 ---
+# JP | Aボタンを タイミングを
+# JP | はかって うまく おすと
+# JP | かそく します
+# JP | {PAGE}
+# JP | Bボタンが ブレーキです
+# JP | コースから はずれると
+# JP | ゲーム オーバーです
+Press A with
+good timing
+to speed up.
+{PAGE}
+B brakes.
+Off course:
+game over.
+
+--- S11.M043 ---
+# JP | {R:00}
+{R:00}
+
+--- S11.M044 ---
+# JP | {R:02}
+# JP | OK！ Aボタンを
+# JP | おして スタートだ
+# JP | いくぜ！
+{R:02}
+OK! Press A
+to start!
+Here I go!

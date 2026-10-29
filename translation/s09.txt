@@ -1,0 +1,489 @@
+# STREAM 09  (bank 4 @75B2)  -- 54 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S09.M000 ---
+# JP | え！？
+# JP | オ オレ！？
+Huh!?
+M-me!?
+
+--- S09.M001 ---
+# JP | あなたには すっかり
+# JP | だまされましたよ
+# JP | {PAGE}
+# JP | あなたは だんとうだいの
+# JP | はなしを だれかに
+# JP | きかせ
+You had me
+completely
+fooled!
+{PAGE}
+You told of
+the scaffold
+to someone,
+
+--- S09.M002 ---
+# JP | わんりょくが なくとも
+# JP | ころせる しゅだんを
+# JP | ようい したのでは？
+and found a
+way to kill
+though weak?
+
+--- S09.M003 ---
+# JP | なに いってる！！
+# JP | オレが・・・ みずほを
+# JP | ころせる わけがない！！
+What're you
+saying!! Me,
+hurt Mizuho?
+{PAGE}
+Never!!
+
+--- S09.M004 ---
+# JP | れんあいの もつれは
+# JP | じゅうぶん どうきに
+# JP | なりますよ
+Love tangles
+are motive
+enough.
+
+--- S09.M005 ---
+# JP | いいかげんに しろ！！
+# JP | しょうこも ないのに
+# JP | ふざけたこと いうな！！
+Cut it out!!
+No evidence,
+don't joke!!
+
+--- S09.M006 ---
+# JP | （しょうこ・・・
+# JP |  そういえば ないな）
+(Evidence...
+ Right, we
+ have none)
+
+--- S09.M007 ---
+# JP | この たいへんな ときに
+# JP | つまらん じょうだんを
+# JP | いうなよ！！
+At a time
+like this,
+no jokes!!
+
+--- S09.M008 ---
+# JP | しまった！！
+# JP | はりが ねー！！
+Uh-oh!!
+No needles!!
+
+--- S09.M009 ---
+# JP | やっと わかりましたよ
+# JP | ・・・<08>
+# JP | {R:01}
+# JP | はんにんは あなただ！
+I've got it!
+...<08>
+{R:01}
+It was you!
+
+--- S09.M010 ---
+# JP | なんだって！？
+What!?
+
+--- S09.M011 ---
+# JP | ・・・うそ！！
+...No way!!
+
+--- S09.M012 ---
+# JP | そんな・・・！！
+No way...!!
+
+--- S09.M013 ---
+# JP | ・・・さあ
+# JP | でてくるんだ！！
+# JP | {R:08}
+# JP | ！！
+...Come out,
+{R:08}
+!!
+
+--- S09.M014 ---
+# JP | ・・・だが
+# JP | {R:08}
+# JP | は
+# JP | でて こなかった
+# JP | {PAGE}
+# JP | しかたなく みんなで
+# JP | そうこを くまなく
+# JP | さがしたが
+...But
+{R:08}
+ never
+came out.
+{PAGE}
+So we all
+searched the
+storeroom,
+
+--- S09.M015 ---
+# JP | そうこの おくで
+# JP | はっけんした ものは
+# JP | ちのうみの なかの
+# JP | {PAGE}
+# JP | 4にんぶんの したい
+# JP | だけ だった・・・<00>
+At the back
+we found...
+in a sea of
+{PAGE}
+blood, only
+four corpses<00>
+
+--- S09.M016 ---
+
+--- S09.M017 ---
+
+--- S09.M018 ---
+# JP | ええっ！？
+What!?
+
+--- S09.M019 ---
+# JP | ・・・うそ！！
+...No way!!
+
+--- S09.M020 ---
+# JP | なぜだ！？
+Why!?
+
+--- S09.M021 ---
+# JP | たぶん まことさんと
+# JP | みどりさんは きょうはん
+# JP | なんですよ
+# JP | {PAGE}
+# JP | みどりさん あなた
+# JP | ほんとは あるけるんじゃ
+# JP | ないんですか？
+Maybe Makoto
+and Midori
+conspired.
+{PAGE}
+Midori, can
+you actually
+walk?
+
+--- S09.M022 ---
+# JP | あなたの あしを
+# JP | みて かくにんさせて
+# JP | もらいましょうか！
+Let me check
+your legs
+myself!
+
+--- S09.M023 ---
+# JP | ・・・だが
+# JP | みどりさんの あしには
+# JP | おおきな きずが あった
+# JP | {PAGE}
+# JP | オレは みどりさんを
+# JP | うたがい きずつかせて
+# JP | なかせて しまった
+...But
+Midori's leg
+bore a scar.
+{PAGE}
+I wrongly
+accused her
+and hurt her
+
+--- S09.M024 ---
+# JP | たしかに
+# JP | よく かんがえれば
+# JP | かれらには
+# JP | {PAGE}
+# JP | うたがわしい ところは
+# JP | なにも なかったのだ
+# JP | {PAGE}
+# JP | ・・・うかつに ひとを
+# JP | うたがうものじゃ ないな
+# JP | ・・・・・・・・・・<00>
+True, on
+reflection,
+they had
+{PAGE}
+nothing
+suspicious
+about them.
+{PAGE}
+...I mustn't
+doubt others
+..........<00>
+
+--- S09.M025 ---
+# JP | {R:00}
+{R:00}
+
+--- S09.M026 ---
+# JP | なに！？
+What!?
+
+--- S09.M027 ---
+# JP | なぜなら あなたは
+# JP | ここにいる ひとたちの
+# JP | なかで
+# JP | {PAGE}
+# JP | だんとうだいや ほかの
+# JP | ことについても いちばん
+# JP | くわしいからだ
+Because you,
+of all those
+present,
+{PAGE}
+know best
+about the
+guillotine.
+
+--- S09.M028 ---
+# JP | そこが ぎゃくに
+# JP | あやしいんですよ
+That's what
+makes you
+suspicious.
+
+--- S09.M029 ---
+# JP | ・・・めいたんていは
+# JP | しょうこが なくても
+# JP | ひとを うたがうのかよ
+# JP | {PAGE}
+# JP | うたがうのは かまわんが
+# JP | あとで はじを かくのは
+# JP | あんた だよ
+# JP | {PAGE}
+# JP | それでも いいのか？
+...A great
+sleuth needs
+no proof?
+{PAGE}
+Go on, but
+you'll end
+up ashamed.
+{PAGE}
+Is that OK?
+
+--- S09.M030 ---
+# JP | はじなど かきませんよ
+# JP | しらべれば わかる
+# JP | こと ですからね・・・
+No shame.
+A check will
+prove it...
+
+--- S09.M031 ---
+# JP | よーし いつもどおり
+# JP | おっちゃんを ねむらせて
+# JP | ・・・
+Time to put
+Uncle to
+sleep...
+
+--- S09.M032 ---
+# JP | しまった！！
+# JP | はりが ねー！！<00>
+Uh-oh!!
+No needles!!<00>
+
+--- S09.M033 ---
+# JP | {R:02}
+# JP | ・・・ん？
+# JP | どうした コナン
+{R:02}
+...Hm?
+What is it?
+
+--- S09.M034 ---
+# JP | ・・・・・・・・・・
+# JP | ごめん おっちゃん！！
+..........
+Sorry, Uncle
+
+--- S09.M035 ---
+# JP | な・・・！！
+# JP | ・・・・・・・・・・
+# JP | {R:0F}
+# JP | {R:0A}
+# JP | ドカ バキ バシッ！！
+W-what...!!
+..........
+{R:0F}
+{R:0A}
+Bam Pow Thud
+
+--- S09.M036 ---
+# JP | キュウ・・・
+Nnng...
+
+--- S09.M037 ---
+# JP | ふう・・・
+# JP | これで よし
+# JP | ・・・さてと
+Phew...
+That's that.
+...Now then.
+
+--- S09.M038 ---
+# JP | これで よし・・・
+# JP | おっちゃんの こえは
+# JP | 59ばん・・・
+All set...
+Uncle's tone
+is no. 59...
+
+--- S09.M039 ---
+# JP | カチ・・・
+# JP | カチ カチ・・・
+# JP | あー・・・ あー・・・
+Click...
+Click click
+Ah... ah...
+
+--- S09.M040 ---
+# JP | わかりましたよ
+# JP | この じけんの なぞも
+# JP | はんにんもね・・・
+# JP | {PAGE}
+# JP | はんにんは・・・
+# JP | あなただ！
+# JP | たえこさん！！
+I know the
+mystery and
+culprit too…
+{PAGE}
+The culprit
+is... you!
+Taeko!!
+
+--- S09.M041 ---
+# JP | た たえこさん！？
+T-Taeko!?
+
+--- S09.M042 ---
+# JP | ・・・い いきて
+# JP | いたのか！
+...She was
+alive!?
+
+--- S09.M043 ---
+# JP | そ そんな・・・
+N-no way...
+
+--- S09.M044 ---
+# JP | このひとが・・・
+# JP | パパを・・・！？
+She...
+killed
+Daddy...!?
+
+--- S09.M045 ---
+# JP | つまり こういう
+# JP | ことだったんですよ・・・
+This is how
+it went...
+
+--- S09.M046 ---
+# JP | たえこさんは
+# JP | いなくなった ふりを
+# JP | していた だけなんです
+# JP | {PAGE}
+# JP | そして はんこうを
+# JP | つづけて いたんだ
+Taeko only
+pretended to
+vanish.
+{PAGE}
+And she kept
+on with the
+murders.
+
+--- S09.M047 ---
+# JP | だが まだ
+# JP | わからない ことが
+# JP | いくつか あるんですよ
+# JP | {PAGE}
+# JP | それを せつめいして
+# JP | もらいましょうか！
+# JP | たえこさん！！
+Still, a few
+things are
+unclear.
+{PAGE}
+Explain them
+now, Taeko!!
+
+--- S09.M048 ---
+# JP | フ・・・
+# JP | せつめい ですって！？
+# JP | {PAGE}
+# JP | なぜ わたしが わざわざ
+# JP | せつめい しなければ
+# JP | ならないの！？
+Heh...
+Explain?!
+{PAGE}
+Why should I
+bother to
+explain?!
+
+--- S09.M049 ---
+# JP | あなた なんかに
+# JP | いう ひつようは ないわ
+# JP | それに・・・
+# JP | {PAGE}
+# JP | {T:0B,00}
+# JP | これで やっと・・・
+# JP | ・・・・・・・・・・
+# JP | グサッ！！
+I owe you no
+explanation.
+Besides...
+{PAGE}
+{T:0B,00}
+At last...
+..........
+Stab!!
+
+--- S09.M050 ---
+# JP | あっ！？
+Huh!?
+
+--- S09.M051 ---
+# JP | たえこさんは むねに
+# JP | ナイフを さして
+# JP | ぜつめい した・・・
+# JP | {PAGE}
+# JP | なぜ かのじょが
+# JP | ひとを 3にんも
+# JP | ころしたのか・・・
+Taeko died
+with a knife
+in her chest
+{PAGE}
+Why did she
+kill three
+people...?
+
+--- S09.M052 ---
+# JP | どんな りゆうが
+# JP | あったのかは
+# JP | けっきょく わからず
+What reason
+she had was
+never known,
+
+--- S09.M053 ---
+# JP | じけんは たえこさんが
+# JP | はんにんと いうことしか
+# JP | わからなかった・・・<00>
+We only knew
+Taeko was
+the killer…<00>

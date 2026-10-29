@@ -16,14 +16,18 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 
 ## Speakers / story context
 - [S1] OPEN  S05 M15-M16: who is accused as "not really father and child" and who answers ("my brother and I")? Wording may need changing.
-- [S2] PARTLY  Portrait 12 = Ken Horiguchi (S07 M38: he addresses Mouri with tag 12). Check the S01 mirror-room taunter (also tag 12 -- is it Horiguchi?). Portrait 11 (woman, long black hair) still unidentified.
+- [S2] DONE/PARTLY  Portrait 11 = Taeko, 12 = Ken Horiguchi, 17 = Shinichi (verified). Still check: S01 mirror-room taunter also uses tag 12 -- is it Horiguchi?
 - [S3] OPEN  S04 M10/M36/M37: Midori ("Daddy") vs Makoto ("Father") assignments are guesses.
 - [S4] OPEN  S05 M34: culprit's gender unknown -> neutral "they/their". Replace once known.
 - [S5] OPEN  S01 mirror-room taunter (tag 12) wording ("Hee hee hee!") -- tone check.
 - [S6] OPEN  Pronoun/gender for unnamed speakers throughout (no tags in many messages).
 
+- [L1] OPEN  Some lines were shortened for space; please flag any that lose meaning: S09 M02/M24/M29, S10 M00/M05, S11 M10 ("Nile's Tear, priceless!?" -- the JP states the jewel is worth several hundred million yen).
+- [L2] OPEN  Stream 11 mini-game menus use many raw control codes ({R:..}); check the crane / skateboard / juggling / mirror games' prompts and result messages in context (S11 M00-M44).
+- [L3] OPEN  The single-glyph ellipsis (…) is tiny on screen; I used it only where a line was 1 glyph too long. Consider redrawing it.
+
 ## Not yet done
 - [N1] Title/menu/config strings (bank 3, uncompressed): GAME START, PASSWORD ENTRY, QUIT, etc.
 - [N2] Staff credits (bank 2).
 - [N3] Text baked into graphics (backgrounds, title logo, menu scrolls) -- later MVP.
-- [N4] Streams 7-36 (in progress, see translation/ folder).
+- [N4] Streams 12-36 (in progress; streams 0-11 done, see translation/ folder).

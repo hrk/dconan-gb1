@@ -1,0 +1,219 @@
+# STREAM 10  (bank 4 @7BE3)  -- 19 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S10.M000 ---
+# JP | つまり はんにんは
+# JP | この れんぞくさつじんを
+# JP | のろいの ように みせ
+# JP | {PAGE}
+# JP | じぶんと にた
+# JP | たいけいの みずほさんを
+# JP | みがわりに して
+The culprit
+staged these
+murders as a
+{PAGE}
+curse, using
+Mizuho, who
+is her size
+{PAGE}
+as a decoy.
+
+--- S10.M001 ---
+# JP | はじめに オーナーの
+# JP | したいを かくすために
+# JP | つかった はこを
+# JP | {PAGE}
+# JP | こんどは じぶんが
+# JP | しんだふりを するための
+# JP | トリックに つかった
+The box used
+to hide the
+owner's body
+{PAGE}
+was reused
+for her own
+fake death.
+
+--- S10.M002 ---
+# JP | その どうきは・・・
+Her motive
+was...
+
+--- S10.M003 ---
+# JP | もう いいわよ
+# JP | めいたんてい さん
+# JP | ・・・
+Enough, Mr.
+Detective...
+
+--- S10.M004 ---
+# JP | あの オーナーはね
+# JP | かれを わたしから
+# JP | ひきはなそうと したのよ
+# JP | {PAGE}
+# JP | ごういんに おみあいを
+# JP | すすめたり して
+# JP | ・・・
+That owner
+wanted him
+away from me
+{PAGE}
+He pushed
+blind dates
+on him...
+
+--- S10.M005 ---
+# JP | {T:0B,00}
+# JP | それから みずほちゃん
+# JP | ・・・かのじょは
+# JP | いいこ だったけど・・・
+# JP | {PAGE}
+# JP | {T:0B,03}
+# JP | わたしの まえで
+# JP | かれの わるくちばかり
+# JP | いうんですもの・・・
+{T:0B,00}
+And Mizuho…
+Sweet girl,
+but...
+{PAGE}
+{T:0B,03}
+She'd only
+trash him in
+front of me
+
+--- S10.M006 ---
+# JP | フフ・・・ へんよね
+# JP | こんな りゆうで
+# JP | ひとを ころすなんて
+# JP | {PAGE}
+# JP | それも これも
+# JP | みんな かれが
+# JP | わるいのよ
+Heh heh...
+Odd to kill
+for this?
+{PAGE}
+But it's all
+his fault,
+really.
+
+--- S10.M007 ---
+# JP | わたしが こんなに
+# JP | かれを あいしているのに
+# JP | ・・・
+# JP | {PAGE}
+# JP | ちっとも ふりむいて
+# JP | くれないんですもの
+# JP | ・・・
+I loved him
+this much,
+and yet...
+{PAGE}
+he wouldn't
+even look at
+me...
+
+--- S10.M008 ---
+# JP | でも これで
+# JP | やっと いっしょに
+# JP | なれるのよ・・・
+But now, at
+last we're
+together...
+
+--- S10.M009 ---
+# JP | いけない！
+# JP | かのじょは しぬ
+# JP | つもりだ！
+No! She
+means to
+die!
+
+--- S10.M010 ---
+# JP | やめろ！！
+Stop!!
+
+--- S10.M011 ---
+# JP | どうして・・・
+# JP | どうして じゃまを
+# JP | するの！？
+Why...
+Why do you
+stop me!?
+
+--- S10.M012 ---
+# JP | たえこさん
+# JP | よくきいて ください
+# JP | {PAGE}
+# JP | おおくぼさんが あなたを
+# JP | きらっていた なんて
+# JP | ことは なかったんです
+Taeko,
+please hear
+me out.
+{PAGE}
+Okubo never
+hated you,
+not at all.
+
+--- S10.M013 ---
+# JP | うそ・・・！
+Lies...!
+
+--- S10.M014 ---
+# JP | ほんとうです
+# JP | おおくぼさんは あなたの
+# JP | くびを みたとき
+# JP | {PAGE}
+# JP | たえこの かたきを
+# JP | うつ・・・
+# JP | そう いったんです
+It's true.
+When Okubo
+saw the head
+{PAGE}
+'I'll avenge
+Taeko...'
+he said.
+
+--- S10.M015 ---
+# JP | おおくぼさんも あなたと
+# JP | おなじ おもいで
+# JP | いたんですよ・・・
+Okubo felt
+just as you
+did...
+
+--- S10.M016 ---
+# JP | そ・・・ そんな・・・
+# JP | そんな ことって・・・
+# JP | {PAGE}
+# JP | わ・・・ わたしったら
+# JP | かれを・・・ う・・・
+# JP | うう・・・・・・・・<00>
+N-no...
+That can't
+be...
+{PAGE}
+And I...
+to him...
+Uuuu.......<00>
+
+--- S10.M017 ---
+# JP | ほんとう です
+# JP | かれは しんでない
+# JP | このへやに かくれている
+Right. He's
+alive and
+hiding here.
+
+--- S10.M018 ---
+# JP | ほんとう です
+# JP | かのじょは しんでない
+# JP | このへやに かくれている
+Right. She's
+alive and
+hiding here.
