@@ -1,0 +1,272 @@
+# STREAM 12  (bank 5 @45AF)  -- 20 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S12.M000 ---
+# JP | な なんだ！？
+W-what!?
+
+--- S12.M001 ---
+# JP | いきなり かべが
+# JP | でてきたよ！？
+A wall just
+popped up!?
+
+--- S12.M002 ---
+# JP | ボクたち
+# JP | とじこめられて
+# JP | しまったんですか！？
+Have we been
+locked in!?
+
+--- S12.M003 ---
+# JP | そ そんな！！
+# JP | マジかよ！？
+N-no way!!
+Seriously!?
+
+--- S12.M004 ---
+# JP | ・・・なるほど
+# JP | なんじらの じつりょくを
+# JP | しめせ・・・か
+# JP | {PAGE}
+# JP | オレたちは どうやら
+# JP | ためされてる らしいな
+# JP | {PAGE}
+# JP | みんな！
+# JP | とにかく かべを
+# JP | しらべるぞ！
+...I see.
+'Prove your
+worth,' eh?
+{PAGE}
+Looks like
+we're being
+tested.
+{PAGE}
+Everyone!
+Check the
+walls first!
+
+--- S12.M005 ---
+# JP | {T:00,00}
+# JP | {C:00}
+# JP | あれ？
+# JP | メモが はってあるぞ
+# JP | {PAGE}
+# JP | みちを もとどおりにし
+# JP | ふたたび われの
+# JP | もとに もどれ・・・
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{T:00,00}
+{C:00}
+Huh? A note
+is posted...
+{PAGE}
+Restore the
+path, then
+return to me
+{PAGE}
+{R:13}
+{R:00}
+
+--- S12.M006 ---
+# JP | {T:03,00}
+# JP | {C:00}
+# JP | みちを もとに
+# JP | もどせってのか？
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{T:03,00}
+{C:00}
+Restore the
+path, huh?
+{PAGE}
+{R:13}
+{R:00}
+
+--- S12.M007 ---
+# JP | {T:04,00}
+# JP | {C:00}
+# JP | えーっ！？
+# JP | もう わかんなく
+# JP | なっちゃったよー
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{T:04,00}
+{C:00}
+Whaaat!?
+I'm already
+confused!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S12.M008 ---
+# JP | {T:05,00}
+# JP | {C:00}
+# JP | われの もとにって・・・
+# JP | やっぱり たからばこの
+# JP | ことですかね？
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{T:05,00}
+{C:00}
+'To me'...
+means the
+treasure?
+{PAGE}
+{R:13}
+{R:00}
+
+--- S12.M009 ---
+# JP | {T:00,00}
+# JP | {C:00}
+# JP | とにかく かべを
+# JP | しらべて みちを
+# JP | もとどおりに しよう
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{T:00,00}
+{C:00}
+First, check
+the walls,
+then fix it!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S12.M010 ---
+# JP | {T:00,00}
+# JP | {C:00}
+# JP | ・・・？
+# JP | かべに なにか
+# JP | かいてある・・・
+# JP | {PAGE}
+# JP | よくぞ ここまで
+# JP | やりとげた
+# JP | さあ われの もとへ！
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{T:00,00}
+{C:00}
+...?
+Something is
+written here
+{PAGE}
+Well done,
+you made it.
+Come to me!
+{PAGE}
+{R:13}
+{R:00}
+
+--- S12.M011 ---
+# JP | やった！！
+# JP | やっと とけたぜ
+Yes!!
+Finally
+solved it!
+
+--- S12.M012 ---
+# JP | ・・・で
+# JP | なにが おこるのかな？
+...So what
+happens now?
+
+--- S12.M013 ---
+# JP | しんえんなる ちかへの
+# JP | とびらを ひらくって
+# JP | いってませんでしたか？
+It said it'd
+open a door
+to the deep?
+
+--- S12.M014 ---
+# JP | じゃあ どこかで
+# JP | ちかへの とびらが
+# JP | ひらいたって ことか
+So a door to
+the deep has
+opened...
+
+--- S12.M015 ---
+# JP | よし！
+# JP | さがしに いこう！
+Okay! Let's
+go find it!
+
+--- S12.M016 ---
+# JP | {R:0F}
+# JP | {R:15}
+# JP | おお！
+# JP | {R:09}
+# JP | {R:00}
+# JP | {R:07}
+# JP | ふん<09>
+# JP | {R:01}
+# JP | {R:07}
+# JP | びょうで
+# JP | とけたぜ！
+{R:0F}
+{R:15}
+Oh!
+{R:09}
+{R:00}
+{R:07}
+ min<09>
+{R:01}
+{R:07}
+ sec to
+solve it!
+
+--- S12.M017 ---
+# JP | みんな！
+# JP | とにかく かべを
+# JP | しらべるぞ！
+Everyone!
+Check the
+walls now!
+
+--- S12.M018 ---
+# JP | {T:00,00}
+# JP | {C:00}
+# JP | みちを もとどおりにし
+# JP | ふたたび われの
+# JP | もとに もどれ・・・
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{T:00,00}
+{C:00}
+Restore the
+path, then
+return to me
+{PAGE}
+{R:13}
+{R:00}
+
+--- S12.M019 ---
+# JP | {T:00,00}
+# JP | {C:00}
+# JP | よくぞ ここまで
+# JP | やりとげた
+# JP | さあ われの もとへ！
+# JP | {PAGE}
+# JP | {R:13}
+# JP | {R:00}
+{T:00,00}
+{C:00}
+Well done,
+you made it.
+Come to me!
+{PAGE}
+{R:13}
+{R:00}

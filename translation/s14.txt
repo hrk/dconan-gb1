@@ -1,0 +1,501 @@
+# STREAM 14  (bank 5 @4EB4)  -- 51 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S14.M000 ---
+# JP | オーナーは
+# JP | しんでいる・・・
+The owner
+is dead...
+
+--- S14.M001 ---
+# JP | フム・・・
+# JP | ネクタイが みだれるほど
+# JP | ひっしだった わけですな
+Hmm... So he
+fought hard,
+tie askew.
+
+--- S14.M002 ---
+# JP | わ・・・ わたしは
+# JP | オーナーに さんざん
+# JP | こごとを いわれた あと
+# JP | {PAGE}
+# JP | オーナーが どこかへ
+# JP | いって しまったので
+# JP | あわてて さがしました
+I-I'd been
+scolded by
+the owner...
+{PAGE}
+Then he left
+and I rushed
+to search.
+
+--- S14.M003 ---
+# JP | おかげで わたしは
+# JP | クタクタに つかれて
+# JP | しまいました・・・
+As a result
+I'm utterly
+exhausted...
+
+--- S14.M004 ---
+# JP | コナンくんも みんなも
+# JP | あんまり ウロウロ
+# JP | しない ようにね
+# JP | {PAGE}
+# JP | あんな じけんが
+# JP | おこって あぶないのよ
+# JP | ・・・わかった？
+Conan, kids,
+don't wander
+so much.
+{PAGE}
+It's risky
+after that
+case. OK?
+
+--- S14.M005 ---
+# JP | ・・・らんさんが ここに
+# JP | いたほうが いいって
+# JP | いって くれたんです
+# JP | {PAGE}
+# JP | まさか とうさんが
+# JP | ころされて しまう
+# JP | なんて・・・
+...Ran said
+it's best to
+stay here.
+{PAGE}
+Who'd think
+Father would
+be killed...
+
+--- S14.M006 ---
+# JP | ボクも みどりも
+# JP | どうしたら いいのか
+# JP | わからなくて・・・
+Midori and I
+don't know
+what to do.
+
+--- S14.M007 ---
+# JP | ・・・パパ・・・
+...Daddy...
+
+--- S14.M008 ---
+# JP | どこの だれが
+# JP | やったか しらないが
+# JP | はんにん さまさま だぜ
+# JP | {PAGE}
+# JP | あのひとなら いつかは
+# JP | こんなことに なると
+# JP | おもって いたよ
+Whoever did
+it, bless
+the killer!
+{PAGE}
+That guy was
+bound to end
+up this way.
+
+--- S14.M009 ---
+# JP | ここの れんちゅうは
+# JP | みんな そう おもって
+# JP | いるんじゃ ないかな
+Folks here
+probably all
+think so.
+
+--- S14.M010 ---
+# JP | ・・・いったい
+# JP | だれが オーナーを
+# JP | ころしたんだ？
+# JP | {PAGE}
+# JP | たしかに オーナーは
+# JP | いろんな やつに
+# JP | うらまれて いたが・・・
+...Who
+killed the
+owner?
+{PAGE}
+Sure, he was
+resented by
+many, but...
+
+--- S14.M011 ---
+# JP | ころされる ほどの
+# JP | ものじゃ なかったと
+# JP | おもうがな・・・
+Hardly worth
+killing him,
+I'd say...
+
+--- S14.M012 ---
+# JP | ケンちゃん どうしよう
+# JP | ・・・わたし
+# JP | うたがわれる かも・・・
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:03}
+# JP | ・・・むかし うちは
+# JP | とちのことで オーナーと
+# JP | もめたじゃ ない？
+Ken, what
+now? I might
+be suspected
+{PAGE}
+{R:0F}
+{R:03}
+...Long ago
+we clashed
+over land...
+
+--- S14.M013 ---
+# JP | なに いってる
+# JP | あれは きちんと
+# JP | かいけつ したんだろう？
+# JP | {PAGE}
+# JP | それに おまえに
+# JP | ひとごろし なんて
+# JP | できるわけが ない
+What're you
+saying? That
+was settled!
+{PAGE}
+Besides, you
+could never
+kill anyone.
+
+--- S14.M014 ---
+# JP | おまえには オレが
+# JP | ついてる・・・
+# JP | しんぱい するな
+I'm with you
+Don't worry.
+
+--- S14.M015 ---
+# JP | ケンちゃん・・・
+Ken...
+
+--- S14.M016 ---
+# JP | まさか オーナーが
+# JP | ころされる なんてね
+# JP | おどろいたわ・・・
+# JP | {PAGE}
+# JP | オーナーも ざんねんね
+# JP | さいごまで めいろの
+# JP | しかけは わからずじまい
+The owner
+killed? How
+shocking...
+{PAGE}
+Too bad, he
+never solved
+the maze.
+
+--- S14.M017 ---
+# JP | ちょっとだけ
+# JP | オーナーが かわいそうな
+# JP | きも するわ・・・
+# JP | {PAGE}
+# JP | でも あのひとの
+# JP | ばあいは じごう じとく
+# JP | だと おもうわよ
+I kind of
+feel sorry
+for him...
+{PAGE}
+But in his
+case, it's
+just karma.
+
+--- S14.M018 ---
+# JP | げんばは とくに
+# JP | かわりなしか・・・
+No change at
+the scene,
+I see...
+
+--- S14.M019 ---
+# JP | あれ？ あの
+# JP | たからばこに へんな
+# JP | かみが はさまってるよ
+Huh? A weird
+paper stuck
+in that box!
+
+--- S14.M020 ---
+# JP | お？ ホントだ！
+# JP | あんなのを みつけるとは
+# JP | さすが あゆみだぜ！
+Oh? Right!
+Great eye,
+Ayumi!
+
+--- S14.M021 ---
+# JP | でも オーナーが
+# JP | みちを ふさいで
+# JP | とりに いけませんね
+The owner's
+blocking the
+way to it.
+
+--- S14.M022 ---
+# JP | そんなの またいで
+# JP | いけば いいだろ
+Just step
+over him!
+
+--- S14.M023 ---
+# JP | イヤよ！
+# JP | したいを またぐなんて
+# JP | きもち わるーい！
+No way!
+Step over a
+body? Gross!
+
+--- S14.M024 ---
+# JP | しかたない・・・
+# JP | おっちゃんを
+# JP | よんで くるか・・・
+Fine...
+Let's go get
+Uncle...
+
+--- S14.M025 ---
+# JP | いやぁ
+# JP | ハッハッハ！
+Ah, ha ha!
+
+--- S14.M026 ---
+# JP | もうりさん
+# JP | はやく はんにんを
+# JP | みつけて くださいね
+Mr. Mouri,
+please catch
+the culprit.
+
+--- S14.M027 ---
+# JP | めいたんてい
+# JP | もうり こごろうが
+# JP | いるんですもの
+# JP | {PAGE}
+# JP | すぐに かいけつして
+# JP | だっしゅつ できるわよ
+# JP | ね？ もうりさん
+The famous
+Kogoro Mouri
+is here!
+{PAGE}
+You'll solve
+it soon and
+we'll leave,
+{PAGE}
+Right,
+Mr. Mouri?
+
+--- S14.M028 ---
+# JP | おまかせ ください
+# JP | わたしに かかれば
+# JP | どんな じけんでも
+Leave it to
+me! With me,
+any case...
+
+--- S14.M029 ---
+# JP | パーッと かいけつ
+# JP | して みせましょう！
+# JP | ハッハッハ！
+I'll wrap it
+up quickly!
+Ha ha ha!
+
+--- S14.M030 ---
+# JP | たのもしいわぁ
+# JP | もうりさん
+So reliable,
+Mr. Mouri!
+
+--- S14.M031 ---
+# JP | ・・・あのね
+# JP | おじさん・・・
+# JP | {R:0C}
+# JP | オーナーの そばの
+# JP | たからばこが・・・
+...Say,
+Uncle...
+{R:0C}
+The chest by
+the owner...
+
+--- S14.M032 ---
+# JP | うるせーぞ コナン
+# JP | いいところを
+# JP | じゃま するなよ
+Quiet, kid!
+Don't ruin
+my moment!
+
+--- S14.M033 ---
+# JP | ハッハッハ！
+# JP | まあ わたしに
+# JP | おまかせ ください！
+Ha ha ha!
+Leave it to
+me!
+
+--- S14.M034 ---
+# JP | だめだ こりゃ・・・
+Hopeless...
+
+--- S14.M035 ---
+# JP | はなしを きいても
+# JP | くれませんね
+He won't
+even listen.
+
+--- S14.M036 ---
+# JP | これだから オトナって
+# JP | ヤツは アテに
+# JP | ならねーんだよな
+Grown-ups
+just can't
+be trusted.
+
+--- S14.M037 ---
+# JP | やっぱり
+# JP | わたしたちが なんとか
+# JP | しなくっちゃね！
+Guess we'll
+have to do
+something!
+
+--- S14.M038 ---
+# JP | おう！
+# JP | オレたちで じけんを
+# JP | かいけつして やろうぜ！
+Yeah! Let's
+solve this
+ourselves!
+
+--- S14.M039 ---
+# JP | おっちゃんが アテに
+# JP | ならないんじゃ
+# JP | しょうがないよな・・・
+# JP | {PAGE}
+# JP | よし！
+# JP | オレたち だけで
+# JP | いくか！
+If Uncle's
+no help,
+no choice...
+{PAGE}
+Okay!
+We'll go it
+alone!
+
+--- S14.M040 ---
+# JP | {R:0D}
+{R:0D}
+
+--- S14.M041 ---
+# JP | {R:0D}
+{R:0D}
+
+--- S14.M042 ---
+# JP | {R:0D}
+{R:0D}
+
+--- S14.M043 ---
+# JP | もうりさんが いれば
+# JP | じけんは かいけつしたも
+# JP | どうぜんね
+The case is
+solved with
+Mouri here.
+
+--- S14.M044 ---
+# JP | もうりさん
+# JP | はやく はんにんを
+# JP | つかまえて くださいね
+Please catch
+the culprit,
+Mr. Mouri!
+
+--- S14.M045 ---
+# JP | おや おや・・・
+# JP | どうしたんだい？
+# JP | ぼうやたち・・・
+# JP | {PAGE}
+# JP | まだ はんにんが
+# JP | つかまって ないから
+# JP | あぶないんだよ
+My, my...
+What's up,
+little ones?
+{PAGE}
+The killer
+is at large,
+so be wary.
+
+--- S14.M046 ---
+# JP | うん・・・
+# JP | ところで おじさんは
+# JP | なに してるの？
+Yeah... So,
+what are you
+doing, sir?
+
+--- S14.M047 ---
+# JP | いや なに・・・
+# JP | ちょっと さがしものを
+# JP | してるんだ・・・
+# JP | {PAGE}
+# JP | どこで
+# JP | なくしたのかな・・・
+Just a bit
+looking for
+something...
+{PAGE}
+Where did I
+lose it...?
+
+--- S14.M048 ---
+# JP | キミたち どうして
+# JP | こんな ところに
+# JP | いるんだい？
+# JP | {PAGE}
+# JP | ここは あぶないぜ
+# JP | まだ はんにんが
+# JP | ウロウロ してる かもな
+Why are you
+kids here?
+{PAGE}
+It's risky:
+the killer
+may be near.
+
+--- S14.M049 ---
+# JP | はやく めいたんていか
+# JP | おねーさんの ところに
+# JP | もどったほうが いいぜ
+Go back to
+the sleuth
+or the lady.
+
+--- S14.M050 ---
+# JP | なに やってるんだ？
+# JP | おまえら・・・
+# JP | {PAGE}
+# JP | ガキが こんなところ
+# JP | うろつく ものじゃ
+# JP | ないぞ
+What are you
+doing, you
+kids...?
+{PAGE}
+Don't wander
+around here,
+you brats.

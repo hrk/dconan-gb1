@@ -26,8 +26,18 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [L2] OPEN  Stream 11 mini-game menus use many raw control codes ({R:..}); check the crane / skateboard / juggling / mirror games' prompts and result messages in context (S11 M00-M44).
 - [L3] OPEN  The single-glyph ellipsis (…) is tiny on screen; I used it only where a line was 1 glyph too long. Consider redrawing it.
 
+- [L4] OPEN  S12 M16 (puzzle solve time): structure `Oh! [num] min<09> [num] sec to / solve it!` -- guessed from raw codes {R:07}/<09>; check the real display (minutes/seconds numbers).
+- [L5] OPEN  S13 M00/M06 use `{R:0C}` mid-page (pause/clear?): check that the second half of the page appears correctly.
+- [L6] OPEN  S14 speakers are mostly untagged: lines assigned to Tamura (M02-03), Makoto/Midori (M05-07), Ken (M08, M12-14), Taeko (M12), Mizuho (M16-17) are inferred from content/voice. Please confirm when you see them in context.
+- [L7] DONE  Portrait tags 3/4/5 = Genta/Ayumi/Mitsuhiko confirmed by S12 M06-M08 voices.
+
+- [L8] OPEN  S15 M04/M17 (maze path memos) were split across 2-3 pages to keep the 'left/right hand on the wall' puzzle readable; please verify against the actual maze route (29 steps, turn at upper right, Great Hall).
+- [L9] OPEN  S17 M20 has a `<0D>` terminator in the middle of the message (JP structure kept: 3 lines, then 3 more). Check that the second half still shows.
+- [L10] OPEN  S17 is mostly untagged chatter between the women/kids; speaker attributions inferred (Makoto M01/M26-28, Mizuho/Taeko-type staff M02-M04/M10-M19, Ayumi M06-M09/M33-M37). Please confirm in context.
+- [L11] OPEN  S16 M47-48: the 'ghost rumor' (mirror-copy ghost) -- check that it matches the mirror mini-game wording used in S01/S11.
+
 ## Not yet done
 - [N1] Title/menu/config strings (bank 3, uncompressed): GAME START, PASSWORD ENTRY, QUIT, etc.
 - [N2] Staff credits (bank 2).
 - [N3] Text baked into graphics (backgrounds, title logo, menu scrolls) -- later MVP.
-- [N4] Streams 12-36 (in progress; streams 0-11 done, see translation/ folder).
+- [N4] Streams 18-36 (in progress; streams 0-17 done, see translation/ folder).

@@ -1,0 +1,435 @@
+# STREAM 17  (bank 5 @6253)  -- 44 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S17.M000 ---
+# JP | ・・・じょせい どうしの
+# JP | わの なかに なんて
+# JP | はいれないよ・・・
+...I can't
+break into a
+women's chat
+
+--- S17.M001 ---
+# JP | でも みどりが
+# JP | すこし げんきに
+# JP | なって くれたんだ
+# JP | {PAGE}
+# JP | すこしは がまん
+# JP | しなくちゃね
+But Midori
+has cheered
+up a bit.
+{PAGE}
+I'll just
+have to bear
+it a while.
+
+--- S17.M002 ---
+# JP | あゆみちゃんて
+# JP | すごく すなおで
+# JP | かわいいわよね
+# JP | {PAGE}
+# JP | わたしも こんな
+# JP | いもうとが ほしかったな
+Ayumi is so
+sweet and
+adorable!
+{PAGE}
+I wish I'd
+had a sister
+like her!
+
+--- S17.M003 ---
+# JP | あんな じけんが
+# JP | あったって いうのに
+# JP | わきあいあいって かんじ
+Even after
+that case,
+such warmth!
+
+--- S17.M004 ---
+# JP | やっぱり おんなどうしで
+# JP | いると こうなっちゃうの
+# JP | かしらね
+I guess this
+is how girls
+act together
+
+--- S17.M005 ---
+# JP | （なに かんがえてんだ
+# JP |  おめーら・・・）
+(What's with
+them...?)
+
+--- S17.M006 ---
+# JP | みずほさんと
+# JP | ほりぐちさんの はなし
+# JP | ドキドキ しちゃった！
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | ききたい？
+# JP |  おしえて
+# JP |  ・・・えんりょ する<0A>
+# JP | {R:00}
+Mizuho and
+Horiguchi's
+story: wow!
+{PAGE}
+{R:0F}
+{R:02}
+Wanna hear?
+ Tell me
+ No thanks<0A>
+{R:00}
+
+--- S17.M007 ---
+# JP | あのね ふたりが
+# JP | つきあい はじめたのは
+# JP | ・・・
+# JP | {PAGE}
+# JP | ・・・でねー
+# JP | ・・・って なって
+# JP | ・・・なことが あって
+You see,
+they started
+dating...
+{PAGE}
+...so then
+...it was...
+...and stuff
+
+--- S17.M008 ---
+# JP | も・・・ もう いいよ
+# JP | あゆみちゃん・・・
+# JP | （わ わからねえ・・・）
+E-enough...
+Ayumi...
+(I-I'm lost)
+
+--- S17.M009 ---
+# JP | ふーんだ
+# JP | もう おしえて
+# JP | あーげないっ！
+Hmph!
+No more
+telling you!
+
+--- S17.M010 ---
+# JP | やだ てれるわ
+# JP | そんなに いいものじゃ
+# JP | ないのよ もう・・・
+Oh, stop,
+I'm shy...
+It's nothing
+
+--- S17.M011 ---
+# JP | え・・・？
+# JP | ・・・なにが？
+Huh...?
+...What?
+
+--- S17.M012 ---
+# JP | え？ あ・・・
+# JP | ごめんね きづかなくて
+# JP | わたしに なにか よう？
+Oh, sorry!
+Missed you.
+Need me?
+
+--- S17.M013 ---
+# JP | ちょっと おねーさんに
+# JP | ききたい ことが
+# JP | あるんだけど・・・
+Miss, I'd
+like to ask
+something...
+
+--- S17.M014 ---
+# JP | あら なにかしら？
+# JP |  めいろの こと
+# JP |  なにが てれるの？<0A>
+# JP | {R:00}
+Oh? What is
+ The maze
+ Why so shy?<0A>
+{R:00}
+
+--- S17.M015 ---
+# JP | たえこさんの ほかに
+# JP | めいろに くわしい
+# JP | ひとって いるのかな
+Who, besides
+Taeko, knows
+the maze?
+
+--- S17.M016 ---
+# JP | めいろに くわしいひと？
+# JP | えーっと・・・
+# JP | そうね オーナーだわ
+Who knows it
+well? Um...
+The owner.
+
+--- S17.M017 ---
+# JP | ええっ！？
+# JP | オ オーナー！？
+# JP | {R:0D}
+What!?
+O-owner!?
+{R:0D}
+
+--- S17.M018 ---
+# JP | ええ そうよ
+# JP | オーナーって けっこう
+# JP | まけずぎらい みたいで
+# JP | {PAGE}
+# JP | めいろが とけなくて
+# JP | くやしいって いいながら
+# JP | たえこさんに きいてたわ
+Yes, he's a
+sore loser,
+you see.
+{PAGE}
+Stuck on the
+maze, he'd
+ask Taeko.
+
+--- S17.M019 ---
+# JP | オーナーったら
+# JP | ここに くると かならず
+# JP | めいろに はいってたし
+# JP | {PAGE}
+# JP | やっぱり たえこさんの
+# JP | つぎに くわしいのは
+# JP | オーナーよ
+Each visit,
+he'd go into
+the maze.
+{PAGE}
+After Taeko,
+the owner
+knows most.
+
+--- S17.M020 ---
+# JP | めいろに くわしい
+# JP | じんぶつは たえこさんと
+# JP | オーナー・・・<0D>
+# JP | その ふたりが
+# JP | ころされた
+# JP | りゆうは・・・？
+Maze experts
+Taeko and
+the owner...<0D>
+Why were
+those two
+killed...?
+
+--- S17.M021 ---
+# JP | それに めいろに
+# JP | おちていた
+# JP | ネクタイピン・・・
+# JP | {PAGE}
+# JP | これらが しめす
+# JP | ものは いったい・・・？
+And the tie
+pin found in
+the maze...
+{PAGE}
+What could
+all this
+mean...?
+
+--- S17.M022 ---
+# JP | もうすこし なんだ・・・
+# JP | おちついて かんがえて
+# JP | みれば わかるかも・・・
+So close...
+Think calmly
+and I'll see
+
+--- S17.M023 ---
+# JP | えっ！？ や やだ・・・
+# JP | コドモが きにする
+# JP | ことじゃ ないのよ
+Huh!? Oh...
+Kids needn't
+worry!
+
+--- S17.M024 ---
+# JP | らんさんに しんぱい
+# JP | かけちゃ だめよ
+Don't worry
+Ran, okay?
+
+--- S17.M025 ---
+# JP | みんな おとなしく
+# JP | ここに いなさいね
+Everyone,
+stay here
+quietly.
+
+--- S17.M026 ---
+# JP | みどりの やつ じこに
+# JP | あってから ずっと
+# JP | ふさぎこんでてさ・・・
+# JP | {PAGE}
+# JP | きょうの こと
+# JP | すごく たのしみに
+# JP | してたんだよ
+Since her
+accident,
+Midori's sad
+{PAGE}
+She'd looked
+forward to
+today a lot.
+
+--- S17.M027 ---
+# JP | そりゃあ とうさんが
+# JP | あんなことに なって
+# JP | ショック だけど・・・
+# JP | {PAGE}
+# JP | ・・・いま だけでも
+# JP | わすれて ほしい・・・
+# JP | そんな きもち なんだ
+Of course,
+Father's end
+is a shock,
+{PAGE}
+I want her
+to forget
+for now...
+
+--- S17.M028 ---
+# JP | きみたちの おかげだよ
+# JP | ほんとに ありがとう
+It's thanks
+to you all.
+Thank you!
+
+--- S17.M029 ---
+# JP | きょうは みんなと
+# JP | あえて ホントに
+# JP | うれしかったわ
+# JP | {PAGE}
+# JP | そういえば さっき
+# JP | あゆみちゃんが
+# JP | みせてくれた・・・
+I'm so happy
+to meet you
+all today.
+{PAGE}
+Oh, right...
+Ayumi showed
+me before:
+
+--- S17.M030 ---
+# JP | あの ネクタイピン
+# JP | どこかで みたこと
+# JP | あるのよね・・・
+# JP | {PAGE}
+# JP | ・・・パパの
+# JP | ものじゃ ないのは
+# JP | おぼえてるんだけど・・・
+That tie pin
+I've seen it
+somewhere...
+{PAGE}
+...It isn't
+Daddy's, I
+know that...
+
+--- S17.M031 ---
+# JP | みどりさんが みた
+# JP | ことが ある・・・？
+Midori has
+seen it...?
+
+--- S17.M032 ---
+# JP | ・・・！！
+# JP | そういう ことか！！
+...!!
+That's it!!
+
+--- S17.M033 ---
+# JP | あ みんな！！
+# JP | きいて きいて
+# JP | あのね・・・
+Everyone!!
+Listen up!
+You see...
+
+--- S17.M034 ---
+# JP | あゆみちゃん・・・
+# JP | それよりも はなしが
+# JP | あるんだ・・・
+Ayumi...
+I need to
+talk to you
+
+--- S17.M035 ---
+# JP | ・・・な なあに？
+# JP |  たのしい？
+# JP |  ネクタイピンは？<0A>
+# JP | {R:00}
+...W-what?
+ Fun?
+ Tie pin?<0A>
+{R:00}
+
+--- S17.M036 ---
+# JP | うん たのしいよ！
+# JP | ・・・はなしって
+# JP | それだけ？
+Yeah, it's
+fun! ...Is
+that all?
+
+--- S17.M037 ---
+# JP | ネクタイピン・・・？
+# JP | うん わたしが
+# JP | ちゃんと もってるよ！
+The tie pin?
+I'm keeping
+it safe!
+
+--- S17.M038 ---
+# JP | ・・・それ ちょっと
+# JP | かして くれる？
+...Can I
+borrow it?
+
+--- S17.M039 ---
+# JP | はい どうぞ！
+Sure, here!
+
+--- S17.M040 ---
+# JP | おい コナン
+# JP | ネクタイピンが
+# JP | どうか したのか？
+Hey Conan,
+what about
+the tie pin?
+
+--- S17.M041 ---
+# JP | もしかして なにか
+# JP | わかったんですか？
+Could you
+have figured
+it out?
+
+--- S17.M042 ---
+# JP | ああ・・・
+# JP | わかったんだ この
+# JP | じけんの なぞが・・・
+Yeah...
+I've solved
+the mystery
+
+--- S17.M043 ---
+# JP | たえこさんは
+# JP | しんでいる・・・
+Taeko is
+dead...

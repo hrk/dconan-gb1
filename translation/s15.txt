@@ -1,0 +1,447 @@
+# STREAM 15  (bank 5 @5597)  -- 52 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S15.M000 ---
+# JP | あれ？
+# JP | オーナーが きえてる
+# JP | ・・・
+Huh?
+The owner
+vanished...
+
+--- S15.M001 ---
+# JP | でも これで
+# JP | メモが みれるよ
+But now we
+can read the
+note!
+
+--- S15.M002 ---
+# JP | そうだな！
+# JP | ・・・で なんて
+# JP | かいて あるんだ？
+Right!
+...So what
+does it say?
+
+--- S15.M003 ---
+# JP | ボクが よみましょう
+# JP | えーっと・・・
+Let me read.
+Um...
+
+--- S15.M004 ---
+# JP | ひだりてを かべに そえ
+# JP | はなさずに 29ほ・・・
+# JP | {PAGE}
+# JP | みぎうえに おりかえした
+# JP | そのさきにて まつ・・・
+Keep your
+left hand on
+the wall for
+{PAGE}
+29 steps...
+then turn at
+upper right,
+{PAGE}
+and wait at
+its end...
+
+--- S15.M005 ---
+# JP | なんだ そりゃ？
+What's that?
+
+--- S15.M006 ---
+# JP | どういう いみ？
+What does
+that mean?
+
+--- S15.M007 ---
+# JP | （・・・なるほどね）
+# JP | とにかく いって
+# JP | みようぜ
+(...I see.)
+Let's just
+go and see.
+
+--- S15.M008 ---
+# JP | なんだよ コナン
+# JP | なぞが とけないから
+# JP | おとなに たよるのか？
+Hey Conan,
+stumped, so
+need adults?
+
+--- S15.M009 ---
+# JP | メモが
+# JP | はさまって いる・・・
+A note is
+stuck here
+
+--- S15.M010 ---
+# JP | げっ！！ はずれ！？
+# JP | こんなもん おくんじゃ
+# JP | ねーよ！！
+Ugh!! Dud!?
+Don't leave
+this junk!!
+
+--- S15.M011 ---
+# JP | ざんねん でした！？
+# JP | なんで こんなもん
+# JP | おいとくんだよ！？
+'Too bad!?'
+Why put this
+here!?
+
+--- S15.M012 ---
+# JP | くるのが はやいだと！？
+# JP | ふざけやがって！！
+'Too soon!?'
+Quit messing
+with us!!
+
+--- S15.M013 ---
+# JP | メモが はさまってる
+# JP | ・・・どうやら これが
+# JP | つぎの なぞ みたいだな
+A note...
+This is the
+next puzzle.
+
+--- S15.M014 ---
+# JP | なるほど！
+# JP | そのさきにて まつのは
+# JP | たからばこ だったんだな
+I see! What
+waited there
+was a chest!
+
+--- S15.M015 ---
+# JP | つぎのは なんて
+# JP | かいて あるんですか？
+What does
+the next one
+say?
+
+--- S15.M016 ---
+# JP | わたしが よんであげる！
+# JP | えーっと・・・
+Let me read!
+Um...
+
+--- S15.M017 ---
+# JP | みぎてを かべに そえ
+# JP | はなさずに
+# JP | おおひろまへ・・・
+# JP | {PAGE}
+# JP | ひだりてを かべに そえ
+# JP | すすむ さきにて
+# JP | まつ・・・
+Right hand
+on the wall,
+to the Great
+{PAGE}
+Hall... Then
+left hand on
+the wall, go
+{PAGE}
+ahead, wait
+beyond that.
+
+--- S15.M018 ---
+# JP | おおひろま なんて
+# JP | あったっけ？
+Great Hall?
+Is there one
+here?
+
+--- S15.M019 ---
+# JP | ・・・とにかく
+# JP | いって みようぜ
+...Anyway,
+let's go
+and see!
+
+--- S15.M020 ---
+# JP | メモが はさまってる
+# JP | ・・・つぎの なぞは
+# JP | これか・・・
+A note...
+Is this the
+next puzzle?
+
+--- S15.M021 ---
+# JP | メモを かせ！
+# JP | オレが よんでやる！
+# JP | えーっと・・・
+Gimme that!
+I'll read it
+Um...
+
+--- S15.M022 ---
+# JP | ここより ひたすら
+# JP | うえに いき
+# JP | したに いけ・・・
+From here,
+just go up,
+then go down
+
+--- S15.M023 ---
+# JP | はあ！？
+# JP | ぜんぜん わかんねーよ！
+Huh!?
+I don't get
+it at all!
+
+--- S15.M024 ---
+# JP | とにかく
+# JP | いって みようよ
+Let's just
+go see!
+
+--- S15.M025 ---
+# JP | まだ あんのかよ
+# JP | いいかげんに
+# JP | して ほしいぜ
+More!? Give
+me a break!
+
+--- S15.M026 ---
+# JP | えーっと・・・
+# JP | ひだりかどの こべやにて
+# JP | さいごに まつもの あり
+Um...
+In the small
+room at the
+{PAGE}
+left corner,
+something
+awaits...
+
+--- S15.M027 ---
+# JP | どうやら これで
+# JP | さいご らしいな
+Looks like
+this is the
+last one.
+
+--- S15.M028 ---
+# JP | おお！ そうか！
+# JP | なら はやいとこ
+# JP | なぞを といちまおうぜ！
+Oh! Great!
+Then let's
+crack it!
+
+--- S15.M029 ---
+# JP | げんきんな ひとですね
+# JP | げんたくんは・・・
+How fickle,
+Genta...
+
+--- S15.M030 ---
+# JP | なにが まってるのかな
+# JP | たのしみだね
+What awaits?
+So exciting!
+
+--- S15.M031 ---
+# JP | ほんものの おたから
+# JP | だったりして・・・
+Maybe it's
+real loot...
+
+--- S15.M032 ---
+# JP | とにかく
+# JP | いって みましょう
+Anyway,
+let's go see
+
+--- S15.M033 ---
+# JP | あれ？
+# JP | また メモが
+# JP | はさまってる・・・
+# JP | {PAGE}
+# JP | われ しんえんなる
+# JP | ちかへの とびらを
+# JP | ひらく ものなり・・・
+Huh? Another
+note's stuck
+here...
+{PAGE}
+I shall open
+the door to
+the abyss...
+
+--- S15.M034 ---
+# JP | ・・・かべを しらべよ
+# JP | なんじらの じつりょくを
+# JP | しめせ・・・？
+...Check the
+walls. Prove
+your worth?
+
+--- S15.M035 ---
+# JP | おい コナン
+# JP | あんまり ウロウロ
+# JP | するんじゃ ねーぞ
+Hey Conan,
+don't wander
+off, OK?
+
+--- S15.M036 ---
+# JP | ちょっと きくけど・・・
+# JP | たえこを
+# JP | みなかったかい？
+# JP | {PAGE}
+# JP | あの きつそーな
+# JP | おねーちゃんだよ・・・
+# JP | おぼえてるかな？
+Say, did you
+see Taeko?
+{PAGE}
+The stern
+woman. You
+remember?
+
+--- S15.M037 ---
+# JP | みかけたら オレの
+# JP | ところへ くるように
+# JP | いっておいて くれよ
+Spot her?
+Tell her to
+come to me.
+
+--- S15.M038 ---
+# JP | ・・・たむらさん
+# JP | まだ さがしもの
+# JP | してるのかな・・・
+# JP | {PAGE}
+# JP | いったい なにを
+# JP | なくしたんだ？
+...Is Tamura
+still on his
+search...?
+{PAGE}
+What was it
+he lost?
+
+--- S15.M039 ---
+# JP | このあと みんなで
+# JP | でぐちとかを さがしに
+# JP | いくんですって
+# JP | {PAGE}
+# JP | わたしは ここに
+# JP | いるから あなたたちも
+# JP | のこったら？
+Everyone's
+off to look
+for an exit.
+{PAGE}
+I'm staying
+here. Maybe
+you can too?
+
+--- S15.M040 ---
+# JP | ・・・はしごが！？
+A ladder!?
+
+--- S15.M041 ---
+# JP | さっきの しかけを
+# JP | とくと あらわれるように
+# JP | なって いたんですね
+So solving
+that puzzle
+reveals it!
+
+--- S15.M042 ---
+# JP | これが ちかへの
+# JP | とびらか！
+So this is
+the door to
+the abyss!
+
+--- S15.M043 ---
+# JP | はやく おりて
+# JP | みようよ！
+Let's hurry
+down there!
+
+--- S15.M044 ---
+# JP | あれ？ なにが
+# JP | おちてるんだろ・・・
+Huh? What
+is lying
+there...?
+
+--- S15.M045 ---
+# JP | これは・・・
+# JP | ネクタイピン？
+This is...
+a tie pin?
+
+--- S15.M046 ---
+# JP | それ しってる！
+# JP | おとうさんが いっぱい
+# JP | もってるもん！
+I know that!
+Dad has lots
+of them!
+
+--- S15.M047 ---
+# JP | でも・・・ なんで
+# JP | そんなものが ここに
+# JP | おちてるんでしょうね？
+But why is
+such a thing
+down here?
+
+--- S15.M048 ---
+# JP | ここを つくってる
+# JP | とちゅうで だれかが
+# JP | おとしたんじゃ ねーの？
+A worker
+dropped it
+building it?
+
+--- S15.M049 ---
+# JP | ・・・いや こいつは
+# JP | あきらかに ついさっき
+# JP | おとしたって かんじだ
+# JP | {PAGE}
+# JP | だとすると オレたちの
+# JP | ほかにも ぬけみちを
+# JP | とおったヤツが いる？
+...No, this
+was clearly
+dropped now.
+{PAGE}
+Then someone
+else passed
+this way?
+
+--- S15.M050 ---
+# JP | ・・・わかんねーな
+# JP | すこし おちついて
+# JP | かんがえて みるか
+# JP | {PAGE}
+# JP | スタートボタンを おして
+# JP | あたらしい コマンドを
+# JP | つかって みよう
+...No idea.
+Let's calm
+down, think.
+{PAGE}
+Press START
+to try the
+new command.
+
+--- S15.M051 ---
+# JP | ひだりかどの こべやにて
+# JP | さいごに まつもの あり
+# JP | ・・・
+Left corner
+small room:
+something...

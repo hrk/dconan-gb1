@@ -1,0 +1,552 @@
+# STREAM 13  (bank 5 @4817)  -- 57 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S13.M000 ---
+# JP | ここは かがみの
+# JP | かべが はりめぐらされた
+# JP | きょだいな めいろです
+# JP | {R:0C}
+# JP | わたしも いまだに
+# JP | まようんですよ
+This is a
+giant mirror
+maze.
+{R:0C}
+Even I still
+get lost.
+
+--- S13.M001 ---
+# JP | あ・・・
+# JP | あのー・・・
+Ah...
+Um...
+
+--- S13.M002 ---
+# JP | あ・・・ すみません
+# JP | おきゃくさまの まえで
+# JP | ・・・
+# JP | {PAGE}
+# JP | もうしわけ ありませんが
+# JP | さきに いってて
+# JP | もらえますか？
+Ah... sorry
+in front of
+guests...
+{PAGE}
+Excuse me,
+could you go
+ahead first?
+
+--- S13.M003 ---
+# JP | おい コナン
+# JP | オーナーを おいて
+# JP | いく つもりか？
+Hey Conan,
+leaving the
+owner here?
+
+--- S13.M004 ---
+# JP | まったく・・・
+# JP | オーナーは なにを
+# JP | やってるんだ？
+# JP | {PAGE}
+# JP | このままだと オレたちが
+# JP | まよっちまうぜ・・・
+# JP | さがして くるか
+Honestly...
+What's the
+owner doing?
+{PAGE}
+At this rate
+we'll stray.
+I'll search.
+
+--- S13.M005 ---
+# JP | コナンくん
+# JP | おとうさんを おいて
+# JP | いく つもり？
+Conan...
+leaving Dad
+behind?
+
+--- S13.M006 ---
+# JP | おとうさんたら・・・
+# JP | まよってるのかしら？
+# JP | {R:0C}
+# JP | ちょっと
+# JP | さがして くるわね
+Oh, Dad...
+Is he lost?
+{R:0C}
+I'll just
+go find him.
+
+--- S13.M007 ---
+# JP | コナンくん
+# JP | おじさんたちが まだ
+# JP | なかに いるよ
+Conan, Uncle
+and the rest
+are inside.
+
+--- S13.M008 ---
+# JP | やあ
+# JP | みちに まよって
+# JP | いないかい？
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:03}
+# JP | この めいろは
+# JP | つくった やつの
+# JP | せいかくが でてるからね
+# JP | {PAGE}
+# JP | まよわない ように
+# JP | いまは オレたちが
+# JP | めじるしがわり なんだ
+Hey there!
+Are you lost
+in the maze?
+{PAGE}
+{R:0F}
+{R:03}
+This maze is
+as twisty as
+its builder!
+{PAGE}
+So you don't
+get lost, we
+mark the way
+
+--- S13.M009 ---
+# JP | ・・・このへんは
+# JP | まだ いりぐちだぞ
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:03}
+# JP | おくには オレたちにも
+# JP | わからん しかけが
+# JP | あるって はなしだ
+# JP | {PAGE}
+# JP | きをつけて いけよ
+...This is
+just the
+entrance.
+{PAGE}
+{R:0F}
+{R:03}
+Deeper in
+are traps we
+don't know.
+{PAGE}
+Watch your
+step, OK?
+
+--- S13.M010 ---
+# JP | あら・・・
+# JP | ひょっとして みちに
+# JP | まよってるの？
+# JP | {PAGE}
+# JP | たいへんかも しれない
+# JP | けど あきらめないで
+# JP | ゴールを めざしてね
+# JP | {PAGE}
+# JP | がんばってね
+Oh my... Are
+you lost in
+the maze?
+{PAGE}
+Tough, but
+keep heading
+to the goal!
+{PAGE}
+Good luck!
+
+--- S13.M011 ---
+# JP | ここって ひろくって
+# JP | ややこしくって
+# JP | たいへん よね
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:03}
+# JP | おまけに このなかには
+# JP | いろんな しかけが
+# JP | ようい してある そうよ
+It's so big
+and tricky,
+so tough!
+{PAGE}
+{R:0F}
+{R:03}
+Plus I hear
+it's full of
+traps, too.
+
+--- S13.M012 ---
+# JP | ざんねんだけど わたしも
+# JP | しかけの ことは
+# JP | しらないのよ
+Sorry, but I
+don't know
+the traps.
+
+--- S13.M013 ---
+# JP | あ・・・
+# JP | だいじょうぶ？
+# JP | みちに まよって ない？
+# JP | {PAGE}
+# JP | わたしたち みちに
+# JP | まよっちゃったのよ
+# JP | にいさまがね・・・
+Oh! You OK?
+Not lost?
+{PAGE}
+We got lost
+because of
+my brother.
+
+--- S13.M014 ---
+# JP | お おい
+# JP | みどり・・・
+H-hey,
+Midori...
+
+--- S13.M015 ---
+# JP | ボクに まかせろ！
+# JP | ・・・なーんて いってて
+# JP | たよりないんだから・・・
+'Trust me!'
+he says, but
+he's no help
+
+--- S13.M016 ---
+# JP | ハハ・・・
+# JP | ごめんよ みどり
+# JP | {PAGE}
+# JP | きみたちも みちに
+# JP | まよわないよう
+# JP | きを つけてね
+Ha ha...
+Sorry,
+Midori.
+{PAGE}
+Be careful
+not to get
+lost, okay?
+
+--- S13.M017 ---
+# JP | たからばこが ある・・・
+A treasure
+chest...
+
+--- S13.M018 ---
+# JP | まったく ひろい
+# JP | ところ だよな・・・
+This place
+is so big...
+
+--- S13.M019 ---
+# JP | おじさん
+# JP | まよったんなら
+# JP | いっしょに いこうよ
+Mister, if
+you're lost,
+join us!
+
+--- S13.M020 ---
+# JP | な なに いっとる！！
+# JP | オレは まよってなんか
+# JP | いねーぞ！！
+W-what are
+you saying!!
+Not lost!!
+
+--- S13.M021 ---
+# JP | あ そう・・・
+# JP | （・・・やっぱり
+# JP |  まよったんだな・・・）
+Oh, sure...
+(...So he
+is lost.)
+
+--- S13.M022 ---
+# JP | ふう・・・
+# JP | おとうさん どこへ
+# JP | いったのかしら？
+Phew...
+Where could
+Dad be?
+
+--- S13.M023 ---
+# JP | らん ねーちゃん・・・
+# JP | ひょっとして
+# JP | まよったの？
+Sis Ran...
+Are you
+lost, maybe?
+
+--- S13.M024 ---
+# JP | や やーねー ちょっと
+# JP | ひろくて ややこしいって
+# JP | おもった だけよ
+Silly! It's
+just big and
+confusing!
+
+--- S13.M025 ---
+# JP | あれ？ オーナー・・・
+# JP | なんで
+# JP | たおれてるんでしょうか？
+Huh? The
+owner... why
+is he down?
+
+--- S13.M026 ---
+# JP | ほんとだ
+# JP | どうしたのかな？
+True...
+What's wrong
+with him?
+
+--- S13.M027 ---
+# JP | おい コナン
+# JP | おまえ こえを
+# JP | かけて みろ
+Hey Conan,
+try calling
+out to him.
+
+--- S13.M028 ---
+# JP | え？
+# JP | なんで オレが・・・
+Huh?
+Why me...?
+
+--- S13.M029 ---
+# JP | いいから
+# JP | はやく しろよ
+Just hurry
+and do it!
+
+--- S13.M030 ---
+# JP | （チッ こいつら・・・）
+# JP | オーナー
+# JP | どうしたんですか？
+(Tch, kids!)
+Owner,
+are you OK?
+
+--- S13.M031 ---
+# JP | ・・・！？
+...!?
+
+--- S13.M032 ---
+# JP | ・・・？
+# JP | どうしたんだよ コナン
+...?
+What's up,
+Conan?
+
+--- S13.M033 ---
+# JP | オ オーナーが・・・
+# JP | {R:0F}
+# JP | {R:04}
+# JP | しんでる！！
+O-Owner...
+{R:0F}
+{R:04}
+He's dead!!
+
+--- S13.M034 ---
+# JP | ええっ！？
+What!?
+
+--- S13.M035 ---
+# JP | マ マジかよ！？
+No way!?
+
+--- S13.M036 ---
+# JP | ど・・・
+# JP | どうしましょう・・・
+W-what do
+we do...?
+
+--- S13.M037 ---
+# JP | ・・・と とにかく
+# JP | おっちゃんに
+# JP | しらせよう！！
+...A-anyway,
+let's tell
+Uncle!!
+
+--- S13.M038 ---
+# JP | はやく おっちゃんに
+# JP | しらせなきゃ！！
+Hurry, we
+must tell
+Uncle!!
+
+--- S13.M039 ---
+# JP | ん？
+# JP | どうしたんだ？
+# JP | おまえたち・・・
+Hm?
+What's up,
+you kids...?
+
+--- S13.M040 ---
+# JP | なに！？
+# JP | オーナーが しんでいる
+# JP | だと！？
+# JP | {PAGE}
+# JP | コナン！！
+# JP | はやく げんばに
+# JP | あんない しろ！！
+What!?
+The owner
+is dead!?
+{PAGE}
+Conan!!
+Take me to
+the scene!!
+
+--- S13.M041 ---
+# JP | あら どうしたの？
+Oh, what's
+wrong?
+
+--- S13.M042 ---
+# JP | え！？
+# JP | オーナーが しんでる！？
+# JP | {PAGE}
+# JP | たいへん！！
+# JP | はやく おとうさんに
+# JP | しらせなきゃ！！
+What!?
+The owner's
+dead!?
+{PAGE}
+Oh no!!
+We must tell
+Dad fast!!
+
+--- S13.M043 ---
+# JP | あ・・・
+# JP | おとうさん いままで
+# JP | どこに いたの？
+Oh... Dad,
+where were
+you?
+
+--- S13.M044 ---
+# JP | そんなことは
+# JP | どうでも いい！！
+# JP | {PAGE}
+# JP | オーナーが したいで
+# JP | みつかった そうだ！！
+Never mind
+that!!
+{PAGE}
+I hear the
+owner was
+found dead!!
+
+--- S13.M045 ---
+# JP | ええっ！？
+What!?
+
+--- S13.M046 ---
+# JP | {R:0D}
+{R:0D}
+
+--- S13.M047 ---
+# JP | コナン！！
+# JP | はやく げんばに
+# JP | あんない しろ！！
+Conan!!
+Show me the
+scene, now!!
+
+--- S13.M048 ---
+# JP | ウーム・・・
+# JP | くびを しめられて
+# JP | ころされて いるな・・・
+# JP | {PAGE}
+# JP | まだ ころされてから
+# JP | まもない ようだな・・・
+# JP | {PAGE}
+# JP | ・・・よし！
+# JP | とにかく けいさつに
+# JP | れんらくだ！
+Hmm... Looks
+like he was
+strangled...
+{PAGE}
+He's only
+been dead a
+short while.
+{PAGE}
+...Okay!
+Call the
+police now!
+
+--- S13.M049 ---
+# JP | ・・・じゃあ わたしたち
+# JP | とじこめられて
+# JP | しまったのね
+...So we're
+trapped in
+here, huh?
+
+--- S13.M050 ---
+# JP | おい コナン
+# JP | これから どうする
+# JP | つもりだ？
+Hey Conan,
+what's your
+plan now?
+
+--- S13.M051 ---
+# JP | どうする つもりって
+# JP | ・・・それを きいて
+# JP | おまえら どうするんだ？
+My plan?
+What would
+you do then?
+
+--- S13.M052 ---
+# JP | じけんを かいけつ
+# JP | するに きまってるじゃ
+# JP | ないですか
+We'll solve
+the case, of
+course!
+
+--- S13.M053 ---
+# JP | そうよ わたしたち
+# JP | しょうねん たんていだん
+# JP | だもん！
+Yeah! We're
+Detective
+Boys!
+
+--- S13.M054 ---
+# JP | （オイ オイ
+# JP |  マジかよ・・・）
+(Geez...
+ Seriously?)
+
+--- S13.M055 ---
+# JP | コナン！
+# JP | おまえも ちゃんと
+# JP | ついて こいよ！
+Conan! You
+keep up too!
+
+--- S13.M056 ---
+# JP | （おめーらが オレに
+# JP |  ついて くるの
+# JP |  まちがい だろ・・・）
+(Shouldn't
+ you follow
+ me?)

@@ -1,0 +1,528 @@
+# STREAM 16  (bank 5 @5B88)  -- 59 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S16.M000 ---
+# JP | あれ？ たしか
+# JP | このひと たえこさんって
+# JP | いったよな・・・
+Huh? Wasn't
+this woman
+Taeko?
+
+--- S16.M001 ---
+# JP | おい コナン・・・
+Hey Conan...
+
+--- S16.M002 ---
+# JP | （チッ またかよ・・・）
+# JP | たえこさん
+# JP | どうしたんですか？
+(Not again!)
+Taeko,
+are you OK?
+
+--- S16.M003 ---
+# JP | ・・・！？
+...!?
+
+--- S16.M004 ---
+# JP | お おい・・・
+# JP | なんだよ その
+# JP | おどろきかたは・・・
+H-hey... Why
+the shocked
+look...?
+
+--- S16.M005 ---
+# JP | ま まさか
+# JP | また・・・
+N-no way...
+Not again...
+
+--- S16.M006 ---
+# JP | ・・・このひとも
+# JP | しんでる！！
+...This one
+is dead too!
+
+--- S16.M007 ---
+# JP | きゃあああっ！！
+Eeeek!!
+
+--- S16.M008 ---
+# JP | はやく おっちゃんに
+# JP | しらせないと・・・！！
+Must tell
+Uncle fast!!
+
+--- S16.M009 ---
+# JP | やっと
+# JP | もどって きたわね
+# JP | {PAGE}
+# JP | らんさんが すごく
+# JP | しんぱい してたわよ
+You're back
+at last!
+{PAGE}
+Ran was
+so worried
+about you.
+
+--- S16.M010 ---
+# JP | キミたち めいろに
+# JP | いたのかい？
+# JP | {PAGE}
+# JP | あぶないから ここに
+# JP | いたほうが いいよ
+Were you in
+the maze?
+{PAGE}
+It's risky,
+stay here.
+
+--- S16.M011 ---
+# JP | くやしい・・・
+# JP | あしさえ ケガして
+# JP | いなければ・・・
+# JP | {PAGE}
+# JP | わたしも はんにんを
+# JP | さがして パパのかたきを
+# JP | うってやるのに・・・
+Damn it...
+If my leg
+weren't hurt
+{PAGE}
+I'd find the
+killer and
+avenge Daddy
+
+--- S16.M012 ---
+# JP | みどり・・・ たのむから
+# JP | そういう カゲキなこと
+# JP | いわないで くれよ・・・
+Midori...
+Please don't
+be so rash.
+
+--- S16.M013 ---
+# JP | やっと もどったのね
+# JP | もう・・・ しんぱい
+# JP | しちゃったじゃない・・・
+You're back!
+Honestly, I
+was worried!
+
+--- S16.M014 ---
+# JP | らん ねーちゃん！！
+# JP | おじさんは！？
+Sis Ran!! Is
+Uncle here!?
+
+--- S16.M015 ---
+# JP | え？ さ さあ・・・
+# JP | ほかのひとと いっしょに
+# JP | でぐちを さがして・・・
+Uh, he's out
+looking for
+an exit...
+
+--- S16.M016 ---
+# JP | たいへん なんだよ！！
+# JP | たえこさんって ひとが
+# JP | しんでるんだ！！
+It's awful!!
+Taeko is
+dead!!
+
+--- S16.M017 ---
+# JP | ええっ！？
+What!?
+
+--- S16.M018 ---
+# JP | だから
+# JP | おじさんの
+# JP | ところへ・・・
+So I have
+to go to
+Uncle...
+
+--- S16.M019 ---
+# JP | だめよ コナンくん！！
+# JP | ほんとに あぶないわよ！
+# JP | ここに いなさい！！
+No, Conan!!
+It's risky!
+Stay here!!
+
+--- S16.M020 ---
+# JP | う・・・
+# JP | わ わかったよ・・・
+U-ugh...
+O-okay...
+
+--- S16.M021 ---
+# JP | お・・・
+# JP | おっかねー
+# JP | ねーちゃん だぜ・・・
+Wh-whoa...
+Sis Ran is
+scary...
+
+--- S16.M022 ---
+# JP | コナンくん・・・
+# JP | おねがいだから
+# JP | しんぱい させないでね
+Conan...
+Please don't
+worry me!
+
+--- S16.M023 ---
+# JP | コナンくん！！
+# JP | はなれちゃ だめだって
+# JP | いってる でしょ！？
+Conan!!
+I told you
+not to go!?
+
+--- S16.M024 ---
+# JP | ねえ・・・
+# JP | たえこさんが めいろで
+# JP | ころされたって
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | ホントなの？
+# JP |  ホント
+# JP |  じつは うそ<0A>
+# JP | {R:00}
+Hey... was
+Taeko killed
+in the maze?
+{PAGE}
+{R:0F}
+{R:02}
+Really?
+ True
+ A lie<0A>
+{R:00}
+
+--- S16.M025 ---
+# JP | そう・・・
+# JP | ひどい はなしね
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | じぶんが つくった
+# JP | めいろの なかで
+# JP | ころされる なんて・・・
+I see...
+How awful.
+{PAGE}
+{R:0F}
+{R:02}
+To be killed
+in her own
+maze...
+
+--- S16.M026 ---
+# JP | たえこさんが めいろを
+# JP | つくった・・・？
+Taeko made
+the maze...?
+
+--- S16.M027 ---
+# JP | それと たえこさんが
+# JP | ころされた ことと
+# JP | かんけいが あるのか？
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | ・・・わかんねーな
+# JP | すこし おちついて
+# JP | かんがえて みるか
+Is that tied
+to Taeko's
+murder?
+{PAGE}
+{R:0F}
+{R:02}
+...No idea.
+Let's calm
+down, think.
+
+--- S16.M028 ---
+# JP | なんだ・・・
+# JP | でも そういう うそって
+# JP | よくないわよ
+Aw... but
+lying like
+that is bad.
+
+--- S16.M029 ---
+# JP | たえこさん
+# JP | かわいそう・・・
+Poor Taeko.
+
+--- S16.M030 ---
+# JP | おい コナン
+# JP | どっか いくと
+# JP | また おこられるぞ
+Hey Conan,
+wander and
+get scolded!
+
+--- S16.M031 ---
+# JP | きけんな ことは
+# JP | おとなたちに まかせて
+# JP | おきましょうよ
+Let's leave
+danger to
+the adults.
+
+--- S16.M032 ---
+# JP | ・・・おめーら
+# JP | それで いーのかよ
+# JP | {PAGE}
+# JP | オレたち
+# JP | しょうねん たんていだん
+# JP | なんだろ！？
+...Are you
+guys OK with
+that?
+{PAGE}
+We're the
+Detective
+Boys, right?
+
+--- S16.M033 ---
+# JP | だって・・・
+# JP | ボクたち だけじゃ
+# JP | どうしようも ないですよ
+But we can't
+do anything
+alone.
+
+--- S16.M034 ---
+# JP | しかたない・・・
+# JP | あゆみちゃんは
+# JP | ここに のこってくれ
+Fine...
+Ayumi, stay
+here.
+
+--- S16.M035 ---
+# JP | えーっ！？
+# JP | いやだよ みんなと
+# JP | いっしょに いきたいよ
+Whaaat!?
+No! I wanna
+go with you!
+
+--- S16.M036 ---
+# JP | たのむ・・・
+# JP | らんねーちゃんたち を
+# JP | ひきつけて おいてくれ
+# JP | {PAGE}
+# JP | あゆみちゃん じゃなきゃ
+# JP | このやくは できないんだ
+# JP | たのむよ・・・
+Please...
+Keep Sis Ran
+distracted.
+{PAGE}
+Only you can
+do this job.
+Please...
+
+--- S16.M037 ---
+# JP | ・・・わかった
+# JP | コナンくんが
+# JP | そう いうんなら
+...Okay. If
+Conan says
+so...
+
+--- S16.M038 ---
+# JP | おい コナン・・・
+# JP | あゆみの まえで
+# JP | カッコ つけんなよ
+Hey Conan...
+No showing
+off to Ayumi
+
+--- S16.M039 ---
+# JP | まったく・・・
+# JP | ひとりで ポイント
+# JP | あげないで くださいよ
+Honestly...
+Don't earn
+points solo.
+
+--- S16.M040 ---
+# JP | オ オレ
+# JP | そんな つもりじゃ
+# JP | なかったのに・・・
+I-I didn't
+mean to...
+
+--- S16.M041 ---
+# JP | おまえら！
+# JP | まだ ウロウロ
+# JP | してたのか！？
+# JP | {PAGE}
+# JP | みろ！ このひとも
+# JP | ころされたんだぞ！
+You kids!
+Still out
+here!?
+{PAGE}
+Look! This
+person was
+killed too!
+
+--- S16.M042 ---
+# JP | はやく らんの
+# JP | ところに もどれ！！
+Get back to
+Ran, now!!
+
+--- S16.M043 ---
+# JP | ない・・・ ない・・・
+# JP | どこへ いったんだ？
+Not here...
+Not here...
+Where is it?
+
+--- S16.M044 ---
+# JP | ・・・いったい
+# JP | なにを さがしてるんだ？
+...What's he
+looking for?
+
+--- S16.M045 ---
+# JP | ・・・とつぜん めいろに
+# JP | ちかへの はしごが
+# JP | あらわれたんだ
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | しってたか？
+# JP |  オレたちが やった
+# JP |  しらない<0A>
+# JP | {R:00}
+...A ladder
+below just
+appeared!
+{PAGE}
+{R:0F}
+{R:02}
+Know that?
+ We did it
+ No idea<0A>
+{R:00}
+
+--- S16.M046 ---
+# JP | なに！？ おまえらが！？
+# JP | めいろの しかけを
+# JP | といたのか！？
+What!? You?
+You solved
+the maze!?
+
+--- S16.M047 ---
+# JP | やるじゃ ねえか
+# JP | すげえぜ・・・ なら
+# JP | いいこと おしえてやるよ
+# JP | {PAGE}
+# JP | ホラーハウスには
+# JP | ほんものの おばけが
+# JP | でるって うわさなんだ
+Not bad!
+Impressive!
+Take a tip:
+{PAGE}
+Rumor: the
+Horror House
+has a ghost!
+
+--- S16.M048 ---
+# JP | だが ノーテンキな
+# JP | やつで ひとに まねを
+# JP | させるって はなしだ
+# JP | {PAGE}
+# JP | あえるか どうか
+# JP | わからんが おまえらなら
+# JP | あえるかも しれんぜ
+A carefree
+ghost that
+has you copy
+{PAGE}
+Who knows,
+but you kids
+might see it
+
+--- S16.M049 ---
+# JP | やっぱりな・・・
+Just as I
+thought...
+
+--- S16.M050 ---
+# JP | ・・・とつぜん めいろに
+# JP | ちかへの はしごが
+# JP | あらわれたんだ
+...A ladder
+below just
+appeared!
+
+--- S16.M051 ---
+# JP | だれかが たえこが
+# JP | ころされた なんて
+# JP | いってるんだ
+# JP | {PAGE}
+# JP | タチの わるい
+# JP | じょうだん だよな？
+# JP | まったく・・・
+Someone says
+Taeko was
+killed.
+{PAGE}
+Sick joke,
+isn't it?
+Honestly...
+
+--- S16.M052 ---
+# JP | あのー・・・
+Um...
+
+--- S16.M053 ---
+# JP | そりゃ ホントの
+# JP | こと・・・
+But that's
+true...
+
+--- S16.M054 ---
+# JP | おい！
+# JP | やめとけって！
+Hey!
+Stop!
+
+--- S16.M055 ---
+# JP | え？ だって・・・
+Huh? But...
+
+--- S16.M056 ---
+# JP | ・・・いまは
+# JP | いわない ほうが
+# JP | いいよ・・・
+...Not now,
+better not
+say it...
+
+--- S16.M057 ---
+# JP | ・・・そうですね
+...Right.
+
+--- S16.M058 ---
+# JP | ・・・・・・・・・・
+..........
