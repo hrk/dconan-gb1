@@ -36,8 +36,13 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [L10] OPEN  S17 is mostly untagged chatter between the women/kids; speaker attributions inferred (Makoto M01/M26-28, Mizuho/Taeko-type staff M02-M04/M10-M19, Ayumi M06-M09/M33-M37). Please confirm in context.
 - [L11] OPEN  S16 M47-48: the 'ghost rumor' (mirror-copy ghost) -- check that it matches the mirror mini-game wording used in S01/S11.
 
+- [L12] OPEN  S18 (Conan's deduction) uses many `{R:02}/{R:0F}/{R:05}` prompts and 3 choice menus (M05, M12, M19): check option wording fits the menu (options are short on purpose: " Shirt out", " Maze grudge", " His aides").
+- [L13] OPEN  S19/S20: the accusation lines use `"It's " + {R:08} + {R:01} + "You did it!"` (name on one row, then a new row). Check the name appears right after "It's " on the same row and nothing overflows (Horiguchi/Nobuhara are long).
+- [L14] OPEN  S20 M16: `"Then <08>" + {R:01}` -- same check for the inline name followed by a forced new row.
+- [L15] OPEN  Culprit pronouns: where the culprit is unnamed in S18 I used neutral wording ("the culprit", "their job"); once you confirm who the culprit is in each branch we can make them specific.
+
 ## Not yet done
 - [N1] Title/menu/config strings (bank 3, uncompressed): GAME START, PASSWORD ENTRY, QUIT, etc.
 - [N2] Staff credits (bank 2).
 - [N3] Text baked into graphics (backgrounds, title logo, menu scrolls) -- later MVP.
-- [N4] Streams 18-36 (in progress; streams 0-17 done, see translation/ folder).
+- [N4] Streams 21-36 (in progress; streams 0-20 done, see translation/ folder).

@@ -1,0 +1,546 @@
+# STREAM 18  (bank 5 @684A)  -- 43 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S18.M000 ---
+# JP | {R:01}
+# JP | おちていた ネクタイピン<00>
+{R:01}
+Lost tie pin<00>
+
+--- S18.M001 ---
+# JP | {R:01}
+# JP | たえこが ころされた なぞ<00>
+{R:01}
+Taeko murder<00>
+
+--- S18.M002 ---
+# JP | {R:01}
+# JP | オーナーが めいろにくわしい？<00>
+{R:01}
+Owner: maze?<00>
+
+--- S18.M003 ---
+# JP | {R:02}
+# JP | ネクタイピン か・・・
+# JP | そういえば ずっと
+# JP | きになって いたんだよな
+# JP | {PAGE}
+# JP | オーナーが ころされた
+# JP | あと いろんな ひとと
+# JP | はなしを したけど・・・
+{R:02}
+A tie pin...
+Something's
+nagged me.
+{PAGE}
+After he was
+killed I met
+many people,
+
+--- S18.M004 ---
+# JP | さいしょに あったときと
+# JP | いんしょうが かわった
+# JP | ひとが いたんだよな
+# JP | {PAGE}
+# JP | ・・・たしか すごく
+# JP | だらしないなーって
+# JP | おもったんだけど・・・
+One person
+didn't look
+like before.
+{PAGE}
+...I recall
+they looked
+so sloppy.
+
+--- S18.M005 ---
+# JP | なんで だろう？
+# JP |  はみでた シャツ
+# JP |  みだれた ネクタイ<0A>
+# JP | {R:00}
+Why was it?
+ Shirt out
+ Messy tie<0A>
+{R:00}
+
+--- S18.M006 ---
+# JP | {R:02}
+# JP | {R:0F}
+# JP | {R:05}
+# JP | そうだよ！
+# JP | たしか シャツが
+# JP | はみでて いたんだ！
+# JP | {PAGE}
+# JP | ・・・と すると
+# JP | あの ネクタイピンは
+# JP | かんけい なくなるよな
+{R:02}
+{R:0F}
+{R:05}
+That's it!
+The shirt
+hung out!
+{PAGE}
+...Then that
+tie pin has
+no bearing.
+
+--- S18.M007 ---
+# JP | あれは だれかに つみを
+# JP | きせるために わざと
+# JP | おいて あったのか？
+Was it left
+to frame
+someone?
+
+--- S18.M008 ---
+# JP | {R:02}
+# JP | {R:0F}
+# JP | {R:05}
+# JP | ・・・おもいだした！
+# JP | たしか ネクタイが
+# JP | みだれて いたんだ
+# JP | {PAGE}
+# JP | たぶん オーナーを
+# JP | ころした ときに
+# JP | おとしたんだろう
+{R:02}
+{R:0F}
+{R:05}
+...I recall!
+His tie was
+a mess!
+{PAGE}
+He likely
+dropped it
+killing him.
+
+--- S18.M009 ---
+# JP | ・・・ということは
+# JP | はんにんは ぬけみちを
+# JP | しっている じんぶつか？
+# JP | {PAGE}
+# JP | このなかで めいろの
+# JP | ぬけみちを しっている
+# JP | ひとは だれだ？
+...So the
+killer knows
+shortcuts?
+{PAGE}
+Who among us
+knows the
+maze's exit?
+
+--- S18.M010 ---
+# JP | ・・・それとなく
+# JP | みんなに きいて
+# JP | みるしか ないな・・・
+...I'll have
+to quietly
+ask around.
+
+--- S18.M011 ---
+# JP | {R:02}
+# JP | はんにんは オーナーの
+# JP | ほかに たえこさんまで
+# JP | さつがい した・・・
+# JP | {PAGE}
+# JP | そして たえこさんは
+# JP | めいろを つくった
+# JP | じんぶつ だった・・・
+{R:02}
+The culprit
+killed the
+owner, Taeko
+{PAGE}
+Taeko was
+the maze's
+creator...
+
+--- S18.M012 ---
+# JP | いったい たえこさんが
+# JP | ころされた りゆうは
+# JP | {PAGE}
+# JP | ・・・なんなんだ？
+# JP |  めいろでの うらみ
+# JP |  めいろに くわしいから<0A>
+# JP | {R:00}
+What's the
+reason Taeko
+was killed?
+{PAGE}
+...Which?
+ Maze grudge
+ Knows maze<0A>
+{R:00}
+
+--- S18.M013 ---
+# JP | {R:02}
+# JP | ひょっとして はんにんは
+# JP | めいろの ことで
+# JP | うらみが あったのか？
+# JP | {PAGE}
+# JP | ・・・たとえば
+# JP | たえこさんに しごとを
+# JP | とられた うらみ・・・
+{R:02}
+Maybe the
+culprit bore
+maze grudge?
+{PAGE}
+...Perhaps
+Taeko took
+their job...
+
+--- S18.M014 ---
+# JP | ・・・まだ だんていは
+# JP | できないが じゅうぶん
+# JP | どうきには なるな
+# JP | {PAGE}
+# JP | ・・・と すると
+# JP | オーナーも しごとの
+# JP | ことで うらまれていた？
+No proof yet
+but it's a
+fine motive.
+{PAGE}
+...Was the
+owner hated
+over work?
+
+--- S18.M015 ---
+# JP | {R:0F}
+# JP | {R:05}
+# JP | なるほど！
+# JP | そう かんがえると
+# JP | つじつまが あうな・・・
+{R:0F}
+{R:05}
+I see!
+That way it
+adds up...
+
+--- S18.M016 ---
+# JP | {R:02}
+# JP | めいろに くわしいから
+# JP | ころされたのか？
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:05}
+# JP | ・・・そうか！
+# JP | めいろに くわしければ
+# JP | ぬけみちも しっている
+{R:02}
+Killed for
+knowing the
+maze well?
+{PAGE}
+{R:0F}
+{R:05}
+...I see!
+Maze experts
+know exits.
+
+--- S18.M017 ---
+# JP | そのことが バレると
+# JP | はんにんに とっては
+# JP | つごうが わるい・・・
+# JP | {PAGE}
+# JP | つまり くちふうじ か！
+# JP | ざんこくな はんにんだな
+# JP | いや あるいは・・・
+If that got
+out, it'd be
+bad news...
+{PAGE}
+To silence
+her! Cruel,
+or maybe...
+
+--- S18.M018 ---
+# JP | {R:02}
+# JP | オーナーも めいろに
+# JP | くわしかったのか・・・
+# JP | {PAGE}
+# JP | ほかに くわしいひとは
+# JP | いない みたいだし・・・
+{R:02}
+The owner
+knew it too
+{PAGE}
+Nobody else
+seems to
+know it.
+
+--- S18.M019 ---
+# JP | ・・・！？ まてよ
+# JP | オーナーが めいろに
+# JP | くわしいって ことは
+# JP | {PAGE}
+# JP | つまり・・・
+# JP |  そばに いるひとも
+# JP |  だから ねらわれた<0A>
+# JP | {R:00}
+...!? Wait.
+The owner
+knew it well
+{PAGE}
+That is...
+ His aides
+ Targeted<0A>
+{R:00}
+
+--- S18.M020 ---
+# JP | {R:02}
+# JP | いつも オーナーの
+# JP | そばにいる あのひとも
+# JP | くわしいんじゃ・・・？
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:05}
+# JP | ・・・なるほど
+# JP | そういう ことか！
+{R:02}
+The aide who
+is always by
+him knows?
+{PAGE}
+{R:0F}
+{R:05}
+...I see!
+That's it!
+
+--- S18.M021 ---
+# JP | {R:02}
+# JP | {R:0F}
+# JP | {R:05}
+# JP | そうか！
+# JP | だから ねらわれたんだ
+# JP | {PAGE}
+# JP | ひょっとして はんにんは
+# JP | めいろの なかに
+{R:02}
+{R:0F}
+{R:05}
+I see!
+That's why
+he was hit!
+{PAGE}
+Maybe the
+culprit hid
+in the maze
+
+--- S18.M022 ---
+# JP | ひとに しられたくない
+# JP | なにかを かくして
+# JP | いるんじゃ ないのか？
+# JP | {PAGE}
+# JP | ・・・と すると
+# JP | たえこさんが ねらわれた
+# JP | りゆうにも つながるな
+a secret
+no one must
+know of?
+{PAGE}
+...That ties
+in with why
+Taeko died.
+
+--- S18.M023 ---
+# JP | ・・・めいろなら
+# JP | なにか じけんを
+# JP | おこしやすいかな？<00>
+...A maze is
+easy cover
+for crime?<00>
+
+--- S18.M024 ---
+# JP | わかったぞ！
+# JP | はんにんは・・・
+# JP | {R:00}
+I got it!
+The culprit
+is...
+{R:00}
+
+--- S18.M025 ---
+# JP | そうだよな
+# JP | まだ わからないこと
+# JP | だらけだ<00>
+Right...
+Still a lot
+unknown...<00>
+
+--- S18.M026 ---
+# JP | ちょっと まてよ・・・
+# JP | なぞを とくには
+# JP | まだ はやすぎないか？<00>
+Hold on...
+Too soon to
+solve this?<00>
+
+--- S18.M027 ---
+# JP | ぬけみち か・・・
+# JP | はんにんは こいつを
+# JP | りよう したのかな？<00>
+Shortcut...
+Culprit used
+it, maybe?<00>
+
+--- S18.M028 ---
+# JP | そうか！
+# JP | はんにんは・・・
+# JP | {R:00}
+I see!
+The culprit
+is...
+{R:00}
+
+--- S18.M029 ---
+# JP | やっぱり あせらずに
+# JP | もうすこし かんがえて
+# JP | みると するか・・・<00>
+Don't rush,
+think a bit
+more...<00>
+
+--- S18.M030 ---
+# JP | いや まて・・・
+# JP | けっていてきな
+# JP | しょうこが ない・・・<00>
+No, wait...
+No decisive
+proof...<00>
+
+--- S18.M031 ---
+# JP | やっと わかったぞ！
+# JP | はんにんは・・・
+# JP | {R:00}
+At last!
+The culprit
+is...
+{R:00}
+
+--- S18.M032 ---
+# JP | しょうこも なにもかも
+# JP | これで ぜんぶ
+# JP | そろったんだ！<00>
+All proof is
+now in hand!<00>
+
+--- S18.M033 ---
+# JP | オレたちが ひろった
+# JP | ネクタイピンに
+# JP | ついて だけど・・・
+About the
+tie pin we
+picked up...
+
+--- S18.M034 ---
+# JP | あんたは だれかに
+# JP | つみを きせるために
+# JP | {PAGE}
+# JP | わざと こいつを
+# JP | おとしたんだ！
+To pin the
+crime on
+someone,
+{PAGE}
+you dropped
+this on
+purpose!
+
+--- S18.M035 ---
+# JP | これは あんたの
+# JP | ものじゃ ないのか？
+# JP | {PAGE}
+# JP | つまり あんたは
+# JP | めいろの ぬけみちを
+# JP | つかって
+Isn't this
+yours?
+{PAGE}
+That means
+you used the
+secret path
+
+--- S18.M036 ---
+# JP | はんこうを
+# JP | おこなったんだ！
+to commit
+the crimes!
+
+--- S18.M037 ---
+# JP | あんたが たえこさんを
+# JP | ころした りゆうは
+Your reason
+for killing
+Taeko is...
+
+--- S18.M038 ---
+# JP | この ゆうえんちで
+# JP | かのじょと しごとを
+# JP | していく うえで
+# JP | {PAGE}
+# JP | かのじょが じゃまに
+# JP | なって きたんだろう？
+In working
+with her in
+this park...
+{PAGE}
+she got in
+your way,
+didn't she?
+
+--- S18.M039 ---
+# JP | オーナーは きっと
+# JP | たえこさんを しんらい
+# JP | していて
+# JP | {PAGE}
+# JP | あんたは そのことも
+# JP | きに いらなかったんだ！
+The owner
+must have
+trusted her,
+{PAGE}
+You also
+resented
+that, too!
+
+--- S18.M040 ---
+# JP | かのじょに ぬけみちの
+# JP | ことを はなされると
+# JP | こまるから だろう？
+# JP | {PAGE}
+# JP | たえこさんは めいろを
+# JP | つくった じんぶつ・・・
+# JP | つまり あんたは
+Afraid she'd
+tell of the
+secret path?
+{PAGE}
+Taeko made
+the maze...
+So you...
+
+--- S18.M041 ---
+# JP | くちふうじの ために
+# JP | かのじょを
+# JP | ころしたんだ！
+killed her
+to silence
+her!
+
+--- S18.M042 ---
+# JP | オーナーが めいろに
+# JP | くわしいって きいてから
+# JP | {PAGE}
+# JP | オレは なるほど と
+# JP | おもったんだ
+Hearing the
+owner knew
+the maze...
+{PAGE}
+I thought,
+'That fits.'

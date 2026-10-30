@@ -1,0 +1,474 @@
+# STREAM 20  (bank 5 @7460)  -- 50 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S20.M000 ---
+# JP | はんにんが わかったぞ！
+# JP | それは・・・
+# JP | {R:08}
+# JP | だ！
+I know who
+did it...
+{R:08}
+!
+
+--- S20.M001 ---
+# JP | ええっ！？
+What!?
+
+--- S20.M002 ---
+# JP | だって おまえ・・・
+# JP | あのひとは しんでるって
+# JP | いったじゃ ねーか！
+But you...
+said they
+were dead!
+
+--- S20.M003 ---
+# JP | いや オレたちは
+# JP | だまされて いたんだ
+# JP | あのひとは いきている！
+No, we were
+fooled! They
+are alive!
+
+--- S20.M004 ---
+# JP | そ それじゃ
+# JP | いま どこに・・・！？
+T-then
+where are
+they now!?
+
+--- S20.M005 ---
+# JP | オレの カンでは
+# JP | たぶん このなかに いる
+# JP | さがして みようぜ！
+My hunch is
+they're in
+here. Look!
+
+--- S20.M006 ---
+# JP | あれ？ うしろの
+# JP | かべから
+# JP | なにか ころがって・・・
+Huh? Out of
+the wall...
+rolling out!
+
+--- S20.M007 ---
+# JP | え・・・！？
+# JP | きゃあああっ！！
+Huh...!?
+Eeeek!!
+
+--- S20.M008 ---
+# JP | こ これは
+# JP | {R:08}
+# JP | ！？
+Th-this is
+{R:08}
+!?
+
+--- S20.M009 ---
+# JP | はんにんは
+# JP | {R:08}
+# JP | {R:01}
+# JP | あんた だろ！
+It's 
+{R:08}
+{R:01}
+You did it!
+
+--- S20.M010 ---
+# JP | ・・・まだ わからない
+# JP | ことは あるけどね
+# JP | {PAGE}
+# JP | さあ おっちゃんの
+# JP | まえで ぜんぶ
+# JP | はいて もらおうか！
+Some things
+are unclear,
+but...
+{PAGE}
+Now, before
+Uncle, spill
+it all!
+
+--- S20.M011 ---
+# JP | ・・・こんな ところに
+# JP | よびだして なにかと
+# JP | おもえば・・・
+...Calling
+me out here
+for this?
+
+--- S20.M012 ---
+# JP | ・・・おまえら
+# JP | いいかげんに しないと
+# JP | ほんきで おこるぞ
+...Knock it
+off, or I'll
+get angry.
+
+--- S20.M013 ---
+# JP | たえこは じぶんの
+# JP | ぶかに しか めいろの
+# JP | ことは はなしてないんだ
+Taeko only
+told her own
+staff of it.
+
+--- S20.M014 ---
+# JP | オレも おおくぼも
+# JP | いままで しらなかった
+# JP | こと なんだぞ
+Even Okubo
+and I never
+knew of it!
+
+--- S20.M015 ---
+# JP | それでも うたがうなら
+# JP | すきにしろ
+# JP | どこへでも いってやる
+If you still
+doubt, fine.
+Take me in!
+
+--- S20.M016 ---
+# JP | このあと <08>
+# JP | は
+# JP | おっちゃんの ところで
+# JP | じじょうを はなした
+# JP | {PAGE}
+# JP | おっちゃんは ひたすら
+# JP | あやまり オレたちは
+# JP | さんざん おこられた
+Then <08>
+{R:01}
+told Uncle
+the story.
+{PAGE}
+Uncle bowed
+and we got
+a scolding.
+
+--- S20.M017 ---
+# JP | どうやら オレは
+# JP | みこみちがいを
+# JP | していた らしい・・・<00>
+Looks like I
+misjudged
+things...<00>
+
+--- S20.M018 ---
+# JP | ホントなの？
+# JP | コナンくん・・・
+Really?
+Conan...
+
+--- S20.M019 ---
+# JP | ・・・ああ
+# JP | まちがい ない
+...Yeah.
+No mistake.
+
+--- S20.M020 ---
+# JP | で・・・ でもよ
+# JP | オレたち だけで
+# JP | だいじょうぶ かよ・・・
+But will we
+be okay on
+our own...?
+
+--- S20.M021 ---
+# JP | や やっぱり おとなの
+# JP | ひとを よんで
+# JP | きた ほうが・・・
+Maybe we
+should fetch
+an adult...
+
+--- S20.M022 ---
+# JP | コドモの いうことなんて
+# JP | きいちゃ くれねーよ
+# JP | ・・・いいか？ いくぞ！
+# JP | {PAGE}
+# JP | おい！ きいてんだろ！？
+# JP | しんはんにん！！
+Adults won't
+listen...
+Ready? Go!
+{PAGE}
+Hey! I know
+you can hear
+me, killer!!
+
+--- S20.M023 ---
+# JP | ・・・まだ わかんねー
+# JP | ことが いくつか
+# JP | あるんだけど・・・
+# JP | {PAGE}
+# JP | でてきて せつめいして
+# JP | もらおうか！！
+# JP | たむらさん！！
+...I'm still
+unsure of a
+few things.
+{PAGE}
+Come out and
+explain!!
+Mr. Tamura!!
+
+--- S20.M024 ---
+# JP | おや！？
+# JP | どうしたんだい？
+# JP | ぼうやたち・・・
+Oh!?
+What's up,
+boys...?
+
+--- S20.M025 ---
+# JP | とぼけんなよ
+# JP | ネタは われてんだ
+Don't play
+dumb. We
+know it all.
+
+--- S20.M026 ---
+# JP | え！？
+# JP | なにが どうしたって！？
+Huh!?
+What're you
+saying!?
+
+--- S20.M027 ---
+# JP | て てめー！！
+# JP | いいかげんに・・・
+Y-you jerk!!
+Enough of
+this...
+
+--- S20.M028 ---
+# JP | それは こっちの
+# JP | セリフだよ
+# JP | ぼうやたち・・・
+# JP | {PAGE}
+# JP | その ていどの
+# JP | すいりで わたしを
+# JP | はんにんに しようなんて
+That's my
+line, boys
+{PAGE}
+To accuse me
+on such weak
+deduction...
+
+--- S20.M029 ---
+# JP | ぼうやたちの おじさんが
+# JP | しんじてくれると
+# JP | おもうかい？
+Do you think
+your uncle
+believes it?
+
+--- S20.M030 ---
+# JP | な・・・ なに！？
+W-what!?
+
+--- S20.M031 ---
+# JP | このあと オレたちは
+# JP | たむらを おっちゃんの
+# JP | まえに つれていき
+We then took
+Tamura to
+Uncle and...
+
+--- S20.M032 ---
+# JP | いちぶしじゅう せつめい
+# JP | したが あんのじょう
+# JP | しんじて もらえなかった
+told him all
+but he just
+refused.
+
+--- S20.M033 ---
+# JP | ぬけみちの かべに
+# JP | うめられた オーナーと
+# JP | たえこさんの
+# JP | {PAGE}
+# JP | したいが みつかったのは
+# JP | ずっと あとの ことで
+Walled up in
+the passage:
+owner, Taeko
+{PAGE}
+Their bodies
+were found
+much later,
+
+--- S20.M034 ---
+# JP | そのころ たむらは
+# JP | すでに どこかへ
+# JP | すがたを けしたという
+# JP | {PAGE}
+# JP | ちくしょう・・・
+# JP | あと 1ぽ
+# JP | だったのに・・・<00>
+By then,
+Tamura had
+vanished...
+{PAGE}
+Damn it...
+So close...<00>
+
+--- S20.M035 ---
+# JP | つまり あんたは
+# JP | つねに オーナーの
+# JP | そばにいた ことで
+# JP | {PAGE}
+# JP | ぬけみちの そんざいを
+# JP | しり はんこうに
+# JP | りよう したんだ
+So being at
+the owner's
+side always,
+{PAGE}
+you learned
+the path and
+used it!
+
+--- S20.M036 ---
+# JP | ぬけみちを しっている
+# JP | たえこさんまで
+# JP | ころす なんて・・・
+# JP | {PAGE}
+# JP | あんた みたいに
+# JP | きの よわそうな やつは
+# JP | なにするか わかんねーな
+Killing even
+Taeko, who
+knew it...
+{PAGE}
+Meek guys
+like you can
+do anything.
+
+--- S20.M037 ---
+# JP | え！？ そうだろう！？
+# JP | たむらさん！！
+Am I right,
+Mr. Tamura!!
+
+--- S20.M038 ---
+# JP | クックック・・・
+# JP | そこまで わかるとは
+# JP | こぞう なにもんだ？
+Heh heh...
+Clever. Who
+are you?
+
+--- S20.M039 ---
+# JP | えどがわ コナン！
+# JP | たんていだ！
+I'm Conan
+Edogawa!
+A detective!
+
+--- S20.M040 ---
+# JP | フン・・・
+# JP | ガキだと おもって
+# JP | ゆだん してたぜ・・・
+# JP | {PAGE}
+# JP | おまえらが ぬけみちを
+# JP | みつけた ときには
+# JP | さすがに あせったよ
+Hmph... took
+you for kids
+and relaxed.
+{PAGE}
+Finding the
+secret path
+rattled me.
+
+--- S20.M041 ---
+# JP | わるいが オレは
+# JP | ころす つもりなんて
+# JP | なかったんだ・・・
+# JP | {PAGE}
+# JP | でも きが ついたら
+# JP | オーナーの くびを
+# JP | しめてたのさ
+Sorry, but I
+never meant
+to kill...
+{PAGE}
+But before I
+knew it, I'd
+choked him.
+
+--- S20.M042 ---
+# JP | あわてて かくそうと
+# JP | したんだが おまえらが
+# JP | じゃま ばかり して
+# JP | {PAGE}
+# JP | あの おんなも そうだ
+# JP | いつ ぬけみちの ことを
+# JP | はなすか ヒヤヒヤしたぜ
+I rushed to
+hide it, but
+you meddled.
+{PAGE}
+Her too. I
+feared she'd
+reveal it.
+
+--- S20.M043 ---
+# JP | まあ いい・・・
+# JP | やっちまった ものは
+# JP | しかたない・・・
+# JP | {PAGE}
+# JP | あとは おまえらが
+# JP | きえて くれれば
+# JP | いい だけだ！
+Oh well...
+What's done
+is done...
+{PAGE}
+Now I just
+need you
+to vanish!
+
+--- S20.M044 ---
+# JP | うわあっ！！
+Waaah!!
+
+--- S20.M045 ---
+# JP | に にげろ！！
+R-run!!
+
+--- S20.M046 ---
+# JP | まて！！
+Wait!!
+
+--- S20.M047 ---
+# JP | ど どうしよう！！
+# JP | おいかけて くるよ！！
+W-what now!!
+He's chasing
+us!!
+
+--- S20.M048 ---
+# JP | おおひろまへ いくぞ！！
+# JP | おっちゃんたちが
+# JP | いる はずだ！！
+Great Hall!!
+Uncle waits
+there!!
+
+--- S20.M049 ---
+# JP | じゃ・・・ じゃあ
+# JP | やっぱり
+# JP | しんで・・・！？<00>
+T-then...
+they really
+died...!?<00>

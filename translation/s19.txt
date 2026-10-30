@@ -1,0 +1,456 @@
+# STREAM 19  (bank 5 @6EA5)  -- 53 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S19.M000 ---
+# JP | はんにんが わかったぞ！
+I know who
+did it!
+
+--- S19.M001 ---
+# JP | ええっ！？
+# JP | もう わかったのかよ！？
+What!? You
+figured it
+out already?
+
+--- S19.M002 ---
+# JP | コナンくん
+# JP | すごーい！！
+Wow, Conan!
+Amazing!!
+
+--- S19.M003 ---
+# JP | い・・・ いったい
+# JP | だれ なんですか！？
+W-who could
+it be!?
+
+--- S19.M004 ---
+# JP | はんにんは
+# JP | {R:08}
+# JP | だよ！
+# JP | あのひとしか いない
+It's...
+{R:08}
+!
+Nobody else!
+
+--- S19.M005 ---
+# JP | そーだったのか！
+# JP | なら はやいとこ
+# JP | つかまえよーぜ！
+I see! Let's
+grab 'em
+quickly!
+
+--- S19.M006 ---
+# JP | ねえ ねえ
+# JP | どーして わかったの？
+Hey, hey,
+how'd you
+know?
+
+--- S19.M007 ---
+# JP | ・・・え？
+...Huh?
+
+--- S19.M008 ---
+# JP | きめてとなる しょうこは
+# JP | なんだったんですか？
+What was the
+decisive
+evidence?
+
+--- S19.M009 ---
+# JP | ・・・は？
+# JP | えーっと・・・
+...Huh?
+Um...
+
+--- S19.M010 ---
+# JP | ・・・おい コナン
+# JP | まさか・・・
+...Conan...
+Don't tell
+me you...
+
+--- S19.M011 ---
+# JP | じょーだん でした！
+# JP | ・・・なんて
+# JP | いうんじゃ・・・
+'Kidding!'
+...You won't
+say that...
+
+--- S19.M012 ---
+# JP | ハ・・・
+# JP | ハハハ・・・ バレた？
+# JP | {R:0D}
+Ha...
+Ha ha...
+Busted?
+{R:0D}
+
+--- S19.M013 ---
+# JP | うっそー！！
+# JP | しんじらんない
+# JP | コナンくん！！
+No way!!
+Unbelievable
+Conan!!
+
+--- S19.M014 ---
+# JP | わー！！
+# JP | ごめんよ！！ ほんの
+# JP | じょーだん なんだよ！！
+Waah!!
+Sorry!! Just
+a joke!!
+
+--- S19.M015 ---
+# JP | ・・・このあと オレは
+# JP | さんざん みんなに
+# JP | どつき まわされ・・・
+# JP | {PAGE}
+# JP | あとで けいさつに
+# JP | たすけられて からも
+...Then they
+beat me up
+good...
+{PAGE}
+Even after
+the police
+saved us...
+
+--- S19.M016 ---
+# JP | しばらく みんなに
+# JP | くちも きいて
+# JP | もらえなかった・・・
+# JP | {PAGE}
+# JP | ほんの じょーだん
+# JP | だったのに・・・<00>
+Nobody would
+talk to me
+for a bit...
+{PAGE}
+It was only
+a joke...<00>
+
+--- S19.M017 ---
+# JP | はんにんが わかったぞ！
+# JP | それは・・・
+# JP | {R:08}
+# JP | だ！
+I know who
+did it...
+{R:08}
+!
+
+--- S19.M018 ---
+# JP | ええっ！？
+What!?
+
+--- S19.M019 ---
+# JP | な なぜ！？
+W-why!?
+
+--- S19.M020 ---
+# JP | どうして！？ そのひとが
+# JP | しんでるって いったの
+# JP | コナンくん でしょ！？
+Why!?
+You said
+they died!?
+
+--- S19.M021 ---
+# JP | ああ・・・ でも
+# JP | オレたちは まんまと
+# JP | だまされたんだ
+# JP | {PAGE}
+# JP | いきてるんだよ
+# JP | {R:08}
+# JP | は！
+# JP | しんだふりを してるのさ
+Yeah... But
+we were
+totally had.
+{PAGE}
+Still alive:
+{R:08}
+!
+Playing dead
+
+--- S19.M022 ---
+# JP | さあ みんなで
+# JP | {R:08}
+# JP | を
+# JP | つかまえようぜ！
+Let's catch
+{R:08}
+!
+
+--- S19.M023 ---
+# JP | ・・・だが このあと
+# JP | オレたちは らんに
+# JP | つかまり・・・
+# JP | {PAGE}
+# JP | しかたなく おっちゃんに
+# JP | わけを はなしたが
+# JP | わらいとばされた
+...Then Ran
+caught us...
+{PAGE}
+We told him,
+but he just
+laughed.
+
+--- S19.M024 ---
+# JP | そのうち みっしつに
+# JP | きづいた けいびいんが
+# JP | {PAGE}
+# JP | けいさつに れんらくし
+# JP | オレたちは
+# JP | たすけられたが
+A guard soon
+noticed the
+secret room,
+{PAGE}
+They called
+the police,
+rescuing us,
+
+--- S19.M025 ---
+# JP | じけんの ほうは
+# JP | したいが はっけんされず
+# JP | {PAGE}
+# JP | けっきょく
+# JP | めいきゅういりと
+# JP | なった・・・<00>
+but no body
+was found in
+the case,
+{PAGE}
+In the end,
+cold case...<00>
+
+--- S19.M026 ---
+# JP | たむらさん・・・
+# JP | はんにんは
+# JP | あんた だろ！
+Tamura...
+You're the
+culprit!
+
+--- S19.M027 ---
+# JP | は？
+Huh?
+
+--- S19.M028 ---
+# JP | とぼけんなよ
+# JP | あんたが はんにん
+# JP | なんだろ？
+Don't play
+dumb! You're
+the culprit!
+
+--- S19.M029 ---
+# JP | ぼうやたち
+# JP | たんてい ゴッコかい？
+# JP | たのしそうだね
+# JP | {PAGE}
+# JP | ・・・でも しょうこも
+# JP | ないのに はんにんに
+# JP | されちゃ たまらんなあ
+Playing
+detective,
+boys? Fun!
+{PAGE}
+...But being
+accused with
+no proof?
+
+--- S19.M030 ---
+# JP | それに おじさんは いま
+# JP | いそがしいんだ
+# JP | じゃま しないで おくれ
+Besides, I'm
+busy now, so
+leave me be.
+
+--- S19.M031 ---
+# JP | （チッ・・・
+# JP |  しょうこ か・・・）
+(Tch...
+Proof...)
+
+--- S19.M032 ---
+# JP | はんにんは
+# JP | {R:08}
+# JP | {R:01}
+# JP | あんた だろ！
+It's 
+{R:08}
+{R:01}
+You did it!
+
+--- S19.M033 ---
+# JP | もう あきらめろ！
+Give up now!
+
+--- S19.M034 ---
+# JP | かんねんして
+# JP | じしゅ して ください！
+Give up and
+confess,
+please!
+
+--- S19.M035 ---
+# JP | わたしたちが
+# JP | にがさないんだから！
+We won't let
+you escape!
+
+--- S19.M036 ---
+# JP | ふう・・・
+# JP | なんなんだ？ こいつら
+Sigh...
+What's with
+these kids?
+
+--- S19.M037 ---
+# JP | さあな・・・
+# JP | たんてい ゴッコでも
+# JP | はやってるんじゃ ねーか
+Who knows...
+Maybe it's a
+sleuth fad?
+
+--- S19.M038 ---
+# JP | おい・・・
+# JP | コドモは おとなしく
+# JP | ホールに もどってろよ
+Hey... Kids,
+head back to
+the hall.
+
+--- S19.M039 ---
+# JP | オレたちが
+# JP | つれてって やるよ
+# JP | ほら！
+We'll lead
+you there,
+come on!
+
+--- S19.M040 ---
+# JP | ねえ はんにんは
+# JP | {R:08}
+# JP | {R:01}
+# JP | あなた でしょ？
+It's 
+{R:08}
+{R:01}
+you, right?
+
+--- S19.M041 ---
+# JP | え！？
+Huh!?
+
+--- S19.M042 ---
+# JP | コナンくんが いうから
+# JP | しんじては みたけど
+# JP | ・・・なんか ちがうよね
+I believed
+Conan, but
+it seems off
+
+--- S19.M043 ---
+# JP | ええ・・・
+# JP | ボクも そう おもってる
+# JP | ところ なんです・・・
+Yes... I was
+thinking so
+too...
+
+--- S19.M044 ---
+# JP | ホントに
+# JP | だいじょうぶ なのかよ
+# JP | コナンの ヤツ・・・
+Is Conan
+really OK?
+
+--- S19.M045 ---
+# JP | ・・・コ・ナ・ン くーん
+# JP | ・・・・・・・・・・
+Co-na-n...
+..........
+
+--- S19.M046 ---
+# JP | たんてい ゴッコも
+# JP | いーかげんに
+# JP | しなさいっ！！
+Stop playing
+detective
+already!!
+
+--- S19.M047 ---
+# JP | で でも・・・
+B-but...
+
+--- S19.M048 ---
+# JP | まあ まあ
+# JP | らんさん そんなに
+# JP | いわなくても・・・
+Now, now,
+Ran, no need
+to say that.
+
+--- S19.M049 ---
+# JP | いいえ こういう ことは
+# JP | ちゃんと しかって
+# JP | おかないと・・・
+# JP | {PAGE}
+# JP | くど くど くど・・・
+# JP | ・・・・・・・・・・・
+No, I must
+scold him
+properly...
+{PAGE}
+Nag nag nag
+..........
+
+--- S19.M050 ---
+# JP | らんの せっきょうは
+# JP | いつもより ねんいりに
+# JP | おこなわれ・・・
+# JP | {PAGE}
+# JP | けいびいんが みっしつに
+# JP | きづいて けいさつに
+# JP | れんらくして くれるまで
+Ran lectured
+us even more
+than ever...
+{PAGE}
+till a guard
+noticed us &
+got police.
+
+--- S19.M051 ---
+# JP | オレたちは こってり
+# JP | しぼられた・・・
+# JP | {PAGE}
+# JP | けっきょく じけんの
+# JP | ほうも したいが
+# JP | どこかに きえてしまい
+We got a
+thorough
+grilling...
+{PAGE}
+The bodies
+vanished and
+the case...
+
+--- S19.M052 ---
+# JP | めいきゅういりと
+# JP | なって しまった・・・<00>
+went cold...<00>
