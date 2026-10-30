@@ -1,0 +1,394 @@
+# STREAM 21  (bank 5 @7B19)  -- 47 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S21.M000 ---
+# JP | うわー！！
+# JP | もー だめだ！！
+Waaah!!
+It's over!!
+
+--- S21.M001 ---
+# JP | クックック・・・
+# JP | こんどこそ おわりだな
+Heh heh...
+This is the
+end for you
+
+--- S21.M002 ---
+# JP | ！！ そうだ！！
+# JP | たしか ゲーセンで
+# JP | サッカーボールを・・・
+!! Right!!
+The arcade's
+soccer ball…
+
+--- S21.M003 ---
+# JP | よーし・・・ シューズの
+# JP | しゅつりょくを
+# JP | あげて・・・
+OK... boost
+the shoes'
+power...
+
+--- S21.M004 ---
+# JP | てめーの こんじょう
+# JP | たたきなおして・・・
+# JP | ・・・やるぜっ！！<0F>
+# JP | {R:13}
+# JP | {R:00}
+Fixing your
+bad attitude
+Here I go!!<0F>
+{R:13}
+{R:00}
+
+--- S21.M005 ---
+# JP | ！！
+# JP | ぐあっ！！
+!!
+Guaah!!
+
+--- S21.M006 ---
+# JP | ふう・・・
+# JP | あぶなかったぜ・・・<00>
+Phew...
+Close one...<00>
+
+--- S21.M007 ---
+# JP | やったー！！
+# JP | たすかったのね！！
+Yay!!
+We're safe!!
+
+--- S21.M008 ---
+# JP | よくも やったな！！
+# JP | こいつめ！！
+You'll pay!!
+You jerk!!
+
+--- S21.M009 ---
+# JP | げんたくん！！
+# JP | ぼうりょくは
+# JP | いけませんよ・・・
+Genta!!
+No violence,
+please...
+
+--- S21.M010 ---
+# JP | ・・・こうして
+# JP | オレたちは たむらを
+# JP | やっつけて・・・
+# JP | {PAGE}
+# JP | のこった ものは
+# JP | ぜんいん ぶじに
+# JP | かえることが できた
+...And so we
+beat Tamura,
+and...
+{PAGE}
+All who were
+left made it
+home safe.
+
+--- S21.M011 ---
+# JP | ・・・すうじつご
+# JP | オレたちは けいさつに
+# JP | ひょうしょう され
+# JP | {PAGE}
+# JP | しょうねん たんていだん
+# JP | またまた おてがら！！
+# JP | って ほめられたんだ<00>
+Days later,
+the police
+honored us,
+{PAGE}
+'Great work,
+Detective
+Boys!'<00>
+
+--- S21.M012 ---
+# JP | あわわわ・・・
+# JP | こ ころさないで・・・
+Eeep...
+D-don't kill
+me...
+
+--- S21.M013 ---
+# JP | クックック・・・
+# JP | こんどこそ おわりだな
+Heh heh...
+This is the
+end for you
+
+--- S21.M014 ---
+# JP | はあっ！！<0F>
+# JP | {R:13}
+# JP | {R:00}
+Hyaah!!<0F>
+{R:13}
+{R:00}
+
+--- S21.M015 ---
+# JP | ！！
+# JP | ぐあっ！！
+!!
+Guaah!!
+
+--- S21.M016 ---
+# JP | ら らんねーちゃん！！<00>
+S-Sis Ran!!<00>
+
+--- S21.M017 ---
+# JP | すっごーい！！
+Awesome!!
+
+--- S21.M018 ---
+# JP | つ・・・ つえー・・・
+So strong...
+
+--- S21.M019 ---
+# JP | か・・・
+# JP | かっこいー・・・
+S-so
+cool...
+
+--- S21.M020 ---
+# JP | みんな！！
+# JP | だいじょうぶ！？
+Everyone!!
+Are you OK!?
+
+--- S21.M021 ---
+# JP | ・・・こうして
+# JP | オレたちは らんの
+# JP | おかげで
+# JP | {PAGE}
+# JP | ぜんいん ぶじ
+# JP | けいさつに たすけられた
+...Thanks to
+Ran, all of
+us were safe
+{PAGE}
+The police
+came to our
+rescue.
+
+--- S21.M022 ---
+# JP | らんは みんなに
+# JP | ほめられ うれしいやら
+# JP | てれるやらで・・・
+# JP | {PAGE}
+# JP | でも らん・・・
+# JP | おまえの おかげで
+# JP | ホントに たすかったぜ<00>
+Ran blushed
+at all the
+praise...
+{PAGE}
+Ran... you
+really saved
+us all.<00>
+
+--- S21.M023 ---
+# JP | お おまえら
+# JP | どうしたんだ！？
+Y-you guys,
+what is it!?
+
+--- S21.M024 ---
+# JP | まて！！
+# JP | ガキどもめ！！
+Wait!!
+You brats!!
+
+--- S21.M025 ---
+# JP | おじさん あいつだ！！
+# JP | あいつが はんにんだ！！
+Uncle, it's
+him!! He's
+the killer!!
+
+--- S21.M026 ---
+# JP | なに！？
+What!?
+
+--- S21.M027 ---
+# JP | こいつか！！
+This one!?
+
+--- S21.M028 ---
+# JP | とりおさえろ！！
+Catch him!!
+
+--- S21.M029 ---
+# JP | ・・・こうして たむらは
+# JP | おっちゃんたちの てで
+# JP | とりおさえられ・・・
+# JP | {PAGE}
+# JP | ぜんいん ぶじ
+# JP | けいさつに たすけられた
+Tamura was
+caught by
+Uncle & co.
+{PAGE}
+We were all
+rescued by
+the police.
+
+--- S21.M030 ---
+# JP | まったく・・・
+# JP | コドモだと こんなに
+# JP | くろう するんだもんな
+# JP | {PAGE}
+# JP | はやく もとの
+# JP | からだに
+# JP | もどりたいぜ・・・<00>
+Honestly...
+Being a kid
+is so hard.
+{PAGE}
+I want my
+real body
+back soon...<00>
+
+--- S21.M031 ---
+# JP | ホールは だめだ！！
+# JP | おんなの ひと
+# JP | ばっかりだ！！
+# JP | {PAGE}
+# JP | おおひろまに
+# JP | おっちゃんたちが
+# JP | いる はずだ！！
+No hall!!
+Only women
+there!!
+{PAGE}
+Great Hall!!
+Uncle should
+be there!!
+
+--- S21.M032 ---
+# JP | しまった！！
+# JP | もう にげきれねえ！！
+Damn!!
+Can't outrun
+him!!
+
+--- S21.M033 ---
+# JP | クックック・・・
+# JP | あきらめるんだな
+Heh heh...
+Give up.
+
+--- S21.M034 ---
+# JP | ・・・そ そうだ！！
+# JP | あがさ はかせが
+# JP | いってたっけ・・・
+...A-ha!!
+Dr. Agasa
+once said...
+
+--- S21.M035 ---
+# JP | これは しんしゅく
+# JP | サスペンダーと いってな
+These are
+extendable
+suspenders.
+
+--- S21.M036 ---
+# JP | ボタン ひとつで
+# JP | のびちぢみ するんじゃ
+One button
+stretches or
+shrinks it!
+
+--- S21.M037 ---
+# JP | よーし・・・
+# JP | こいつは つかえるかも
+# JP | ・・・
+OK...
+This might
+work...
+
+--- S21.M038 ---
+# JP | ん・・・？ その
+# JP | サスペンダーで わたしを
+# JP | しばろうと してるのか？
+# JP | {PAGE}
+# JP | クックック・・・
+# JP | ムダだ ムダだ！！
+# JP | それっ！！
+Hm...?
+You'd tie me
+with these?
+{PAGE}
+Heh heh...
+Useless!
+Take that!!
+
+--- S21.M039 ---
+# JP | ああっ！！
+# JP | こいつ・・・！！
+Aaah!!
+You...!!
+
+--- S21.M040 ---
+# JP | ど・・・ どうしよう
+# JP | とられちゃったよ・・・
+What do we
+do? He took
+it away...
+
+--- S21.M041 ---
+# JP | ほう・・・
+# JP | こんな ところに
+# JP | しかけが・・・
+# JP | {PAGE}
+# JP | ・・・しかし
+# JP | つかえなければ タダの
+# JP | ガラクタだなあ！！
+Hoh...
+A device in
+here too...
+{PAGE}
+...But if I
+can't use it
+it's scrap!!
+
+--- S21.M042 ---
+# JP | や やべえ！！
+# JP | にげろ！！
+Uh-oh!!
+Run!!
+
+--- S21.M043 ---
+# JP | まて！！
+# JP | にがさんぞ！！
+Wait!!
+You won't
+escape!!
+
+--- S21.M044 ---
+# JP | きいたわよ らん
+# JP | すごい かつやく
+# JP | だったんだって？
+Heard, Ran!
+You were
+amazing?
+
+--- S21.M045 ---
+# JP | ハッハッハ！！
+# JP | さすが オレの
+# JP | むすめだ！！
+Ha ha ha!!
+That's my
+daughter!!
+
+--- S21.M046 ---
+# JP | え？ いや・・・
+# JP | そんな・・・
+# JP | それほどでも・・・
+Huh? Oh...
+No... it was
+nothing...

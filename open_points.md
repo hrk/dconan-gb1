@@ -41,8 +41,13 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [L14] OPEN  S20 M16: `"Then <08>" + {R:01}` -- same check for the inline name followed by a forced new row.
 - [L15] OPEN  Culprit pronouns: where the culprit is unnamed in S18 I used neutral wording ("the culprit", "their job"); once you confirm who the culprit is in each branch we can make them specific.
 
+- [L16] OPEN  S21 M04/M14: the boosted-kick and karate moves use `<0F>` terminators and `{R:13}{R:00}` (mini-game / action prompts). Check the on-screen text timing in the fight scene.
+- [L17] OPEN  S22 (roller coaster): tag-less dialogue between Ran, Kogoro, Tamura, Mizuho, Taeko and Ken -- speaker assignment inferred from content (M25-M28 Tamura/Ran, M35-M42 Mizuho/Taeko).
+- [L18] OPEN  S23 M38-M41 (Tamura's suicide note): wording is my reading of the bribery/forced-land-sale confession; please confirm against the scene when you see it (the note is addressed to Makoto and Midori).
+- [L19] OPEN  S23 M33-M34: the 'string trap' explanation is split across two messages; check it reads smoothly as one sentence.
+
 ## Not yet done
 - [N1] Title/menu/config strings (bank 3, uncompressed): GAME START, PASSWORD ENTRY, QUIT, etc.
 - [N2] Staff credits (bank 2).
 - [N3] Text baked into graphics (backgrounds, title logo, menu scrolls) -- later MVP.
-- [N4] Streams 21-36 (in progress; streams 0-20 done, see translation/ folder).
+- [N4] Streams 24-36 (in progress; streams 0-23 done, see translation/ folder).

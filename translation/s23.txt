@@ -1,0 +1,519 @@
+# STREAM 23  (bank 7 @5CAF)  -- 51 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S23.M000 ---
+# JP | ほう・・・ それで？
+Oh? So?
+
+--- S23.M001 ---
+# JP | な・・・ なにしろ
+# JP | とつぜんの ことで・・・
+# JP | どうしたら いいか・・・
+W-well, it's
+so sudden...
+I'm lost...
+
+--- S23.M002 ---
+# JP | ・・・へんな はなしだ
+# JP | コースターを てんけん
+# JP | した ときには
+# JP | {PAGE}
+# JP | どこも いじょう
+# JP | なかったのに・・・
+...It's odd.
+We inspected
+the coaster,
+{PAGE}
+and nothing
+was wrong...
+
+--- S23.M003 ---
+# JP | ・・・あら ボウヤ
+# JP | こんな ところを
+# JP | ウロウロしてて いいの？
+# JP | {PAGE}
+# JP | あの おねえさんに
+# JP | おこられるわよ
+# JP | はやく いきなさい
+...Oh, kid.
+Wandering
+here is OK?
+{PAGE}
+She'll scold
+you! Hurry
+along.
+
+--- S23.M004 ---
+# JP | みずほちゃん・・・
+# JP | いくら キミでも
+# JP | しまいには おこるよ
+# JP | {PAGE}
+# JP | だいたい オレと
+# JP | いっしょに コースターを
+# JP | てんけん してたのは
+Mizuho...
+Even you can
+make me mad
+{PAGE}
+Who checked
+the coaster
+with me?
+
+--- S23.M005 ---
+# JP | キミの かれだろう？
+# JP | なにか あったら
+# JP | だまっている ハズがない
+# JP | {PAGE}
+# JP | ・・・しかし キミの
+# JP | オトコの シュミも
+# JP | かわってるよな・・・
+Your guy,
+wasn't he?
+He'd say so.
+{PAGE}
+...But your
+taste in men
+is odd, huh.
+
+--- S23.M006 ---
+# JP | おおくぼさん たら
+# JP | あんな じけんが
+# JP | あったって いうのに
+# JP | {PAGE}
+# JP | こんや あいてる？
+# JP | ・・・なーんて きくのよ
+That Okubo…
+after what
+happened...
+{PAGE}
+He asks me
+if I'm free
+tonight!
+
+--- S23.M007 ---
+# JP | わたし アタマにきて
+# JP | あなたが はんにんじゃ
+# JP | ないの？ って いったの
+# JP | {PAGE}
+# JP | ・・・それに ひどいわよ
+# JP | たえこさんの きもちも
+# JP | かんがえないで・・・
+I got angry:
+'Weren't you
+the killer?'
+{PAGE}
+...So unkind
+to Taeko's
+feelings...
+
+--- S23.M008 ---
+# JP | ゲームか・・・ ボクは
+# JP | ゲームって あんまり
+# JP | やったこと ないけど
+# JP | {PAGE}
+# JP | ・・・とうさんは
+# JP | こういうの すごく
+# JP | すき でね・・・
+Games, I've
+not played
+much, but...
+{PAGE}
+...Father
+loved these
+a lot...
+
+--- S23.M009 ---
+# JP | ・・・よく てつやして
+# JP | ゲーム してたっけ・・・
+...He'd play
+all night...
+
+--- S23.M010 ---
+# JP | ・・・もう そういう
+# JP | とうさんを みることも
+# JP | ないのか・・・
+...Never to
+see him so
+again...
+
+--- S23.M011 ---
+# JP | わたし・・・
+# JP | パパと いっしょに
+# JP | よく ゲーム したのよ
+# JP | {PAGE}
+# JP | パパったら いちども
+# JP | わたしに
+# JP | かてなくて・・・
+I used to
+play games
+with Daddy
+{PAGE}
+Daddy never
+beat me even
+once...
+
+--- S23.M012 ---
+# JP | こんなことに なるのなら
+# JP | いちどくらい かたせて
+# JP | あげれば よかった・・・
+Had I known,
+I'd have let
+him win once
+
+--- S23.M013 ---
+# JP | ・・・ん？
+# JP | オーナーの せきの
+# JP | セーフティ ガード・・・
+...Hm? The
+owner's seat
+safety guard
+
+--- S23.M014 ---
+# JP | こ これは はものの
+# JP | あと・・・ すると
+# JP | あれは たさつ！？
+A knife cut?
+Then it was
+murder!?
+
+--- S23.M015 ---
+# JP | ・・・じこじゃ ないと
+# JP | すると このなかに
+# JP | はんにんが いるかも
+# JP | {PAGE}
+# JP | おっちゃんに このことを
+# JP | しらせなきゃ・・・
+# JP | オレも かんがえてみるか
+No accident:
+the culprit
+may be here
+{PAGE}
+Must tell
+Uncle first
+Then think.
+
+--- S23.M016 ---
+# JP | スタートボタンを おして
+# JP | あたらしい コマンドを
+# JP | つかって みよう
+Press START
+to try the
+new command.
+
+--- S23.M017 ---
+# JP | おい コナン
+# JP | たむらを みなかったか？
+# JP | {PAGE}
+# JP | めを はなした スキに
+# JP | どこへ いったのか・・・
+Hey Conan,
+seen Tamura?
+{PAGE}
+He vanished
+when my back
+was turned.
+
+--- S23.M018 ---
+# JP | （たむらさんが
+# JP |  いなくなった・・・？）
+# JP | {PAGE}
+# JP | おじさん あのね・・・
+(Tamura's
+ gone...?)
+{PAGE}
+Uncle, um...
+
+--- S23.M019 ---
+# JP | なんだって！？
+# JP | セーフティ ガードに
+# JP | はものの あと！？
+What!? Cuts
+in the guard
+rail!?
+
+--- S23.M020 ---
+# JP | フーム・・・
+# JP | いよいよ たむらが
+# JP | あやしくなって きたな
+# JP | {PAGE}
+# JP | よし！
+# JP | たむらを さがして
+# JP | じんもん するぞ！
+Hmm...
+Tamura looks
+guiltier now
+{PAGE}
+Right! Find
+Tamura and
+grill him!!
+
+--- S23.M021 ---
+# JP | た たむら！！
+T-Tamura!!
+
+--- S23.M022 ---
+# JP | ・・・ピッ ピッ
+...Beep beep
+
+--- S23.M023 ---
+# JP | まて！！ たむら！！
+Wait!!
+Tamura!!
+
+--- S23.M024 ---
+# JP | おじさん ここから
+# JP | にげられる わけないよ
+# JP | もどるのを まとう
+Uncle, he
+can't leave.
+Let's wait.
+
+--- S23.M025 ---
+# JP | {R:02}
+# JP | ・・・まだかな・・・<00>
+{R:02}
+...Not yet?<00>
+
+--- S23.M026 ---
+# JP | {R:02}
+# JP | あ！
+# JP | もどって きた！！
+{R:02}
+Ah! He's
+back!!
+
+--- S23.M027 ---
+# JP | ！？
+# JP | たむらが いないぞ！！
+!?
+Tamura's not
+here!!
+
+--- S23.M028 ---
+# JP | え！？
+# JP | い いったい どこへ！？
+Huh!?
+Where did
+he go!?
+
+--- S23.M029 ---
+# JP | わからん！！ とにかく
+# JP | ぜんいんを あつめて
+# JP | なかに はいるぞ！！
+No idea!!
+Get everyone
+and go in!!
+
+--- S23.M030 ---
+# JP | た・・・
+# JP | たむらさん・・・
+T-Tamura...
+
+--- S23.M031 ---
+# JP | ど どうやって
+# JP | こんな ところに！？
+How did he
+get all the
+way here!?
+
+--- S23.M032 ---
+# JP | ・・・ん？ なんだ？
+# JP | この ヒモは・・・
+...Hm? What
+is this
+string...?
+
+--- S23.M033 ---
+# JP | おじさん これ
+# JP | しかけの あとだよ
+# JP | {PAGE}
+# JP | せんろに ヒモを
+# JP | よういして コースターに
+# JP | それを ひかせると
+Uncle, this
+is the trace
+of a trick.
+{PAGE}
+Set a string
+on the track
+the coaster
+
+--- S23.M034 ---
+# JP | しかけが うごくように
+# JP | なってるんだ・・・
+# JP | こった つくりだな
+drags it and
+it goes off.
+How neat...
+
+--- S23.M035 ---
+# JP | この・・・ おまえは
+# JP | また そうやって・・・
+You... again
+with that...
+
+--- S23.M036 ---
+# JP | もうりさん！
+# JP | なにか おちてますよ！
+Mr. Mouri!
+Something's
+dropped!
+
+--- S23.M037 ---
+# JP | これは・・・
+# JP | たむらの いしょ！？
+This is...
+Tamura's
+will!?
+
+--- S23.M038 ---
+# JP | わたしは オーナーの
+# JP | いいつけで とある
+# JP | ふせいをして おりました
+# JP | {PAGE}
+# JP | この ゆうえんちの
+# JP | とちも せいじかに
+# JP | ワイロを おくって
+On owner's
+orders I did
+illegal acts
+{PAGE}
+This park's
+land: bribed
+politicians,
+
+--- S23.M039 ---
+# JP | むりに こうにゅう
+# JP | した ものです・・・
+# JP | しかし そのことで
+# JP | {PAGE}
+# JP | うらみを かって
+# JP | おじょうさまにも ケガを
+# JP | させて しまいました
+I forced the
+purchase...
+But that...
+{PAGE}
+bred hatred;
+Miss Midori
+was injured.
+
+--- S23.M040 ---
+# JP | これいじょう つみを
+# JP | かさねるのは もう
+# JP | やめに したいのです
+# JP | {PAGE}
+# JP | オーナーを ころして
+# JP | わたしも しにます
+I'll stop
+adding to
+my sins.
+{PAGE}
+I kill the
+owner, then
+die myself.
+
+--- S23.M041 ---
+# JP | あとの ことは
+# JP | じゅうやく たちに
+# JP | まかせて あります
+# JP | {PAGE}
+# JP | まことさん・・・
+# JP | おじょうさま・・・
+# JP | もうしわけ ありません
+The rest I
+leave to the
+executives.
+{PAGE}
+Makoto...
+Midori...
+Forgive me.
+
+--- S23.M042 ---
+# JP | フーム・・・
+# JP | じさつ か・・・
+Hmm...
+A suicide...
+
+--- S23.M043 ---
+# JP | ふせいの うわさは
+# JP | ホント だったのね・・・
+So the shady
+rumors were
+true...
+
+--- S23.M044 ---
+# JP | おどろいたな・・・
+# JP | まさかとは おもって
+# JP | いたが・・・
+Shocking...
+I never
+thought so
+
+--- S23.M045 ---
+# JP | でも・・・ でも
+# JP | こんな やりかたを
+# JP | しなくても・・・
+But... but
+he didn't
+have to...
+
+--- S23.M046 ---
+# JP | みずほ きにするな
+# JP | こういうことも
+# JP | あるんだ・・・
+Don't mind,
+Mizuho. It
+happens...
+
+--- S23.M047 ---
+# JP | いずれに しても
+# JP | オレたちは ここから
+# JP | でられないって わけか
+# JP | {PAGE}
+# JP | ・・・とにかく みんなで
+# JP | でぐちを さがして
+Either way,
+we can't get
+out of here.
+{PAGE}
+...Anyway,
+all of you
+find an exit
+
+--- S23.M048 ---
+# JP | けいさつに れんらく
+# JP | しなければ なりませんな
+# JP | {PAGE}
+# JP | みなさんも いろいろ
+# JP | きかれると おもいますよ
+We must call
+the police.
+{PAGE}
+Expect lots
+of questions
+from them.
+
+--- S23.M049 ---
+# JP | しかし・・・
+# JP | あの じさつの しかたは
+# JP | どこか おかしい・・・
+# JP | {PAGE}
+# JP | あんなに こった
+# JP | しかけを つくらなくても
+# JP | よさそうなのに・・・
+But... that
+suicide was
+strange...
+{PAGE}
+No need for
+so elaborate
+a trap...
+
+--- S23.M050 ---
+# JP | ・・・すこし おちついて
+# JP | かんがえて みるか・・・
+...Let me
+think calmly
+for a bit...
