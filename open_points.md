@@ -46,8 +46,15 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [L18] OPEN  S23 M38-M41 (Tamura's suicide note): wording is my reading of the bribery/forced-land-sale confession; please confirm against the scene when you see it (the note is addressed to Makoto and Midori).
 - [L19] OPEN  S23 M33-M34: the 'string trap' explanation is split across two messages; check it reads smoothly as one sentence.
 
+
+## SHOW-STOPPER (needs a dedicated fix)
+- [P1] OPEN  CIPHER PUZZLE DEPENDS ON JAPANESE POSTER TEXT (S24 M33/M37, S25 M32-M39). The notes `1726 2228 23 / 26 2628 1711 / 1226 1211` index characters of two posters baked into scene graphics: "ぼくらの ワンダーランド！" and "おおきなゆめは ここにある！" (translated as 'Our Wonderland!' / 'Big dreams are here!'). In English the digits no longer decode to anything. Fix needs (a) redrawn poster tiles with English text, and (b) NEW digit pairs computed against the English poster text, with the dialogue's explanation ("two digits = one letter, first digit = line 1 or 2") kept consistent. The game's own check, if any, must also be found. Please play the Japanese ROM up to this point and tell me: what is the solution of the cipher (what do the 14 pairs spell), and what does the game do with it (is an answer typed/chosen, or is it only a hint that leads you to a place)?
+
+- [L20] OPEN  S24-S26 are long chatty/deduction streams with many untagged lines; speaker attributions are inferred (S24 M07-M14 Ken/Taeko/Mizuho, M20 Genta, M21 Midori, M22-M27 Makoto/Conan; S25 M00-M07 Taeko/Ken/Mizuho, M28-M29 Midori).
+- [L21] OPEN  S26 M12/M24/M32 choice menus use short options (" Seatmate"/" Attendant", " Was killed"/" Had grudge", " Ride grudge"/" Skill pride"); verify they read correctly in the real menu.
+
 ## Not yet done
 - [N1] Title/menu/config strings (bank 3, uncompressed): GAME START, PASSWORD ENTRY, QUIT, etc.
 - [N2] Staff credits (bank 2).
 - [N3] Text baked into graphics (backgrounds, title logo, menu scrolls) -- later MVP.
-- [N4] Streams 24-36 (in progress; streams 0-23 done, see translation/ folder).
+- [N4] Streams 27-36 (in progress; streams 0-26 done, see translation/ folder).

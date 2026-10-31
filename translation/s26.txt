@@ -1,0 +1,436 @@
+# STREAM 26  (bank 7 @70CD)  -- 38 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S26.M000 ---
+# JP | ジェットコースターで
+# JP | じけん・・・
+# JP | まさか な<00>
+On a coaster
+a murder...
+Can't be<00>
+
+--- S26.M001 ---
+# JP | わかったぞ！
+# JP | はんにんは・・・
+# JP | {R:00}
+I got it!
+The culprit
+is...
+{R:00}
+
+--- S26.M002 ---
+# JP | そうだよな
+# JP | まだ わからないこと
+# JP | だらけだ<00>
+Right...
+Still a lot
+unknown...<00>
+
+--- S26.M003 ---
+# JP | ・・・たむらが じさつ
+# JP | したことで じけんは
+# JP | かいけつ したのか？<00>
+Did Tamura's
+suicide end
+the case?<00>
+
+--- S26.M004 ---
+# JP | あわてると ろくな
+# JP | ことに ならないからな
+# JP | もうすこし かんがえよう<00>
+Haste is no
+good. Let me
+think more.<00>
+
+--- S26.M005 ---
+# JP | いや まて
+# JP | あんごう かいどくの
+# JP | ほうが さきだ<00>
+No, wait.
+The cipher
+comes first<00>
+
+--- S26.M006 ---
+# JP | やっと わかったぞ！
+# JP | はんにんは・・・
+# JP | {R:00}
+At last!
+The culprit
+is...
+{R:00}
+
+--- S26.M007 ---
+# JP | この あんごうが
+# JP | すべてを ものがたって
+# JP | いる！<00>
+This cipher
+explains it!<00>
+
+--- S26.M008 ---
+# JP | {R:01}
+# JP | オーナーの すわっていた せき<00>
+{R:01}
+Owner's seat<00>
+
+--- S26.M009 ---
+# JP | {R:01}
+# JP | たむらの じさつに ついて<00>
+{R:01}
+Tamura died<00>
+
+--- S26.M010 ---
+# JP | {R:01}
+# JP | コースターの トリック<00>
+{R:01}
+Coaster trap<00>
+
+--- S26.M011 ---
+# JP | {R:02}
+# JP | はものの あとが
+# JP | あるって ことは
+# JP | あの じこは
+# JP | {PAGE}
+# JP | はじめから だれかが
+# JP | けいかく して
+# JP | いたのかも しれないな
+{R:02}
+Blade marks
+mean that
+accident was
+{PAGE}
+planned from
+the start by
+someone...
+
+--- S26.M012 ---
+# JP | ・・・だけど こんな
+# JP | ことが あらかじめ
+# JP | できそうな じんぶつは
+# JP | {PAGE}
+# JP | いったい だれだ？
+# JP |  となりの せきの ひと
+# JP |  かかりの ひと<0A>
+# JP | {R:00}
+...Who could
+prep this in
+advance?
+{PAGE}
+Who is it?
+ Seatmate
+ Attendant<0A>
+{R:00}
+
+--- S26.M013 ---
+# JP | {R:0F}
+# JP | {R:05}
+# JP | そうか！ あらかじめ
+# JP | じゅんび
+# JP | しておくに しても
+# JP | {PAGE}
+# JP | となりに すわって
+# JP | オーナーを ゆうどう
+# JP | しなければ いみが ない
+{R:0F}
+{R:05}
+I see! Even
+if rigged in
+advance...
+{PAGE}
+Someone had
+to sit next
+to guide him
+
+--- S26.M014 ---
+# JP | ・・・と いうことは
+# JP | やっぱり あのひとだな
+...So it's
+surely that
+person.
+
+--- S26.M015 ---
+# JP | {R:0F}
+# JP | {R:05}
+# JP | そうか！ あらかじめ
+# JP | じゅんび することが
+# JP | できるのは
+# JP | {PAGE}
+# JP | やっぱり かかりいん
+# JP | ・・・じゅうぎょういんの
+# JP | ひと だよな
+{R:0F}
+{R:05}
+I see! Only
+ride staff
+could set it
+{PAGE}
+So... a park
+employee.
+
+--- S26.M016 ---
+# JP | ・・・でも オーナーが
+# JP | あの せきに すわるとは
+# JP | かぎらない・・・
+# JP | {PAGE}
+# JP | ・・・もしかして
+# JP | じこを おこす ことが
+# JP | ねらい だったのか？
+...The owner
+may not sit
+there...
+{PAGE}
+...Maybe the
+aim was an
+accident?
+
+--- S26.M017 ---
+# JP | そうか！
+# JP | はんにんは・・・
+# JP | {R:00}
+I see!
+The culprit
+is...
+{R:00}
+
+--- S26.M018 ---
+# JP | {R:00}
+{R:00}
+
+--- S26.M019 ---
+# JP | {R:00}
+{R:00}
+
+--- S26.M020 ---
+# JP | {R:00}
+{R:00}
+
+--- S26.M021 ---
+# JP | {R:00}
+{R:00}
+
+--- S26.M022 ---
+# JP | {R:00}
+{R:00}
+
+--- S26.M023 ---
+# JP | {R:02}
+# JP | たむらが じさつして
+# JP | じけんは かいけつ した
+# JP | ように みえるけど・・・
+# JP | {PAGE}
+# JP | つみを つぐなうなら
+# JP | ほかにも ほうほうは
+# JP | あるはず・・・
+{R:02}
+Tamura died
+and the case
+looks over
+{PAGE}
+To atone,
+there are
+other ways.
+
+--- S26.M024 ---
+# JP | どういう ことだ？
+# JP |  じつは ころされた
+# JP |  オーナーに うらみ<0A>
+# JP | {R:00}
+What's this?
+ Was killed
+ Had grudge<0A>
+{R:00}
+
+--- S26.M025 ---
+# JP | ほんとうは たむらは
+# JP | だれかに
+# JP | ころされたのか？
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:05}
+# JP | そうか！
+# JP | ・・・と すると この
+# JP | じけんの うらには
+Was Tamura
+killed by
+someone?
+{PAGE}
+{R:0F}
+{R:05}
+I see! Then
+behind this
+case...
+
+--- S26.M026 ---
+# JP | たむらを あやつって
+# JP | オーナーを ころさせた
+# JP | だれかが いるのか？
+# JP | {PAGE}
+# JP | そいつが たむらも
+# JP | ころしたって ことに
+# JP | なるんだけど・・・
+Someone made
+Tamura kill
+the owner?
+{PAGE}
+That person
+killed him
+as well...
+
+--- S26.M027 ---
+# JP | ・・・だれ なんだ？
+# JP | いしょも そいつが
+# JP | かいたんだろうか？
+...Who? Did
+they write
+the note too
+
+--- S26.M028 ---
+# JP | ひょっとして たむらは
+# JP | いしょの ないようとは
+# JP | べつに
+# JP | {PAGE}
+# JP | オーナーに うらみを
+# JP | もって いたんじゃ
+# JP | ないのか？
+Maybe Tamura
+besides the
+note's text,
+{PAGE}
+he hated the
+owner, no?
+
+--- S26.M029 ---
+# JP | {R:0F}
+# JP | {R:05}
+# JP | そうか！ たむらは
+# JP | じぶんじしん をも
+# JP | ゆるせなく なり・・・
+# JP | {PAGE}
+# JP | オーナーを ころし
+# JP | じぶんも じさつ する
+# JP | ことに したんだ
+{R:0F}
+{R:05}
+I see! He
+loathed
+himself...
+{PAGE}
+So he killed
+the owner,
+and himself!
+
+--- S26.M030 ---
+# JP | だけど・・・ まだ
+# JP | ふに おちない てんも
+# JP | あるんだよな・・・
+But... some
+things still
+don't fit...
+
+--- S26.M031 ---
+# JP | {R:02}
+# JP | ・・・じさつ するのに
+# JP | あんな おおがかりな
+# JP | しかけは おかしいよな
+# JP | {PAGE}
+# JP | ほかのひとが ころしたと
+# JP | しても あんな しかけを
+# JP | つくるなんて・・・
+{R:02}
+...A trick
+that big for
+suicide?
+{PAGE}
+If another
+did it, why
+build that?
+
+--- S26.M032 ---
+# JP | ！？ もしかして・・・
+# JP |  コースターでの うらみ
+# JP |  ぎじゅつの じまん<0A>
+# JP | {R:00}
+!? Maybe...
+ Ride grudge
+ Skill pride<0A>
+{R:00}
+
+--- S26.M033 ---
+# JP | コースターで なければ
+# JP | ならない りゆうが
+# JP | あったのか？
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:05}
+# JP | そうか！ はんにんは
+# JP | オーナーや たむらに
+# JP | コースターの ことで
+Did it have
+to be the
+coaster?
+{PAGE}
+{R:0F}
+{R:05}
+I see! Over
+the coaster,
+the culprit
+
+--- S26.M034 ---
+# JP | ふかい うらみが
+# JP | あったのかも しれない
+# JP | ・・・と いうことは
+# JP | {PAGE}
+# JP | しごと じょうの
+# JP | トラブルか？
+# JP | ありえる ことだな
+hated the
+owner and
+Tamura...
+{PAGE}
+Job trouble?
+That could
+be it.
+
+--- S26.M035 ---
+# JP | はんにんは そうとう
+# JP | こういった ぎじゅつに
+# JP | かんしての ちしきが？
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:05}
+# JP | そうか！ だと すると
+# JP | ジェットコースターで
+# JP | しかけを つくる ことも
+The culprit
+knows this
+technology?
+{PAGE}
+{R:0F}
+{R:05}
+I see! Then
+a trap on a
+coaster...
+
+--- S26.M036 ---
+# JP | はんにんに とっては
+# JP | わけない しごと
+# JP | だったんだ・・・ しかし
+# JP | {PAGE}
+# JP | そんな ふうに
+# JP | じぶんの ぎじゅつを
+# JP | ひけらかす ような・・・
+For them it
+was easy...
+But
+{PAGE}
+Showing off
+their skill
+like that...
+
+--- S26.M037 ---
+# JP | はんにんは そういう
+# JP | タイプの
+# JP | にんげん なのか？
+Would the
+culprit be
+that type?

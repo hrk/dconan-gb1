@@ -1,0 +1,457 @@
+# STREAM 25  (bank 7 @6AF6)  -- 44 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S25.M000 ---
+# JP | ・・・わたし
+# JP | たむらさんに きかされた
+# JP | ことが あるのよ
+# JP | {PAGE}
+# JP | なぞなぞ みたいな
+# JP | ものだと
+# JP | おもったんだけどね
+...Tamura
+told me this
+once...
+{PAGE}
+I thought it
+was a riddle
+of sorts.
+
+--- S25.M001 ---
+# JP | ！マークは もうひとつの
+# JP | ぶんに いどうするって
+# JP | いみだ・・・ って
+'! means to
+jump to the
+other line.'
+
+--- S25.M002 ---
+# JP | あら？ でも このメモ
+# JP | すうじ ばかりね・・・
+# JP | かんけい ないのかしら？
+# JP | {PAGE}
+# JP | それに ポスターを
+# JP | みよ・・・？ ポスター
+# JP | なんて あったかしら？
+Oh? It's all
+numbers...
+Related?
+{PAGE}
+And 'See the
+poster'? Was
+there one?
+
+--- S25.M003 ---
+# JP | ・・・ん？
+# JP | メモを ひろった？
+# JP | {PAGE}
+# JP | すうじが いっぱい
+# JP | かいてある・・・
+# JP | なんなんだろうな・・・
+...Hm? You
+picked up
+a note?
+{PAGE}
+It's full of
+numbers...
+What is it?
+
+--- S25.M004 ---
+# JP | わるい・・・
+# JP | オレ こういうの
+# JP | ニガテ なんだ・・・
+Sorry... I'm
+bad at this.
+
+--- S25.M005 ---
+# JP | あら どうしたの？
+# JP | ・・・え？ メモ？
+What's up?
+...Huh?
+A note?
+
+--- S25.M006 ---
+# JP | ・・・わたし ダメなの
+# JP | こういうの・・・
+# JP | ごめんね
+I'm hopeless
+at these,
+sorry.
+
+--- S25.M007 ---
+# JP | ケンちゃんも しごとは
+# JP | こまかい くせに
+# JP | パズルとか ニガテなのよ
+Ken's picky
+at work, bad
+at puzzles.
+
+--- S25.M008 ---
+# JP | え？ メモを ひろった？
+# JP | {PAGE}
+# JP | あんごうかも しれない？
+# JP | フーン そうなんだ・・・
+# JP | ・・・ねえ コナンくん
+Huh? You
+picked up a
+note?
+{PAGE}
+Might be a
+code? Hmm...
+Say, Conan
+
+--- S25.M009 ---
+# JP | わたしにも やらせてよ
+# JP |  うつさせて あげる
+# JP |  いやだ<0A>
+# JP | {R:00}
+Let me try!
+ Copy it
+ No way<0A>
+{R:00}
+
+--- S25.M010 ---
+# JP | ありがと
+# JP | ・・・どれ どれ？
+Thanks...
+Let's see...
+
+--- S25.M011 ---
+# JP | や やっぱり やめとくわ
+# JP | ・・・ホラ なんか
+# JP | イタズラがきっぽいしー
+Forget it...
+Looks like
+a prank.
+
+--- S25.M012 ---
+# JP | （できない なら
+# JP |  そう いえば
+# JP |  いいのに・・・）
+(Just admit
+ you can't
+ do it...)
+
+--- S25.M013 ---
+# JP | なんでよー！？
+# JP | わたしじゃ できないと
+# JP | おもってるのね！？
+Why!? You
+think I
+can't!?
+
+--- S25.M014 ---
+# JP | へー あんごうの
+# JP | メモを ひろったんだ
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | わたしも やってみたいな
+# JP |  うつさせて あげる
+# JP |  いやだ<0A>
+# JP | {R:00}
+Oh? A code
+memo you
+picked up?
+{PAGE}
+{R:0F}
+{R:02}
+Me too!
+ Copy it
+ No way<0A>
+{R:00}
+
+--- S25.M015 ---
+# JP | よーし！
+# JP | わたしに まかせなさい！
+Okay!
+Leave it
+to me!
+
+--- S25.M016 ---
+# JP | でも はなしかけられると
+# JP | わかんなく なるから
+# JP | はなし かけないでね
+Don't talk
+to me, or
+I'll be lost
+
+--- S25.M017 ---
+# JP | ひどーい！
+# JP | コナンくんの ケチ！
+How mean!
+Conan, you
+cheapskate!
+
+--- S25.M018 ---
+# JP | うーん うーん・・・
+# JP | コナンくん
+# JP | はなし かけないで・・・
+Hmm... hmm
+Conan, don't
+talk to me
+
+--- S25.M019 ---
+# JP | え！？ あんごうの
+# JP | メモ ですか！？ ボク
+# JP | そういうの スキなんです
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | やらせて くださいよ
+# JP |  うつさせて あげる
+# JP |  いやだ<0A>
+# JP | {R:00}
+A code memo?
+Love those!
+{PAGE}
+{R:0F}
+{R:02}
+Let me try!
+ Copy it
+ No way<0A>
+{R:00}
+
+--- S25.M020 ---
+# JP | ボクには かがくが
+# JP | ついてます
+# JP | まかせて ください！
+Science is
+on my side!
+Leave it!
+
+--- S25.M021 ---
+# JP | ・・・でも はなし
+# JP | かけないで くださいよ
+# JP | きが ちるから・・・
+...But no
+talking, it
+breaks focus
+
+--- S25.M022 ---
+# JP | ・・・また ひとりで
+# JP | といて あゆみちゃんの
+# JP | きを ひく つもりですね
+Going solo
+to win Ayumi
+over, right?
+
+--- S25.M023 ---
+# JP | ・・・・・・・・・・
+# JP | はなし かけないで
+# JP | くださいって いったのに
+..........
+I said don't
+talk to me.
+
+--- S25.M024 ---
+# JP | なに！？ あんごうの
+# JP | メモ だと！？
+# JP | なんか すげーじゃん！！
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | オレにも やらせろ！
+# JP |  うつさせて あげる
+# JP |  いやだ<0A>
+# JP | {R:00}
+What!? Code
+memo? Cool!!
+{PAGE}
+{R:0F}
+{R:02}
+Me too!
+ Copy it
+ No way<0A>
+{R:00}
+
+--- S25.M025 ---
+# JP | チッ うつすのか・・・
+# JP | めんどーだが まあいいや
+Tch... copy?
+Annoying but
+fine.
+
+--- S25.M026 ---
+# JP | てっ てめー！！
+# JP | このオレに イヤだと
+# JP | ぬかしやがったな！？
+H-hey you!!
+You said no
+to ME!?
+
+--- S25.M027 ---
+# JP | ・・・おい コナン
+# JP | ヒント くれよ・・・
+Hey Conan,
+gimme a hint
+...
+
+--- S25.M028 ---
+# JP | ・・・え？ あんごうの
+# JP | メモ？ ・・・わたし
+# JP | そういうの ニガテだわ
+...Huh? A
+code memo?
+Not my thing
+
+--- S25.M029 ---
+# JP | でもね にいさまが
+# JP | そういうの とくいよ
+# JP | きいて みたら？
+My brother's
+good at it.
+Ask him?
+
+--- S25.M030 ---
+# JP | え？ あんごうの メモを
+# JP | ひろったの？
+# JP | へー・・・
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | ちょっと みせてくれる？
+# JP |  みせる
+# JP |  いやだ<0A>
+# JP | {R:00}
+Oh? You got
+a code memo?
+Wow...
+{PAGE}
+{R:0F}
+{R:02}
+May I see?
+ Show
+ No way<0A>
+{R:00}
+
+--- S25.M031 ---
+# JP | どれ どれ・・・
+# JP | ・・・なるほど
+# JP | こういう タイプはね
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | 2つずつの すうじの
+# JP | くみあわせで 1つの
+# JP | もじに なるんだよ
+Let's see...
+...Ah, this
+type works
+{PAGE}
+{R:0F}
+{R:02}
+Two digits
+make one
+character.
+
+--- S25.M032 ---
+# JP | 1726 2228・・・
+# JP | みたいに なってるから
+# JP | ・・・そうだね
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | 2ぎょうの もじれつから
+# JP | ぶんが なりたって
+# JP | いるんじゃ ないかな
+1726 2228...
+It's like
+that, so...
+{PAGE}
+{R:0F}
+{R:02}
+A sentence
+from two
+rows of text
+
+--- S25.M033 ---
+# JP | ホラ 17とか 26とか
+# JP | あたまの すうじは
+# JP | 1か 2に なってるだろ
+# JP | {PAGE}
+# JP | ポスターを みよ って
+# JP | あるし ポスターから
+# JP | もじを ひろうんだね
+The leading
+digits are 1
+or 2, right?
+{PAGE}
+It says see
+the poster -
+pick letters
+
+--- S25.M034 ---
+# JP | ・・・でも
+# JP | ポスター なんて
+# JP | どこに あったかな・・・
+...But where
+was a poster
+around...?
+
+--- S25.M035 ---
+# JP | ざんねん だな・・・
+# JP | ボクは そういうの
+# JP | とくい なんだけど・・・
+Too bad...
+I'm good at
+these things
+
+--- S25.M036 ---
+# JP | ぼくらの
+# JP | ワンダーランド！
+# JP | ・・・か
+'Our
+Wonderland!'
+...huh
+
+--- S25.M037 ---
+# JP | おおきなゆめは
+# JP | ここにある！
+# JP | ・・・か
+'Big dreams
+are here!'
+...huh
+
+--- S25.M038 ---
+# JP | え！？ こ この
+# JP | 2つの ぶんしょう って
+# JP | ・・・
+Huh!? These
+two lines
+are...
+
+--- S25.M039 ---
+# JP | この すうじの
+# JP | あんごうと てらし
+# JP | あわせて みると・・・
+Compare this
+number code
+with them...
+
+--- S25.M040 ---
+# JP | そ そうか！！
+# JP | わかったぞ！！
+I see!!
+Got it!!
+
+--- S25.M041 ---
+# JP | コナンくん
+# JP | あんまり ウロウロ
+# JP | しないでね
+Conan, don't
+wander off
+too much.
+
+--- S25.M042 ---
+# JP | オレが チョチョイの
+# JP | チョイで
+# JP | といて やるぜ！！
+I'll crack
+it, easy
+as pie!!
+
+--- S25.M043 ---
+# JP | ・・・・・・・・・・
+..........

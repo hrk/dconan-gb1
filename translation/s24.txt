@@ -1,0 +1,510 @@
+# STREAM 24  (bank 7 @641B)  -- 45 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S24.M000 ---
+# JP | あれ？ ポスターだ
+# JP | こんなの あったっけ？
+Huh? A
+poster! Was
+this here?
+
+--- S24.M001 ---
+# JP | ぼくらの
+# JP | ワンダーランド！
+# JP | ・・・か
+Our
+Wonderland!
+...Huh.
+
+--- S24.M002 ---
+# JP | おおきなゆめは
+# JP | ここにある！
+# JP | ・・・か
+Big dreams
+are here!
+...Huh.
+
+--- S24.M003 ---
+# JP | げんばに いってみるか？
+# JP |  いく
+# JP |  やめとく<0A>
+# JP | {R:00}
+Go to scene?
+ Go
+ Not now<0A>
+{R:00}
+
+--- S24.M004 ---
+# JP | むこうに もどるか？
+# JP |  もどる
+# JP |  やめとく<0A>
+# JP | {R:00}
+Go back?
+ Go back
+ Stay here<0A>
+{R:00}
+
+--- S24.M005 ---
+# JP | なんとかして ここから
+# JP | でなけりゃ・・・
+# JP | {PAGE}
+# JP | どうしようも ないなら
+# JP | けいびいんが きづくのを
+# JP | まつしか ないな・・・
+Somehow we
+have to get
+out of here
+{PAGE}
+Otherwise we
+wait for the
+guards...
+
+--- S24.M006 ---
+# JP | コナン おまえも
+# JP | らんの ところで
+# JP | おとなしく してろよ
+Conan, you
+stay by Ran
+quietly.
+
+--- S24.M007 ---
+# JP | あの コースターを
+# JP | せっけい したのは
+# JP | オレ なんだよ
+# JP | {PAGE}
+# JP | そのオレが いうのも
+# JP | なんだけど あの しかけ
+# JP | よく できてたよな
+I'm the one
+who designed
+that ride.
+{PAGE}
+I shouldn't
+say it, but
+it's slick.
+
+--- S24.M008 ---
+# JP | たむらも なかなか
+# JP | やるじゃん な？
+Tamura did
+well too,
+didn't he?
+
+--- S24.M009 ---
+# JP | な？ ・・・って
+# JP | いわれてもなあ・・・
+# JP | なんなんだ？ このひと
+'Right?'...
+Like I know.
+Who is this?
+
+--- S24.M010 ---
+# JP | みずほちゃんて
+# JP | いいコ なんだけど・・・
+# JP | いじめたく なるのよね
+# JP | {PAGE}
+# JP | ・・・やっぱり おとこの
+# JP | ひとって ああいうのが
+# JP | すきなのかしら・・・
+Mizuho's a
+good kid but
+I tease her
+{PAGE}
+...Do men
+really like
+that type?
+
+--- S24.M011 ---
+# JP | ああいう こが せいびし
+# JP | なんて してるんだから
+# JP | よのなかって ふしぎだわ
+She's a
+mechanic...
+What a world
+
+--- S24.M012 ---
+# JP | ・・・しかし
+# JP | たむらさんが じさつ
+# JP | するとは・・・
+...Still,
+Tamura took
+his life...
+
+--- S24.M013 ---
+# JP | ちょっと いがい
+# JP | だったぜ・・・
+# JP | {PAGE}
+# JP | そういう タイプには
+# JP | みえなかったがな・・・
+That was a
+bit of a
+shock...
+{PAGE}
+He didn't
+seem the
+type...
+
+--- S24.M014 ---
+# JP | たむらさんが じさつ
+# JP | するような ひととは
+# JP | おもわなかったわ・・・
+# JP | {PAGE}
+# JP | つみを つぐなう
+# JP | ほうほうなら ほかにも
+# JP | あった でしょうに・・・
+I never saw
+Tamura as
+suicidal...
+{PAGE}
+Surely there
+were other
+ways to pay.
+
+--- S24.M015 ---
+# JP | ・・・なんか ここも
+# JP | いろいろ もんだいが
+# JP | ある みたいね
+# JP | {PAGE}
+# JP | とちが どーのって
+# JP | はなしを してた
+# JP | みたい だけど・・・
+...This park
+has lots of
+issues too.
+{PAGE}
+Talk of land
+or something
+I hear...
+
+--- S24.M016 ---
+# JP | コナンくんには まだ
+# JP | わかんない はなしよね
+Conan can't
+follow this
+yet, right?
+
+--- S24.M017 ---
+# JP | ハハ・・・ ボク
+# JP | コドモだから・・・
+# JP | （・・・ナメられてんな）
+Ha ha... I'm
+just a kid
+(Patronized)
+
+--- S24.M018 ---
+# JP | ゲームも
+# JP | あきちゃったし・・・
+# JP | {PAGE}
+# JP | もういっかい
+# JP | ジェットコースターに
+# JP | のりたいなあ・・・
+I'm tired of
+the games...
+{PAGE}
+I wanna ride
+the coaster
+again...
+
+--- S24.M019 ---
+# JP | ・・・ここに こうして
+# JP | いるのも なんか
+# JP | ヒマ ですね・・・
+Just sitting
+here is kind
+of boring...
+
+--- S24.M020 ---
+# JP | なんか たべものでも
+# JP | ないかなーって
+# JP | きたい したけど
+# JP | {PAGE}
+# JP | オープンまえで なんにも
+# JP | ねーんだってよ チェッ
+I hoped for
+some food,
+but...
+{PAGE}
+Pre-opening,
+so no food.
+Tch!
+
+--- S24.M021 ---
+# JP | ・・・わたし
+# JP | たむらさんて ずっと
+# JP | すきに なれなかったの
+# JP | {PAGE}
+# JP | ひどいわよね
+# JP | パパに あれだけ せわに
+# JP | なって おいて・・・
+...I never
+liked Tamura
+much...
+{PAGE}
+That's awful
+after all
+Daddy did...
+
+--- S24.M022 ---
+# JP | はなしは きいたよ
+# JP | まさか たむらさんが
+# JP | そんな ことを・・・
+I heard...
+Tamura did
+such a thing
+
+--- S24.M023 ---
+# JP | たむらさんの のこした
+# JP | いしょの こと
+# JP | なんだけど・・・
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | しってるかい？
+# JP |  おぼえてる
+# JP |  わすれた<0A>
+# JP | {R:00}
+About the
+note Tamura
+left...
+{PAGE}
+{R:0F}
+{R:02}
+Remember?
+ I do
+ I forgot<0A>
+{R:00}
+
+--- S24.M024 ---
+# JP | たむらさん さいごに
+# JP | まことさん って
+# JP | かいて いただろう？
+# JP | {PAGE}
+# JP | それが へんだなって
+# JP | おもってさ・・・
+Tamura wrote
+'Makoto' at
+the end...
+{PAGE}
+That seemed
+odd to me...
+
+--- S24.M025 ---
+# JP | あのひと ボクのこと
+# JP | いつも コドモあつかい
+# JP | しててね
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | まことさん なんて
+# JP | よばれた こと
+# JP | なかったんだ・・・
+He always
+treated me
+like a child
+{PAGE}
+{R:0F}
+{R:02}
+He never
+called me
+'Mr. Makoto'
+
+--- S24.M026 ---
+# JP | ・・・まあ
+# JP | たいした ことじゃ
+# JP | ないんだけどね・・・
+...Well,
+it's not a
+big deal...
+
+--- S24.M027 ---
+# JP | よびかたが いしょでは
+# JP | かわって いた・・・？
+He named me
+differently
+in the will?
+
+--- S24.M028 ---
+# JP | そんなことが あるのか？
+# JP | ・・・いずれに せよ
+# JP | {PAGE}
+# JP | この じけんには
+# JP | ふかかいな ことが
+# JP | たくさん ある・・・
+Can that be?
+...Anyway,
+{PAGE}
+This case is
+full of odd
+points...
+
+--- S24.M029 ---
+# JP | オーナーの
+# JP | セーフティ ガードの
+# JP | はものの あとや
+# JP | {PAGE}
+# JP | たむらさんが
+# JP | じさつした こと・・・
+# JP | いしょの ないよう・・・
+The owner's
+safety guard
+blade marks,
+{PAGE}
+Tamura's
+suicide...
+the note...
+
+--- S24.M030 ---
+# JP | もっとも おかしいのは
+# JP | あの コースターに
+# JP | しかけられた トリックだ
+# JP | {PAGE}
+# JP | おちついて かんがえて
+# JP | みる ひつようが
+# JP | あるな・・・
+Strangest is
+the trick on
+the coaster.
+{PAGE}
+I need to
+think this
+over calmly.
+
+--- S24.M031 ---
+# JP | そう・・・
+Right...
+
+--- S24.M032 ---
+# JP | ・・・ん？
+# JP | なんだ これ・・・
+...Hm?
+What is this
+
+--- S24.M033 ---
+# JP | すうじが いっぱい
+# JP | かいて あるぞ・・・
+# JP | {PAGE}
+# JP | 1726 2228 23
+# JP | 26 2628 1711
+# JP | 1226 1211
+# JP | {PAGE}
+# JP | ・・・ポスターを みよ
+Numbers all
+over it...
+{PAGE}
+1726 2228 23
+26 2628 1711
+1226 1211
+{PAGE}
+...Look at
+the poster
+
+--- S24.M034 ---
+# JP | も もしかして これは
+# JP | なにかの あんごう！？
+M-maybe it's
+some sort of
+code!?
+
+--- S24.M035 ---
+# JP | じゅうぶん ありえるな
+# JP | たむらさんの ましたに
+# JP | これが おちてたんだし
+# JP | {PAGE}
+# JP | とにかく ポスターか
+# JP | ・・・たしか コースター
+# JP | のりばで みたな・・・
+Very likely,
+it dropped
+by Tamura.
+{PAGE}
+A poster...
+I saw one at
+the coaster
+
+--- S24.M036 ---
+# JP | ぼくらの
+# JP | ワンダーランド！
+# JP | ・・・この ことばと
+'Our
+Wonderland!'
+...this and
+
+--- S24.M037 ---
+# JP | 1726 2228 23
+# JP | 26 2628 1711
+# JP | 1226 1211
+# JP | {PAGE}
+# JP | ・・・いったい どんな
+# JP | いみが あるんだ？
+1726 2228 23
+26 2628 1711
+1226 1211
+{PAGE}
+...What do
+they mean?
+
+--- S24.M038 ---
+# JP | とりあえず このとおりに
+# JP | メモ しておいた
+# JP | ほうが いいな・・・
+Better note
+it down just
+as it is...
+
+--- S24.M039 ---
+# JP | おおきなゆめは
+# JP | ここにある！
+# JP | ・・・この ことばと
+'Big dreams
+are here!'
+...this and
+
+--- S24.M040 ---
+# JP | ん？
+# JP | あんごう だと？
+# JP | {PAGE}
+# JP | フン・・・
+# JP | イタズラじゃ ないのか？
+Hm?
+A cipher?
+{PAGE}
+Hmph...
+A prank?
+
+--- S24.M041 ---
+# JP | さっき コースター
+# JP | のりばに はいったら
+# JP | {PAGE}
+# JP | みょうな ポスターが
+# JP | はって あるんだ
+Just now at
+the coaster
+ride...
+{PAGE}
+A strange
+poster is
+posted there
+
+--- S24.M042 ---
+# JP | だれだ？ あんな
+# JP | センスの ない ポスター
+# JP | ・・・オーナー かな
+Who put that
+tacky poster
+up? Owner?
+
+--- S24.M043 ---
+# JP | あら？ その メモ・・・
+# JP | もしかして これの
+# JP | こと なのかしら？
+Oh? Is that
+note about
+this, maybe?
+
+--- S24.M044 ---
+# JP | ・・・それと もういちど
+# JP | げんばにも いってみよう
+...Let's go
+back to the
+scene again.
