@@ -53,8 +53,12 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [L20] OPEN  S24-S26 are long chatty/deduction streams with many untagged lines; speaker attributions are inferred (S24 M07-M14 Ken/Taeko/Mizuho, M20 Genta, M21 Midori, M22-M27 Makoto/Conan; S25 M00-M07 Taeko/Ken/Mizuho, M28-M29 Midori).
 - [L21] OPEN  S26 M12/M24/M32 choice menus use short options (" Seatmate"/" Attendant", " Was killed"/" Had grudge", " Ride grudge"/" Skill pride"); verify they read correctly in the real menu.
 
+- [L22] OPEN  S27-S29 are the accusation branches. Name inserts used: S27 M26 (`It's you, [name]!`), S28 M43 (`[name] is dead!!`), S29 M02/M04/M22/M26/M30/M32/M33 (many raw `{R:08}`). Check each row displays the name without overflow (esp. Horiguchi, Nobuhara).
+- [L23] OPEN  S29 M02 adds an extra `{R:01}` to force the name onto its own row; S29 M30 uses a raw `{R:08}` where the Japanese used a `<08>` line terminator. Both are my redesigns for English word order.
+- [L24] OPEN  S27 M16-M17 (Tamura died in prison; poisoned pills) and S28 M25 are plot-critical wording; please confirm against the Japanese ending when you see it.
+
 ## Not yet done
 - [N1] Title/menu/config strings (bank 3, uncompressed): GAME START, PASSWORD ENTRY, QUIT, etc.
 - [N2] Staff credits (bank 2).
 - [N3] Text baked into graphics (backgrounds, title logo, menu scrolls) -- later MVP.
-- [N4] Streams 27-36 (in progress; streams 0-26 done, see translation/ folder).
+- [N4] Streams 30-36 (in progress; streams 0-29 done, see translation/ folder).

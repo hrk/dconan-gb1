@@ -1,0 +1,423 @@
+# STREAM 28  (bank 1 @7100)  -- 44 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S28.M000 ---
+# JP | ええっ！？
+What!?
+
+--- S28.M001 ---
+# JP | ど どうして！？
+W-why!?
+
+--- S28.M002 ---
+# JP | あなたたち ほんとうは
+# JP | きょうはん でしょう？
+# JP | {PAGE}
+# JP | さあ はくじょう
+# JP | したら どうです！？
+You two are
+accomplices,
+aren't you?
+{PAGE}
+Come on,
+confess now!
+
+--- S28.M003 ---
+# JP | ちょっと もうりさん
+# JP | それは ないんじゃ
+# JP | ない？
+Wait, Mouri,
+that's not
+fair, is it?
+
+--- S28.M004 ---
+# JP | そうですよ このコたち
+# JP | きょう はじめて
+# JP | ここに きたんですよ
+Yes! These
+kids only
+came today!
+
+--- S28.M005 ---
+# JP | ・・・ったく
+# JP | もうすこし マシな
+# JP | すいり できねーのか？
+...Honestly,
+can't you do
+better?
+
+--- S28.M006 ---
+# JP | ・・・めいたんていも
+# JP | たいした こと
+# JP | ないんだな
+...Not much
+of a great
+detective...
+
+--- S28.M007 ---
+# JP | な なに！？
+# JP | ちがうのか！？<00>
+W-what!?
+Am I wrong!?<00>
+
+--- S28.M008 ---
+# JP | ええっ！？
+What!?
+
+--- S28.M009 ---
+# JP | すべては あなたの
+# JP | けいかく
+# JP | だったんです
+It was all
+your plan.
+
+--- S28.M010 ---
+# JP | まだ すいそくに
+# JP | すぎないが
+# JP | かくりつで いくと
+# JP | {PAGE}
+# JP | あなたが いちばん
+# JP | あやしいんだ！
+It's a guess
+but by the
+odds,
+{PAGE}
+you're the
+top suspect!
+
+--- S28.M011 ---
+# JP | つまり こういう
+# JP | こと ですよ
+In short,
+it's like
+this.
+
+--- S28.M012 ---
+# JP | だまって きいてりゃ
+# JP | いいたい こと
+# JP | ぬかしやがって・・・
+# JP | {PAGE}
+# JP | あんた いままでの
+# JP | じけんも すいそくで
+# JP | といて きたのか！？
+Letting you
+run your
+mouth...
+{PAGE}
+You solve
+cases just
+by guessing?
+
+--- S28.M013 ---
+# JP | オレが はんにん だって
+# JP | いうんなら それなりの
+# JP | しょうこを みせてみろ！
+If I'm the
+culprit,
+show proof!
+
+--- S28.M014 ---
+# JP | ・・・・・・・・・・
+..........
+
+--- S28.M015 ---
+# JP | ・・・それ みろ！
+# JP | しょうこも ないのに
+# JP | ひとを うたがうなよな！
+See!? Don't
+accuse folks
+w/o proof!
+
+--- S28.M016 ---
+# JP | ・・・このあと オレは
+# JP | しょうこ さがしに
+# JP | せいを だしたが
+# JP | {PAGE}
+# JP | そのうち けいびいんが
+# JP | みっしつに きづき
+# JP | けいさつを よび
+...Then I
+hunted for
+proof...
+{PAGE}
+A guard soon
+noticed us &
+got police.
+
+--- S28.M017 ---
+# JP | ぜんいん たすけられたが
+# JP | けっきょく しょうこは
+# JP | みつからず
+# JP | {PAGE}
+# JP | じけんは たむらが
+# JP | はんにんと され
+# JP | かいけつ した・・・<00>
+We were all
+saved, but
+no proof...
+{PAGE}
+Tamura took
+the blame,
+case closed<00>
+
+--- S28.M018 ---
+# JP | ・・・でも あくまでも
+# JP | すいそく なんだろ？
+# JP | {PAGE}
+# JP | そんなんじゃ しょうこ
+# JP | ふじゅうぶんって ことに
+# JP | なるんじゃ ないのかい？
+...Yet it's
+just a guess
+{PAGE}
+Isn't that
+insufficient
+as proof?
+
+--- S28.M019 ---
+# JP | それは あとで
+# JP | しらべれば わかる
+# JP | こと ですよ
+Investigate
+and you'll
+know soon.
+
+--- S28.M020 ---
+# JP | フウン・・・
+# JP | そうかい・・・？
+Hmm...
+Is that so?
+
+--- S28.M021 ---
+# JP | ・・・このあと
+# JP | けいびいんが みっしつに
+# JP | きづき
+# JP | {PAGE}
+# JP | けいさつを よび
+# JP | オレたちは たすけられた
+A guard soon
+noticed the
+secret room,
+{PAGE}
+called the
+police, and
+saved us.
+
+--- S28.M022 ---
+# JP | もうり こごろうの
+# JP | すいりと いうことで
+# JP | おおくぼは
+# JP | {PAGE}
+# JP | とりあえず たいほ
+# JP | されたが ヤツの
+# JP | いう とおり
+As Kogoro
+deduced,
+Okubo was
+{PAGE}
+arrested,
+but as he
+said,
+
+--- S28.M023 ---
+# JP | すぐに しゃくほう
+# JP | された・・・
+he was freed
+soon after.
+
+--- S28.M024 ---
+# JP | しょうこ ふじゅうぶんと
+# JP | いう こと なんだが
+# JP | {PAGE}
+# JP | もうりくんの すいりだし
+# JP | しばらく ヤツを
+# JP | およがせて みるさ
+Evidence was
+too thin...
+{PAGE}
+Mouri's idea
+is fine; we
+let him run
+
+--- S28.M025 ---
+# JP | しばらくして さいど
+# JP | おおくぼを とりしらべる
+# JP | ことに なったと いうが
+# JP | {PAGE}
+# JP | そのころ ヤツは
+# JP | とっくに ゆくえを
+# JP | くらましたと いう・・・<00>
+Later, Okubo
+was to be
+questioned
+{PAGE}
+again, but
+he had long
+since fled<00>
+
+--- S28.M026 ---
+# JP | しつれいね！
+# JP | すいそくで はんにんを
+# JP | きめないでよ！
+# JP | {PAGE}
+# JP | ようするに しょうこが
+# JP | ないって ことでしょう？
+How rude!
+Don't decide
+by guessing!
+{PAGE}
+In short
+you have no
+proof.
+
+--- S28.M027 ---
+# JP | し しかし・・・
+B-but...
+
+--- S28.M028 ---
+# JP | しかしも なにも
+# JP | ないでしょ！？ なにが
+# JP | めいたんていよ！！
+No buts!
+Some great
+detective!!
+
+--- S28.M029 ---
+# JP | まあ まあ たえこさん
+# JP | そんなに どならなくても
+# JP | ・・・
+Now, now,
+Taeko, don't
+shout so...
+
+--- S28.M030 ---
+# JP | みずほちゃん・・・
+# JP | わたし はんにんに
+# JP | されかけてるのよ！？
+# JP | {PAGE}
+# JP | これが おこらずに
+# JP | いられると おもう！？
+Mizuho...
+I'm about to
+be blamed!?
+{PAGE}
+How could I
+stay calm!?
+
+--- S28.M031 ---
+# JP | そうなのよね・・・
+# JP | ねえ もうりさん
+# JP | かんがえなおして みて
+# JP | {PAGE}
+# JP | たえこさん そんなこと
+# JP | する ひとじゃ
+# JP | ないんですよ・・・
+True...
+Mr. Mouri,
+think again
+{PAGE}
+Taeko isn't
+the type to
+do that...
+
+--- S28.M032 ---
+# JP | ・・・そ そうですね
+# JP | すこし かんがえ
+# JP | なおして みましょう
+...R-right.
+Let me think
+again.
+
+--- S28.M033 ---
+# JP | ふざけるな！！
+# JP | すいそく だと！？
+Quit it!!
+Guesswork!?
+
+--- S28.M034 ---
+# JP | なにか しょうこでも
+# JP | あるんですか！？
+Do you have
+any proof!?
+
+--- S28.M035 ---
+# JP | あなたがた ふたりは
+# JP | オーナーに なんらかの
+# JP | うらみが あって
+# JP | {PAGE}
+# JP | きょうぼう して
+# JP | はんこうを おこなった！
+# JP | ちがいますか！？
+You two held
+a grudge vs
+the owner,
+{PAGE}
+You plotted
+and did it!
+Am I wrong!?
+
+--- S28.M036 ---
+# JP | おいおい めいたんてい
+# JP | ほりぐちは ともかく
+# JP | {PAGE}
+# JP | みずほちゃん まで
+# JP | うたがう ことは
+# JP | ないだろう？
+Hey, sleuth!
+Never mind
+Horiguchi,
+{PAGE}
+but doubting
+Mizuho too?
+Too far!
+
+--- S28.M037 ---
+# JP | おい・・・
+# JP | ほりぐちは ともかくって
+# JP | なんだ？
+Hey...
+'Never mind
+Horiguchi?'
+
+--- S28.M038 ---
+# JP | ちょっと・・・
+# JP | なんで みずほちゃんを
+# JP | かばってるのよ？
+Hold on...
+Why defend
+Mizuho?
+
+--- S28.M039 ---
+# JP | え？ い いや・・・
+H-huh?
+N-no...
+
+--- S28.M040 ---
+# JP | ま・・・ まあ まあ
+# JP | ここは ひとつ
+# JP | おんびんに・・・
+Now, now...
+let's be
+peaceful...
+
+--- S28.M041 ---
+# JP | ・・・だれの せいだと
+# JP | おもってるんだ！？
+Whose fault
+do you think
+this is!?
+
+--- S28.M042 ---
+# JP | うわーっ！！
+# JP | ごめんなさーい！！
+Waaah!!
+I'm sorry!!
+
+--- S28.M043 ---
+# JP | {R:08}
+# JP | は
+# JP | しんでるじゃ ねーか！！<00>
+{R:08}
+ is
+dead!!<00>

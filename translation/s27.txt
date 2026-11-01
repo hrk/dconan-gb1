@@ -1,0 +1,435 @@
+# STREAM 27  (bank 7 @762D)  -- 46 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S27.M000 ---
+# JP | オーナーの すわっていた
+# JP | せきに ついて ですが
+# JP | {PAGE}
+# JP | セーフティ ガードに
+# JP | はものの あとが
+# JP | ありました
+As for the
+owner's seat
+{PAGE}
+there were
+blade marks
+on the rail.
+
+--- S27.M001 ---
+# JP | これを じっこうし
+# JP | オーナーを そのせきに
+# JP | ゆうどう できたのは
+# JP | {PAGE}
+# JP | となりに すわっていた
+# JP | たむらさん しか
+# JP | いません
+To do this
+and lure the
+owner to it,
+{PAGE}
+only Tamura,
+who sat next
+to him.
+
+--- S27.M002 ---
+# JP | そんなことが できるのは
+# JP | じゅうぎょういん
+# JP | くらいの ものです
+Only a staff
+member could
+manage that.
+
+--- S27.M003 ---
+# JP | たむらさんが じさつして
+# JP | じけんは かいけつ した
+# JP | ように みえますが
+Tamura's
+suicide made
+it seem over
+
+--- S27.M004 ---
+# JP | じつは たむらさんは
+# JP | ころされたんですよ
+# JP | ・・・しんはんにん にね
+Actually,
+Tamura was
+murdered...
+{PAGE}
+by the true
+culprit.
+
+--- S27.M005 ---
+# JP | たむらさんには いしょの
+# JP | ないようとは べつに
+# JP | {PAGE}
+# JP | オーナーに たいしての
+# JP | うらみが あったんです
+# JP | ・・・たぶん あなたにも
+Besides the
+note, Tamura
+had a grudge
+{PAGE}
+against the
+owner... and
+maybe you.
+
+--- S27.M006 ---
+# JP | コースターの トリックに
+# JP | ついては
+# JP | じさつ するに しても
+# JP | {PAGE}
+# JP | いくら なんでも
+# JP | あんなに こった
+# JP | しかけを つくる なんて
+The coaster
+trick, even
+for suicide
+{PAGE}
+no one would
+build a trap
+so elaborate
+
+--- S27.M007 ---
+# JP | おかしいとは
+# JP | おもいませんか？
+Doesn't that
+seem odd?
+
+--- S27.M008 ---
+# JP | な・・・！
+W-what...!
+
+--- S27.M009 ---
+# JP | やっぱり
+# JP | あんた だったのか・・・
+It was you
+after all...
+
+--- S27.M010 ---
+# JP | そう・・・
+# JP | となりに すわっていた
+# JP | たむらさん しか
+# JP | {PAGE}
+# JP | この はんこうは
+# JP | ふかのう です！
+Right...
+The man next
+to him alone
+{PAGE}
+could pull
+this off!
+
+--- S27.M011 ---
+# JP | ち・・・ ちがう！
+# JP | いや・・・ その・・・
+# JP | と とにかく
+N-no!
+I... well...
+A-anyway
+
+--- S27.M012 ---
+# JP | わ わたしは・・・
+I... I...
+
+--- S27.M013 ---
+# JP | みなさん とにかく
+# JP | けいさつが くるまで
+# JP | {R:0C}
+# JP | かれを とりおさえて
+# JP | おきましょう！
+Everyone,
+until police
+{R:0C}
+come, let's
+hold him!
+
+--- S27.M014 ---
+# JP | ・・・そのご
+# JP | けいびいんが みっしつに
+# JP | きづいて
+# JP | {PAGE}
+# JP | けいさつが やってきて
+# JP | オレたちは たすけられた
+A guard soon
+noticed the
+secret room,
+{PAGE}
+police came,
+and we were
+rescued.
+
+--- S27.M015 ---
+# JP | たむらは けいさつに
+# JP | つかまり ふくえき
+# JP | して いたが・・・
+Tamura was
+arrested and
+jailed, but
+
+--- S27.M016 ---
+# JP | たむらは しんだよ
+# JP | けいむしょの なかでな
+# JP | {PAGE}
+# JP | たむらが じょうびやくと
+# JP | して のんでいた
+# JP | いぐすりの ひとつに
+Tamura died
+in prison,
+you know.
+{PAGE}
+One of the
+pills Tamura
+took daily
+
+--- S27.M017 ---
+# JP | せいさんカリが
+# JP | こんにゅう されて
+# JP | いたんだ
+# JP | {PAGE}
+# JP | じさつか たさつか・・・
+# JP | ほんぶでも もんだいに
+# JP | なっている ところだよ
+was laced
+with cyanide
+{PAGE}
+Suicide or
+murder? HQ
+is debating.
+
+--- S27.M018 ---
+# JP | ・・・たむらは
+# JP | ころされたのか・・・？
+# JP | {R:00}
+...Was he
+murdered...?
+{R:00}
+
+--- S27.M019 ---
+# JP | ええっ！？
+What!?
+
+--- S27.M020 ---
+# JP | じゃあ なんで
+# JP | このコが はんにんだ
+# JP | なんて いうのよ！
+Then why say
+this kid is
+the culprit!
+
+--- S27.M021 ---
+# JP | それは・・・
+# JP | わたしの カン です！
+That...
+is my hunch!
+
+--- S27.M022 ---
+# JP | ふ・・・
+# JP | ふざけるなっ！！
+Don't mess
+with me!!
+
+--- S27.M023 ---
+# JP | やっぱりな・・・
+# JP | なんで オレ こんなこと
+# JP | いっちゃったんだろ・・・<00>
+I knew it...
+Why'd I say
+that...<00>
+
+--- S27.M024 ---
+# JP | よーし いつもどおり
+# JP | おっちゃんを ねむらせて
+# JP | {R:0F}
+# JP | {R:02}
+# JP | ・・・え！？
+Nap time for
+Uncle…
+{R:0F}
+{R:02}
+...Huh!?
+
+--- S27.M025 ---
+# JP | ハッハッハ！
+# JP | そういう ことか！
+Ha ha ha!
+I see now!
+
+--- S27.M026 ---
+# JP | はんにんは
+# JP | {R:08}
+# JP |  あなただ！
+It's you,
+{R:08}
+!
+
+--- S27.M027 ---
+# JP | ええっ！？
+What!?
+
+--- S27.M028 ---
+# JP | はじめ わたしは
+# JP | たむらさんが はんにんと
+# JP | かんがえたが・・・
+# JP | {PAGE}
+# JP | すこし ひねれば
+# JP | じゅうぎょういんで ある
+# JP | あなたの ほうが
+At first I
+suspected
+Tamura...
+{PAGE}
+Thinking
+again, you,
+a staffer,
+
+--- S27.M029 ---
+# JP | なかの ことも
+# JP | よく しっている！！
+# JP | そうでしょう！？
+know the
+inside too!!
+Right!?
+
+--- S27.M030 ---
+# JP | と いうわけで
+# JP | わたしたちを ここから
+# JP | だして もらいましょう！
+So, let us
+out of here,
+please!
+
+--- S27.M031 ---
+# JP | ふざけんなよ！！
+# JP | めいたんていが
+# JP | きいて あきれるぜ
+# JP | {PAGE}
+# JP | しょうこが あるのかよ
+# JP | しょうこが！！
+Don't joke!!
+Some great
+detective!
+{PAGE}
+Do you have
+any proof!?
+Proof!!
+
+--- S27.M032 ---
+# JP | じょうだん でしょ！？
+# JP | どこに そんな
+# JP | しょうこが あるのよ！？
+Seriously!?
+Where's your
+proof!?
+
+--- S27.M033 ---
+# JP | ・・・その しょうこは？
+...Proof?
+
+--- S27.M034 ---
+# JP | ・・・あの
+# JP | もうりさん？
+# JP | {PAGE}
+# JP | なにか しょうこが
+# JP | あって そういうこと
+# JP | おっしゃってるんですか？
+...Um, Mr.
+Mouri?
+{PAGE}
+Do you have
+proof for
+that claim?
+
+--- S27.M035 ---
+# JP | しょうこ・・・？
+# JP | ・・・フム
+# JP | そこまで いうなら
+# JP | {PAGE}
+# JP | めいたんてい
+# JP | もうり こごろうの
+# JP | なに かけて
+Proof...?
+Well, if you
+insist...
+{PAGE}
+On the honor
+of Kogoro
+Mouri...
+
+--- S27.M036 ---
+# JP | かならずや しょうこを
+# JP | あげて みせましょう！
+# JP | ハッハッハ！！
+I'll surely
+show proof!
+Ha ha ha!!
+
+--- S27.M037 ---
+# JP | お・・・ おっちゃん
+# JP | だいじょうぶ かよ
+U-Uncle...
+Are you OK?
+
+--- S27.M038 ---
+# JP | ・・・でも
+# JP | しょうこ か・・・
+...Proof,
+huh...
+
+--- S27.M039 ---
+# JP | な なんだ！？
+# JP | いまの おとは！！
+W-what!?
+That noise!!
+
+--- S27.M040 ---
+# JP | いまのは コースターの
+# JP | おと！？ い・・・
+# JP | いったい だれが！？
+That's the
+coaster!?
+Who is it!?
+
+--- S27.M041 ---
+# JP | な・・・ なんだって！？<00>
+W-what!?<00>
+
+--- S27.M042 ---
+# JP | どうして！？
+Why!?
+
+--- S27.M043 ---
+# JP | どうして？
+# JP | ・・・と いいましたね
+# JP | {PAGE}
+# JP | じつは わたしにも
+# JP | わかりません！！
+'Why?' you
+asked, huh?
+{PAGE}
+Honestly, I
+don't know!!
+
+--- S27.M044 ---
+# JP | た たいへんだ！！
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:04}
+# JP | た・・・ たむらさんが
+# JP | コースターの なかで
+# JP | くびを つって・・・！！
+T-terrible!!
+{PAGE}
+{R:0F}
+{R:04}
+Tamura hung
+himself in
+the coaster!
+
+--- S27.M045 ---
+# JP | ・・・これは あなたが
+# JP | たむらさんに しじ した
+# JP | ことじゃ ないんですか？
+...Did you
+order Tamura
+to do this?
