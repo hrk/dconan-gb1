@@ -57,8 +57,11 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [L23] OPEN  S29 M02 adds an extra `{R:01}` to force the name onto its own row; S29 M30 uses a raw `{R:08}` where the Japanese used a `<08>` line terminator. Both are my redesigns for English word order.
 - [L24] OPEN  S27 M16-M17 (Tamura died in prison; poisoned pills) and S28 M25 are plot-critical wording; please confirm against the Japanese ending when you see it.
 
+- [P1b] PLAN for the cipher puzzle (from S30 M25-M27): the player TYPES the decoded answer on a character-entry screen (D-pad moves a cursor, A selects, 28 digits = 14 letters, 'ED 18' ends the input). The Japanese answer reads 'the culprit is Okubo'. Good news for English: CULPRITISOKUBO is exactly 14 letters, so the redrawn posters can be written so that the cipher digits decode to 'CULPRIT IS OKUBO'. Needs: (1) poster tile graphics with new English slogans containing the needed letters, (2) new 28-digit string, (3) the entry-screen glyph grid (currently kana) changed to Latin letters, (4) possibly a patch of the answer-check data. The entry grid and answer table are not found yet -- next engineering task.
+- [L25] OPEN  S30 M3/M25-M29 refer to 'ED 18' and to the typed answer; wording assumes the redesign above. S30 reveals Okubo as the culprit in the cipher branch (true ending path).
+
 ## Not yet done
 - [N1] Title/menu/config strings (bank 3, uncompressed): GAME START, PASSWORD ENTRY, QUIT, etc.
 - [N2] Staff credits (bank 2).
 - [N3] Text baked into graphics (backgrounds, title logo, menu scrolls) -- later MVP.
-- [N4] Streams 30-36 (in progress; streams 0-29 done, see translation/ folder).
+- [N4] Streams 32-36 (in progress; streams 0-31 done, see translation/ folder).

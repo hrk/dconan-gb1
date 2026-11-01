@@ -1,0 +1,395 @@
+# STREAM 30  (bank 9 @5889)  -- 34 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S30.M000 ---
+# JP | ・・・
+# JP | あ あれ！？
+...
+H-huh!?
+
+--- S30.M001 ---
+# JP | フン・・・ なにが
+# JP | あんごう だよ！
+# JP | {PAGE}
+# JP | まるで いみが
+# JP | わからねーじゃ ねーか！
+Hmph... What
+kind of code
+is this!
+{PAGE}
+It means
+nothing!
+
+--- S30.M002 ---
+# JP | おっかしーなー・・・
+# JP | どこで
+# JP | まちがえたんだ！？
+Strange...
+Where did I
+go wrong!?
+
+--- S30.M003 ---
+# JP | はンにンはおおくぼ・・・
+# JP | はんにんは おおくぼと
+# JP | なるんですよ！！
+# JP | {PAGE}
+# JP | さあ いいかげんに
+# JP | かんねん したら
+# JP | どうですか！？
+CULPRIT IS
+OKUBO...
+It's Okubo!!
+{PAGE}
+Now stop
+stalling and
+confess!?
+
+--- S30.M004 ---
+# JP | フッ・・・
+# JP | たむらの ヤツ
+# JP | あじな マネを・・・
+Heh...
+That Tamura,
+nice move...
+
+--- S30.M005 ---
+# JP | この じけんは あんたの
+# JP | いうとおり オレが
+# JP | けいかく したんだよ
+# JP | {PAGE}
+# JP | でも もとはと いえば
+# JP | オーナーや たむらが
+# JP | わるいんだぜ
+Right, I
+planned this
+whole case,
+{PAGE}
+But they
+started it:
+owner/Tamura
+
+--- S30.M006 ---
+# JP | オーナーは オレに
+# JP | せっけい じむしょの
+# JP | どくりつ しきんを
+# JP | {PAGE}
+# JP | だして やる なんて
+# JP | いってて いつまでも
+# JP | やくそくを まもらないし
+The owner
+offered cash
+for my own
+{PAGE}
+design firm,
+but he never
+kept it.
+
+--- S30.M007 ---
+# JP | たむらは オーナーの
+# JP | うしろに かくれてなきゃ
+# JP | なにも できない くせに
+# JP | {PAGE}
+# JP | オレの ことを
+# JP | わらうんだぜ・・・
+# JP | アタマに くるよな
+Tamura only
+hides behind
+the owner,
+{PAGE}
+yet laughed
+at me. It's
+infuriating!
+
+--- S30.M008 ---
+# JP | オマケに オーナーには
+# JP | へんな おんなとの
+# JP | みあいを すすめられるし
+# JP | {PAGE}
+# JP | オレが アイツらを
+# JP | ころしたくなる りゆうが
+# JP | わかるだろ？
+Plus he made
+me meet some
+odd woman,
+{PAGE}
+See why I'd
+want them
+dead?
+
+--- S30.M009 ---
+# JP | ・・・しかし しっぱい
+# JP | したな・・・
+# JP | コースターの トリックは
+# JP | {PAGE}
+# JP | しかけの せっけいを
+# JP | している うちに
+# JP | おもしろく なってきてさ
+...I failed.
+The coaster
+trick was...
+{PAGE}
+Designing it
+got fun, see
+
+--- S30.M010 ---
+# JP | よく できてた だろ？
+# JP | ずっと だれかに
+# JP | いいたかったんだよ
+# JP | {PAGE}
+# JP | あーあ・・・ なんか
+# JP | スッキリした・・・ さて
+# JP | けいさつでも まつか
+Slick, huh?
+I wanted to
+tell someone
+{PAGE}
+Ahh, relief.
+Time to wait
+for police.
+
+--- S30.M011 ---
+# JP | な・・・ なんて ヤツだ
+# JP | ふてぶてしいのか
+# JP | キモが すわってるのか
+Nervy guy...
+Brazen? Or
+just calm?
+
+--- S30.M012 ---
+# JP | ・・・まさか そんな
+# JP | りゆうが あったなんて
+...To think
+that was his
+reason...
+
+--- S30.M013 ---
+# JP | ・・・しかし おおくぼ
+# JP | らしいと いえば
+# JP | らしいか・・・
+...Still,
+that's very
+like Okubo.
+
+--- S30.M014 ---
+# JP | ホントに・・・
+# JP | どうしようも ない
+# JP | ひと よね・・・<00>
+Honestly...
+He's a lost
+cause...<00>
+
+--- S30.M015 ---
+# JP | これを みて ください
+# JP | {PAGE}
+# JP | この メモは
+# JP | たむらさんの ましたに
+# JP | おちていた ものです
+Look at this
+{PAGE}
+This memo
+lay under
+Tamura.
+
+--- S30.M016 ---
+# JP | おそらく たむらさんは
+# JP | まんいちに そなえ
+# JP | {PAGE}
+# JP | あなたに きづかれない
+# JP | ように よういして
+# JP | おいたのでしょう
+He probably
+readied this
+just in case
+{PAGE}
+so you'd not
+notice it.
+
+--- S30.M017 ---
+# JP | このように たくさんの
+# JP | すうじがあり ポスターを
+# JP | みよ と かかれている
+# JP | {PAGE}
+# JP | これは ポスターと
+# JP | メモを くみあわせた
+# JP | あんごう なのです
+Many digits
+and 'See the
+poster' too.
+{PAGE}
+It combines
+memo and
+poster.
+
+--- S30.M018 ---
+# JP | それから たえこさんに
+# JP | つたわっていた
+# JP | ！マークの なぞも
+# JP | {PAGE}
+# JP | あんごうの ときかたを
+# JP | しめす カギ
+# JP | だったんですよ
+And the '!'
+riddle Taeko
+knew of...
+{PAGE}
+was the key
+to solve the
+cipher.
+
+--- S30.M019 ---
+# JP | いまから これを
+# JP | かいどくして みましょう
+Let's decode
+it now.
+
+--- S30.M020 ---
+# JP | さてと・・・
+# JP | どっちの ことばから
+# JP | やれば いいんだっけ
+# JP | {PAGE}
+# JP | どっちだ？
+# JP |  ぼくらの・・・
+# JP |  おおきなゆめは・・・<0A>
+# JP | {R:00}
+Now then...
+Which phrase
+do I start?
+{PAGE}
+Which one?
+ 'Our...'
+ 'Big...'<0A>
+{R:00}
+
+--- S30.M021 ---
+# JP | {R:00}
+{R:00}
+
+--- S30.M022 ---
+# JP | {R:02}
+# JP | これで いいか？
+# JP |  OK
+# JP |  ちょっと まって<0A>
+# JP | {R:00}
+{R:02}
+Is this OK?
+ OK
+ Wait a sec<0A>
+{R:00}
+
+--- S30.M023 ---
+# JP | ふう・・・
+Phew...
+
+--- S30.M024 ---
+# JP | ・・・まいったな
+# JP | ぜんぶ はくじょう
+# JP | して やるぜ
+I give up.
+I'll confess
+everything.
+
+--- S30.M025 ---
+# JP | にゅうりょくの しかたは
+# JP | じゅうじキーで
+# JP | カーソルを うごかして
+# JP | {PAGE}
+# JP | Aボタンで もじを
+# JP | せんたく する
+To type, use
+the D-pad to
+move cursor,
+{PAGE}
+A selects a
+letter.
+
+--- S30.M026 ---
+# JP | すうじは ぜんぶで
+# JP | 28もじ・・・ すうじが
+# JP | 2つで 1つの もじ
+# JP | {PAGE}
+# JP | ・・・だから 14かい
+# JP | もじの にゅうりょくを
+# JP | すると おわってしまう
+28 digits;
+2 digits per
+letter...
+{PAGE}
+...After 14
+inputs it
+ends.
+
+--- S30.M027 ---
+# JP | ここで おわりだと
+# JP | おもったら 18のEDを
+# JP | せんたく すればいい
+# JP | {PAGE}
+# JP | ・・・これが けってい
+# JP | てきな しょうこに なる
+# JP | しんちょうに いくぜ
+If you think
+you're done,
+choose ED 18
+{PAGE}
+...It's the
+key proof,
+so go slow.
+
+--- S30.M028 ---
+# JP | フン・・・ あんた いま
+# JP | ばんごうと かんけいなく
+# JP | てきとうに といただろう
+# JP | {PAGE}
+# JP | ふざけやがって・・・
+# JP | そこまでして オレを
+# JP | はんにんに したいのか
+Hmph... you
+just typed
+random bits,
+{PAGE}
+Damn you...
+You want me
+as culprit?
+
+--- S30.M029 ---
+# JP | ちょっと まってよ
+# JP | いまのを みてて
+# JP | わたしも きがついたけど
+# JP | {PAGE}
+# JP | ばんごうどおり といても
+# JP | はんにんは おおくぼに
+# JP | なるわ
+Wait, I saw
+that, and I
+noticed too,
+{PAGE}
+even typing
+by the code,
+it's Okubo.
+
+--- S30.M030 ---
+# JP | たえこ！！ おまえ・・・
+Taeko!!
+You...
+
+--- S30.M031 ---
+# JP | ・・・いいかげんに
+# JP | あきらめたら？
+...Why not
+give up now?
+
+--- S30.M032 ---
+# JP | じぶんの しっぱいを
+# JP | みとめない なんて
+# JP | あなたらしく ないわよ
+Refusing to
+own up isn't
+like you.
+
+--- S30.M033 ---
+# JP | フン・・・
+# JP | おまえに いわれちゃ
+# JP | かなわねーな・・・
+Heh... From
+you, I can't
+argue...

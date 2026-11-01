@@ -1,0 +1,457 @@
+# STREAM 31  (bank 9 @5EA4)  -- 52 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S31.M000 ---
+# JP | フム・・・
+# JP | みた はずの したいが
+# JP | きえた・・・ ねえ・・・
+# JP | {PAGE}
+# JP | とにかく こちらでも
+# JP | ゆくえ ふめいに なった
+# JP | ひとを さがして みよう
+Hmm... the
+body we saw
+vanished...
+{PAGE}
+Anyway, we
+search for
+the missing.
+
+--- S31.M001 ---
+# JP | ・・・けいぶ たちは
+# JP | ぜんりょくで じけんに
+# JP | とりくんで いたが
+# JP | {PAGE}
+# JP | けっきょく なにも
+# JP | わからず この じけんは
+# JP | めいきゅういりと なった<00>
+The police
+worked hard
+on the case,
+{PAGE}
+but learned
+nothing. It
+went cold...<00>
+
+--- S31.M002 ---
+# JP | ・・・たむらは
+# JP | にゅういん したよ
+# JP | なにしろ あれじゃ・・・
+# JP | {PAGE}
+# JP | まあ そのうち
+# JP | ゆっくり じじょうを
+# JP | きいて やるさ
+Tamura's
+hospitalized
+after that
+{PAGE}
+Well, we'll
+hear him out
+later.
+
+--- S31.M003 ---
+# JP | ・・・しかし たむらは
+# JP | かいふくの みこみが
+# JP | なく・・・
+Tamura isn't
+expected to
+recover...
+
+--- S31.M004 ---
+# JP | もうりくん こまるよ
+# JP | しょうこも ない ひとを
+# JP | はんにんに されては
+# JP | {PAGE}
+# JP | ・・・まあ ゆくえ
+# JP | ふめいしゃも いるから
+# JP | そうさは つづけるがね
+Mouri, don't
+blame people
+w/o proof!
+{PAGE}
+...Some are
+missing, so
+we'll go on.
+
+--- S31.M005 ---
+# JP | あとで オレたちは
+# JP | けいさつに
+# JP | たすけられたが・・・
+Later the
+police saved
+us, but...
+
+--- S31.M006 ---
+# JP | わたしは キミたちを
+# JP | みそこなったよ
+# JP | {R:0C}
+# JP | ひどい ことを
+# JP | したもんだ
+# JP | かわいそうに・・・
+I misjudged
+you kids...
+{R:0C}
+How cruel,
+what you did
+How sad...
+
+--- S31.M007 ---
+# JP | あら・・・ めずらしく
+# JP | すなお なのね
+# JP | ねつでも あるのかしら？
+Oh... how
+honest! Have
+a fever?
+
+--- S31.M008 ---
+# JP | （オイ オイ・・・）
+(Oh boy...)
+
+--- S31.M009 ---
+# JP | もう・・・
+# JP | どうして そういうこと
+# JP | いうの？
+Honestly...
+Why say such
+a thing?
+
+--- S31.M010 ---
+# JP | なに なに？
+# JP | ようやく おばけたいじに
+# JP | いくの？
+Huh? Finally
+going ghost
+hunting?
+
+--- S31.M011 ---
+# JP | （うーん・・・
+# JP |  なんて いおう・・・）
+# JP | じつは ユーレイがね
+(Hmm... what
+ do I say?)
+Well, ghosts
+
+--- S31.M012 ---
+# JP | えーっ！？
+# JP | ユーレイ なの！？
+# JP | じゃあ いかない！！
+Eeeh!?
+A ghost!?
+I won't go!!
+
+--- S31.M013 ---
+# JP | え！？
+# JP | おばけと ユーレイって
+# JP | ちがうの！？
+Huh!? Ghosts
+and spooks
+differ!?
+
+--- S31.M014 ---
+# JP | テレビで いってたよ！！
+# JP | ユーレイは ホンモノ
+# JP | だから とりつくんだもん
+TV said so!!
+Real ghosts
+possess you!
+
+--- S31.M015 ---
+# JP | （そんな もんかなあ
+# JP |  ・・・まあ いいや）
+(Is that so?
+ Whatever)
+
+--- S31.M016 ---
+# JP | オレの ポケットに
+# JP | らんねーちゃんに
+# JP | もらった おかしが・・・
+Sis Ran gave
+me candy in
+my pocket...
+
+--- S31.M017 ---
+# JP | サンキュー！！
+# JP | おまえって
+# JP | イイヤツ だな！！
+Thanks!!
+You're such
+a good guy!!
+
+--- S31.M018 ---
+# JP | オ オレ やる なんて
+# JP | いって ねーのに・・・
+# JP | あーあ くっちまった
+I never said
+you could...
+He ate it.
+
+--- S31.M019 ---
+# JP | いま すっごく
+# JP | きけんな じけんが
+# JP | おこってるんだ・・・
+A very risky
+case is on
+right now...
+
+--- S31.M020 ---
+# JP | そうですか・・・
+# JP | あぶない ことは
+# JP | オトナに まかせましょう
+I see...
+Leave danger
+to adults.
+
+--- S31.M021 ---
+# JP | なに いってるのよ！！
+# JP | そういうことは オトナに
+# JP | まかせて おきなさい！！
+What're you
+saying!! Let
+adults do it
+
+--- S31.M022 ---
+# JP | ところで ボクになにか？
+# JP |  いっしょに いこう
+# JP |  なんでも ない<0A>
+# JP | {R:00}
+Need me?
+ Let's go
+ Never mind<0A>
+{R:00}
+
+--- S31.M023 ---
+# JP | まさか きみまで
+# JP | おばけたいじ なんて
+# JP | いうんじゃ・・・
+You don't
+mean ghost
+hunting too?
+
+--- S31.M024 ---
+# JP | まあ いいや
+# JP | ボクも いっしょに
+# JP | いって あげますよ
+Oh well...
+I'll come
+along.
+
+--- S31.M025 ---
+# JP | なんだ・・・
+# JP | いっておくけど ここは
+# JP | しばらく あきませんよ
+What? Here's
+a warning:
+closed a bit
+
+--- S31.M026 ---
+# JP | ところで どうしたの？
+# JP |  いっしょに いこう
+# JP |  なんでも ない<0A>
+# JP | {R:00}
+What's up?
+ Let's go
+ Never mind<0A>
+{R:00}
+
+--- S31.M027 ---
+# JP | コナンくん やっと
+# JP | おばけたいじ する きに
+# JP | なったんだね！
+# JP | {PAGE}
+# JP | はやく いこうよ！
+Conan, you
+finally want
+ghost hunt!
+{PAGE}
+Let's hurry!
+
+--- S31.M028 ---
+# JP | なんだ つまんないの
+Aw, boring.
+
+--- S31.M029 ---
+# JP | なんか ようか？
+# JP |  いっしょに いこう
+# JP |  なんでも ない<0A>
+# JP | {R:00}
+Need me?
+ Let's go
+ Never mind<0A>
+{R:00}
+
+--- S31.M030 ---
+# JP | お！？ やっと
+# JP | おばけたいじ する きに
+# JP | なったんだな！！
+# JP | {PAGE}
+# JP | よーし いこうぜ！！
+Oh!? Finally
+up for ghost
+hunting!!
+{PAGE}
+All right,
+let's go!!
+
+--- S31.M031 ---
+# JP | ・・・ったく なら
+# JP | じゃま するなよな
+...Tch, then
+stay out of
+the way.
+
+--- S31.M032 ---
+# JP | ん？
+# JP | なんだ この はこ・・・
+Hm?
+What's with
+this box...
+
+--- S31.M033 ---
+# JP | ずいぶん おおきな
+# JP | にもつ だね
+# JP | なにが はいってるのかな
+What a big
+package...
+What's in?
+
+--- S31.M034 ---
+# JP | ここに かいて
+# JP | ありますよ
+# JP | えーっと・・・
+It's written
+here. Um...
+
+--- S31.M035 ---
+# JP | でぐちに あたらしく
+# JP | おく にんぎょう
+# JP | みたいですね
+A new doll
+for the exit
+it seems.
+
+--- S31.M036 ---
+# JP | ここ いりぐち だよ
+# JP | まちがえたんだね
+This is the
+entrance!
+Wrong spot.
+
+--- S31.M037 ---
+# JP | なあ オレたちで
+# JP | はこんで やろうぜ
+Hey, let's
+carry it
+ourselves!
+
+--- S31.M038 ---
+# JP | え！？ でも これ
+# JP | そうとう
+# JP | おもたい ですよ！！
+Huh!? But
+it's really
+heavy!!
+
+--- S31.M039 ---
+# JP | 4にんで はこべば
+# JP | だいじょうぶだよ
+# JP | やって みようぜ！！
+# JP | {PAGE}
+# JP | おすなら できるけど
+# JP | ひっぱるのは ムリだな
+# JP | カドに おしこむなよ！
+Four of us
+can do it,
+come on!!
+{PAGE}
+Push is OK,
+pull no way.
+No corners!
+
+--- S31.M040 ---
+# JP | あーん・・・
+# JP | もう うごかせないよ
+Aww...
+It won't
+budge now.
+
+--- S31.M041 ---
+# JP | カドに おしこむなって
+# JP | いったのに・・・
+# JP | だれだよ まったく・・・
+I said no
+corners! Who
+did that...?
+
+--- S31.M042 ---
+# JP | ボ ボクじゃ
+# JP | ありません からね！
+N-not me!
+
+--- S31.M043 ---
+# JP | チッ まいったな・・・
+# JP | いいよ もう
+# JP | ここから でようぜ
+Tch... fine,
+let's just
+get out.
+
+--- S31.M044 ---
+# JP | やっと みつけたわ
+# JP | もう・・・ どこに
+# JP | いってたのよ
+# JP | {PAGE}
+# JP | さあ うえに
+# JP | もどりましょう
+Found you!
+Where were
+you, anyway?
+{PAGE}
+Now let's go
+back up.
+
+--- S31.M045 ---
+# JP | よーし やったぜ！！
+We did it!!
+
+--- S31.M046 ---
+# JP | さすがに つかれたけど
+# JP | いいこと したよな！！
+Tiring, but
+a good deed
+for sure!!
+
+--- S31.M047 ---
+# JP | ん？ おまえら
+# JP | この にもつ
+# JP | はこんで くれたのか？
+Hm? Did you
+kids carry
+this over?
+
+--- S31.M048 ---
+# JP | うん！ そうだよ！
+Yep! We did!
+
+--- S31.M049 ---
+# JP | すごく おもたかったけど
+# JP | がんばりました！
+Super heavy,
+but we gave
+it our all!
+
+--- S31.M050 ---
+# JP | そうか・・・
+# JP | わざわざ ありがとな
+# JP | ごくろうさん
+I see...
+Thanks for
+the trouble.
+
+--- S31.M051 ---
+# JP | ん・・・？ あの
+# JP | そそくさと した たいど
+# JP | なんか へんだな・・・
+Hm...? That
+hurried way
+seems odd...
