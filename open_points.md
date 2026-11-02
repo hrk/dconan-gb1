@@ -60,6 +60,12 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [P1b] PLAN for the cipher puzzle (from S30 M25-M27): the player TYPES the decoded answer on a character-entry screen (D-pad moves a cursor, A selects, 28 digits = 14 letters, 'ED 18' ends the input). The Japanese answer reads 'the culprit is Okubo'. Good news for English: CULPRITISOKUBO is exactly 14 letters, so the redrawn posters can be written so that the cipher digits decode to 'CULPRIT IS OKUBO'. Needs: (1) poster tile graphics with new English slogans containing the needed letters, (2) new 28-digit string, (3) the entry-screen glyph grid (currently kana) changed to Latin letters, (4) possibly a patch of the answer-check data. The entry grid and answer table are not found yet -- next engineering task.
 - [L25] OPEN  S30 M3/M25-M29 refer to 'ED 18' and to the typed answer; wording assumes the redesign above. S30 reveals Okubo as the culprit in the cipher branch (true ending path).
 
+- [L26] OPEN  S33 M00-M07 (character profile cards): full names don't fit 12 glyphs, so the Nobuhara family and some staff use initials (Genji N., Makoto N., Midori N., T. Fujimoto, K. Horiguchi, M. Shiraishi). Cards dropped the JP leading indent. Tell me if you prefer another scheme (e.g. surname only).
+- [L27] OPEN  S35 M08 (button-guide menu): two-column options shortened to ' A Btn B Btn' / ' Start Sel.' to fit 12 glyphs; the original used two-space column gaps. Check the cursor lands on the right word.
+- [L28] OPEN  S32 M18-M19: the 'special rank' joke is cut off mid-sentence by the interruption (as in JP); check the pause/reaction reads naturally.
+- [L29] OPEN  S34 is hint/tutorial text and several lines are compressed; S34 M19 ('no planning') is a faithful rendering of a slightly contradictory JP line.
+- [N4] DONE  All 37 dialogue streams translated: 1544/1565 messages; the other 21 are empty or control-only messages (kept as is). No Japanese glyph codes remain in dialogue.
+
 ## Not yet done
 - [N1] Title/menu/config strings (bank 3, uncompressed): GAME START, PASSWORD ENTRY, QUIT, etc.
 - [N2] Staff credits (bank 2).

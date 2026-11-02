@@ -1,0 +1,213 @@
+# STREAM 35  (bank 7 @7C1B)  -- 22 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S35.M000 ---
+# JP | ・・・わたし きのう
+# JP | たのしみで
+# JP | ねむれなかったの
+I couldn't
+sleep, I was
+so excited.
+
+--- S35.M001 ---
+# JP | オレも オレも！
+Me too!
+Me too!
+
+--- S35.M002 ---
+# JP | チッ うるせーな
+# JP | こいつら・・・
+Tch, these
+kids are
+noisy...
+
+--- S35.M003 ---
+# JP | みんな！
+# JP | あんまり はしゃいじゃ
+# JP | だめよ！
+Everyone!
+Don't get
+too excited!
+
+--- S35.M004 ---
+# JP | （らんの やつ
+# JP |  すっかり ほごしゃ
+# JP |  だな・・・）
+(Ran has
+become their
+guardian...)
+
+--- S35.M005 ---
+# JP | あ・・・
+# JP | いりぐちが
+# JP | みえて きましたよ
+Oh... I can
+see the
+entrance now
+
+--- S35.M006 ---
+# JP | はやく はやく！
+# JP | なかに はいろーよ
+Hurry hurry!
+Let's go in!
+
+--- S35.M007 ---
+# JP | ん？
+# JP | しょしんしゃの ための
+# JP | コマンド かいせつ？
+# JP | {PAGE}
+# JP | ・・・よんで みるか
+# JP |  よまない
+# JP |  よむ<0A>
+# JP | {R:00}
+Hm?
+A guide for
+new players?
+{PAGE}
+...Read it?
+ No
+ Yes<0A>
+{R:00}
+
+--- S35.M008 ---
+# JP | どれを よもうか？
+# JP |  Aボタン  Bボタン
+# JP |  スタート  セレクト<0B>
+# JP | {R:00}
+Which one?
+ A Btn B Btn
+ Start Sel.<0B>
+{R:00}
+
+--- S35.M009 ---
+# JP | Aボタンは メッセージの
+# JP | カーソルを おくったり
+# JP | ひとと はなしたり
+# JP | {PAGE}
+# JP | ものを しらべたり
+# JP | なにかを けってい
+# JP | するときに つかいます
+A button:
+next message
+or talk.
+{PAGE}
+inspects and
+confirms.
+
+--- S35.M010 ---
+# JP | Bボタンは おもに
+# JP | キャンセルとして
+# JP | つかいますが
+# JP | {PAGE}
+# JP | Bボタンを おしながら
+# JP | マップを いどう すると
+# JP | ダッシュ できます
+B is mostly
+for cancel,
+but
+{PAGE}
+hold B while
+moving to
+dash.
+
+--- S35.M011 ---
+# JP | スタート ボタンは
+# JP | コマンド ウインドウを
+# JP | ひらくときに つかいます
+START opens
+the command
+window.
+
+--- S35.M012 ---
+# JP | セレクト ボタンは
+# JP | ゲーム ちゅう には
+# JP | つかいませんが
+# JP | {PAGE}
+# JP | オープニング イベントを
+# JP | カット したいときに
+# JP | おすと スキップできます
+SELECT is
+unused in
+play, but
+{PAGE}
+pressing it
+skips the
+opening.
+
+--- S35.M013 ---
+# JP | まだ よむのか？
+# JP |  よまない
+# JP |  よむ<0A>
+# JP | {R:00}
+Read more?
+ No
+ Yes<0A>
+{R:00}
+
+--- S35.M014 ---
+# JP | ゴミばこに ビニールが
+# JP | かぶせて ある・・・
+# JP | まだ きれい だよな
+Plastic over
+the bin.
+Still clean.
+
+--- S35.M015 ---
+# JP | けんばいき だ・・・
+# JP | はつばい ちゅうし か
+# JP | オープンまえ だもんな
+A vending
+machine. Off
+pre-opening.
+
+--- S35.M016 ---
+# JP | たからばこ・・・？
+# JP | ・・・なんだ かざりの
+# JP | オモチャだ あかないのか
+A chest...?
+Just a toy;
+won't open.
+
+--- S35.M017 ---
+# JP | なんで わざとらしく
+# JP | こんなもの
+# JP | おいたんでしょうね
+Why put such
+a fake thing
+here, anyway
+
+--- S35.M018 ---
+# JP | どうせ おくなら
+# JP | ほんものの おたから
+# JP | おいといて ほしいよな
+Put a real
+treasure out
+instead.
+
+--- S35.M019 ---
+# JP | でも こういうのが
+# JP | おいてある なんて
+# JP | おもしろいよね
+But it's fun
+they set
+these out.
+
+--- S35.M020 ---
+# JP | {R:02}
+# JP | かくにん してみるのか？
+# JP |  しない
+# JP |  する<0A>
+# JP | {R:00}
+{R:02}
+Check it?
+ No
+ Yes<0A>
+{R:00}
+
+--- S35.M021 ---
+# JP | ・・・よこから だと
+# JP | みえないじゃ ないか
+...You can't
+see from the
+side, right?

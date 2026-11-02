@@ -1,0 +1,311 @@
+# STREAM 33  (bank 2 @6EF4)  -- 35 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S33.M000 ---
+# JP | たむら やすお
+# JP |  オーナーの ひしょ
+# JP |  きが よわそう<00>
+Yasuo Tamura
+Owner's aide
+Seems timid<00>
+
+--- S33.M001 ---
+# JP | のぶはら げんじ
+# JP |  ちか ゆうえんちの
+# JP |  オーナー<00>
+Genji N.
+Underground
+Park's owner<00>
+
+--- S33.M002 ---
+# JP | のぶはら まこと
+# JP |  オーナーの むすこ
+# JP |  ぼっちゃん タイプ<00>
+Makoto N.
+Owner's son
+Spoiled type<00>
+
+--- S33.M003 ---
+# JP | のぶはら みどり
+# JP |  オーナーの むすめ
+# JP |  あしを ケガしている<00>
+Midori N.
+Owner's kid
+Leg injured<00>
+
+--- S33.M004 ---
+# JP | おおくぼ えいじ
+# JP |  せっけいし
+# JP |  ちょうしが よさそう<00>
+Eiji Okubo
+Designer
+Seems glib<00>
+
+--- S33.M005 ---
+# JP | ふじもと たえこ
+# JP |  せっけいし
+# JP |  きつそうな かんじ<00>
+T. Fujimoto
+Designer
+Looks severe<00>
+
+--- S33.M006 ---
+# JP | ほりぐち けん
+# JP |  せいびし
+# JP |  いかつい かんじ<00>
+K. Horiguchi
+Mechanic
+Looks tough<00>
+
+--- S33.M007 ---
+# JP | しらいし みずほ
+# JP |  せいびし
+# JP |  やさしそうな ひと<00>
+M. Shiraishi
+Mechanic
+Seems gentle<00>
+
+--- S33.M008 ---
+# JP | はかばに ゾンビか・・・
+# JP | リアルで
+# JP | きみが わるいな・・・
+A zombie in
+a grave...
+So real. Eek
+
+--- S33.M009 ---
+# JP | カボチャの おばけか
+# JP | なんか これ
+# JP | かわいーじゃん・・・
+A pumpkin
+ghost? It's
+kind of cute
+
+--- S33.M010 ---
+# JP | ・・・！？
+# JP | い・・・ いま
+# JP | うごいた ような・・・
+...!? It
+just moved?
+
+--- S33.M011 ---
+# JP | は・・・ はは・・・
+# JP | き・・・
+# JP | きの せい だよな・・・
+Ha... ha...
+It's just
+my mind...
+
+--- S33.M012 ---
+# JP | ほんものの したい
+# JP | みたいだ・・・
+# JP | リアル だよな・・・
+Looks like a
+real body...
+Too real...
+
+--- S33.M013 ---
+# JP | ・・・なにか
+# JP | でて くるかな・・・
+...Will
+something
+come out?
+
+--- S33.M014 ---
+# JP | おーい！
+# JP | ・・・なんて
+# JP | よんで みたりして・・・
+Hey!
+Maybe I'll
+call out...
+
+--- S33.M015 ---
+# JP | ・・・やっぱり
+# JP | なにも でないか・・・
+...Guess
+nothing
+comes out...
+
+--- S33.M016 ---
+# JP | なんだよー
+# JP | なんか ようかー？
+What is it?
+Need me?
+
+--- S33.M017 ---
+# JP | うわっ！！
+# JP | いどの なかから
+# JP | こえが！？
+Whoa!!
+A voice from
+the well!?
+
+--- S33.M018 ---
+# JP | ・・・まったくー
+# JP | ようも ないのに
+# JP | よぶなよー
+Geez, don't
+call me for
+no reason.
+
+--- S33.M019 ---
+# JP | こんな かいぶつが
+# JP | ホントに いたら
+# JP | イヤ だろうな・・・
+If monsters
+like these
+were real...
+
+--- S33.M020 ---
+# JP | きれいな おんなの
+# JP | ひとの え だ・・・
+A picture of
+a beautiful
+woman...
+
+--- S33.M021 ---
+# JP | ・・・！？
+# JP | い・・・ いま え が
+# JP | わらったような・・・
+...!? The
+picture just
+smiled...
+
+--- S33.M022 ---
+# JP | は・・・ はは・・・
+# JP | き・・・
+# JP | きの せい だよな・・・
+Ha... ha...
+It's just
+my mind...
+
+--- S33.M023 ---
+# JP | ということは オレたちが
+# JP | オーナーの くびだけの
+# JP | すがたを みたときは
+# JP | {PAGE}
+# JP | あれは いったい・・・？
+# JP | {R:0D}
+So when we
+saw only the
+owner's head
+{PAGE}
+What was it?
+{R:0D}
+
+--- S33.M024 ---
+# JP | ということは・・・
+Meaning...
+
+--- S33.M025 ---
+# JP | ・・・でも なんで
+# JP | おおくぼさんの くびだけ
+# JP | みつからないんだ？
+# JP | {PAGE}
+# JP | ・・なぜ だろう・・・？
+But why is
+just Okubo's
+head gone?
+{PAGE}
+Why...?
+
+--- S33.M026 ---
+# JP | ・・・だけど こんな
+# JP | ことが あらかじめ
+# JP | できそうな じんぶつは
+# JP | {PAGE}
+# JP | いったい だれだ？
+Who could
+have rigged
+this early?
+{PAGE}
+Who...?
+
+--- S33.M027 ---
+# JP | どういう ことだ？
+What does
+that mean?
+
+--- S33.M028 ---
+# JP | ！？ もしかして・・・
+!? Could it
+be...?
+
+--- S33.M029 ---
+# JP | なんで だろう？
+I wonder...
+
+--- S33.M030 ---
+# JP | いったい たえこさんが
+# JP | ころされた りゆうは
+# JP | {PAGE}
+# JP | ・・・なんなんだ？
+Why on earth
+was Taeko
+killed?
+{PAGE}
+What was the
+reason...?
+
+--- S33.M031 ---
+# JP | ・・・！？ まてよ
+# JP | オーナーが めいろに
+# JP | くわしいって ことは
+# JP | {PAGE}
+# JP | つまり・・・
+...!? Wait.
+The owner
+knew it well
+{PAGE}
+meaning...
+
+--- S33.M032 ---
+# JP | たえこは ふだんから
+# JP | なに かんがえてるか
+# JP | わかんねー やつだけど
+# JP | {PAGE}
+# JP | きょうは とくに
+# JP | おかしかったな
+Taeko is odd
+at the best
+of times,
+{PAGE}
+Extra odd
+today.
+
+--- S33.M033 ---
+# JP | {R:0F}
+# JP | {R:03}
+# JP | ・・・なんか
+# JP | おもいつめた かんじ
+# JP | だったし・・・
+# JP | {PAGE}
+# JP | チッ ひとが たまに
+# JP | しんぱいして やれば
+# JP | せわ やかせやがって！
+{R:0F}
+{R:03}
+She looked
+all stressed
+out...
+{PAGE}
+Tch! I worry
+for once and
+I get this!
+
+--- S33.M034 ---
+# JP | たえこさんは しじょうを
+# JP | おもてに ださない
+# JP | ひと だったし・・・
+# JP | {PAGE}
+# JP | ・・・まあ たしょう
+# JP | ヒステリックな ところは
+# JP | あったが・・・
+Taeko never
+showed her
+feelings...
+{PAGE}
+Though she
+was a bit
+hysterical.

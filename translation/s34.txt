@@ -1,0 +1,299 @@
+# STREAM 34  (bank 2 @731C)  -- 22 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S34.M000 ---
+# JP | ・・・オレも ぎせいを
+# JP | ださない うちに
+# JP | かいけつ したいんだけど
+# JP | {PAGE}
+# JP | この ゲームは
+# JP | シナリオを すすめないと
+# JP | しんそうが みえないんだ
+...I want to
+end this and
+save lives,
+{PAGE}
+Play on, or
+the truth
+stays hidden
+
+--- S34.M001 ---
+# JP | ・・・まあ バッド
+# JP | エンドでも こうやって
+# JP | ヒントが でるんだし
+# JP | {PAGE}
+# JP | あせらずに シナリオを
+# JP | おって いこうぜ<00>
+Even a bad
+ending hints
+like this
+{PAGE}
+So relax and
+follow the
+story.<00>
+
+--- S34.M002 ---
+# JP | ・・・かんがえる
+# JP | コマンドは けっこう
+# JP | じゅうよう だぜ
+# JP | {PAGE}
+# JP | じけんを かいけつ
+# JP | する ための
+# JP | ヒントに なってるからな
+...The Think
+command is
+pretty vital
+{PAGE}
+It hints at
+solving the
+case.
+
+--- S34.M003 ---
+# JP | ・・・それに 3つの
+# JP | こうもくの せんたくしを
+# JP | ただしく こたえれば
+...Also, get
+all 3 picks
+right and...
+
+--- S34.M004 ---
+# JP | かんぜん かいけつを
+# JP | みることの できる
+# JP | かのうせいが あるんだ
+you can see
+the complete
+solution.
+
+--- S34.M005 ---
+# JP | よく かんがえて
+# JP | ただしい すいりを
+# JP | して いこうぜ<00>
+Think hard
+and deduce
+correctly<00>
+
+--- S34.M006 ---
+# JP | ・・・はんにん すいりを
+# JP | したあと シナリオに
+# JP | もどれる パターンは
+# JP | {PAGE}
+# JP | 1ぽんしか ない
+# JP | ますいばりを つかって
+# JP | しまった あとなんだ
+...After you
+guess, you
+can go back
+{PAGE}
+only if the
+last sleep
+is used up
+
+--- S34.M007 ---
+# JP | つぎに はんにん
+# JP | すいりを したときには
+# JP | はりが なくなっていて
+# JP | {PAGE}
+# JP | ひどいめに あうことも
+# JP | あるんだ
+# JP | きを つけような
+Next guess,
+the needles
+are gone,
+{PAGE}
+and you may
+get hurt.
+Be careful.
+
+--- S34.M008 ---
+# JP | ・・・だいじ なのは
+# JP | はんにんを せいかくに
+# JP | あてる ことと
+# JP | {PAGE}
+# JP | じけんの ないようを
+# JP | きちんと かんがえて
+# JP | おく ことだ
+Key point:
+name exactly
+who did it
+{PAGE}
+Think over
+the details
+of the case.
+
+--- S34.M009 ---
+# JP | もういちど いままでの
+# JP | ことを おさらい すると
+Let's review
+all of it
+so far.
+
+--- S34.M010 ---
+# JP | ころされた ひとは
+# JP | だんとうだいに よって
+# JP | くびを きられている
+# JP | {PAGE}
+# JP | ・・・はんにんが
+# JP | くびと からだを
+# JP | きりはなして おくのは
+Victims were
+beheaded by
+guillotine,
+{PAGE}
+...Splitting
+heads and
+bodies...
+
+--- S34.M011 ---
+# JP | そうさに こんらんを
+# JP | しょうじさせる いみも
+# JP | あるんじゃ ないかな
+# JP | {PAGE}
+# JP | それから どうきに
+# JP | ついて だけど・・・
+may be meant
+to confuse
+the search
+{PAGE}
+Now, about
+motive...
+
+--- S34.M012 ---
+# JP | この りょうきてきな
+# JP | さつがい ほうほうを
+# JP | みると はんにんは
+# JP | {PAGE}
+# JP | ただの ざんこくな
+# JP | にんげんか あるいは
+# JP | ふだん・・・
+Such a gory
+method means
+the killer
+{PAGE}
+a ruthless
+person, or
+someone who
+
+--- S34.M013 ---
+# JP | じぶんの かんじょうを
+# JP | おもてに ださない
+# JP | ひと なんじゃ ないかな
+# JP | {PAGE}
+# JP | こういう ひとは
+# JP | おもいつめると なにを
+# JP | するか わからないからな
+someone who
+hides their
+feelings,
+{PAGE}
+Such people
+are scary if
+cornered.
+
+--- S34.M014 ---
+# JP | ・・・とにかく
+# JP | あきらめずに じけんを
+# JP | かいけつして みせようぜ<00>
+...Anyway,
+never quit,
+solve it!<00>
+
+--- S34.M015 ---
+# JP | この じけんは すべて
+# JP | ようい しゅうとうに
+# JP | けいかくされた ものだ
+# JP | {PAGE}
+# JP | ・・・ただ はんにんの
+# JP | ごさんは あんごうが
+# JP | のこされた ことだ
+The case was
+all planned
+meticulously
+{PAGE}
+...One slip:
+they left
+a cipher.
+
+--- S34.M016 ---
+# JP | だけど あんごうだけ
+# JP | とけても はんにんの
+# JP | けいかくに ついて
+# JP | {PAGE}
+# JP | きちんと とかないと
+# JP | じけんは かいけつ
+# JP | できないぞ
+Solving only
+the cipher
+won't do;
+{PAGE}
+explain the
+plan as well
+or no end.
+
+--- S34.M017 ---
+# JP | ・・・あと これは
+# JP | オレの カン だけど
+# JP | {PAGE}
+# JP | はんにんは この
+# JP | けいかく はんざいに
+# JP | こだわりすぎて
+...And just
+my hunch:
+{PAGE}
+the culprit
+is obsessed
+with it
+
+--- S34.M018 ---
+# JP | その せいで あしもとを
+# JP | すくわれる
+# JP | きが するな・・・
+and that may
+trip them up
+in the end
+
+--- S34.M019 ---
+# JP | この じけんには
+# JP | けいかくせいが
+# JP | みえないんだよな
+# JP | {PAGE}
+# JP | ・・・ただ はんにんは
+# JP | ぬけみちの ことを
+# JP | しっているんだ
+I can't see
+any planning
+in this one.
+{PAGE}
+...But the
+culprit knew
+the shortcut
+
+--- S34.M020 ---
+# JP | この じけん じたいは
+# JP | それほど むずかしく
+# JP | ないんだよな
+# JP | {PAGE}
+# JP | ・・・あと この
+# JP | シナリオ ちゅうに
+# JP | とるとるキャッチャーで
+This case
+itself isn't
+that hard.
+{PAGE}
+...And while
+playing the
+crane game,
+
+--- S34.M021 ---
+# JP | サッカーボールを
+# JP | とっていて
+# JP | じょうけんが そろうと
+# JP | {PAGE}
+# JP | エンディングが かわる
+# JP | ことも あるんだ
+you win a
+soccer ball
+& meet terms
+{PAGE}
+the ending
+may change.

@@ -1,0 +1,64 @@
+# STREAM 36  (bank 8 @7D93)  -- 8 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S36.M000 ---
+# JP | ホラーハウス か
+# JP | この おばけの かんばん
+# JP | かわいーじゃん
+Horror House
+The ghost
+sign is cute
+
+--- S36.M001 ---
+# JP | ジェットコースター か
+# JP | この かんばん
+# JP | こってるよな・・・
+Coaster Ride
+This sign is
+fancy...
+
+--- S36.M002 ---
+# JP | きょだい めいろ か
+# JP | ・・・けっこう ムチャな
+# JP | かんばん だよな これ
+Giant Maze
+...Bold sign
+this one is.
+
+--- S36.M003 ---
+# JP | ゲームセンター か
+# JP | わかりやすい
+# JP | かんばん だよな
+An arcade
+This sign is
+easy to read
+
+--- S36.M004 ---
+# JP | きっさしつ か
+# JP | レストランにも なる
+# JP | みたいだな・・・
+A cafe. It
+doubles as
+a restaurant
+
+--- S36.M005 ---
+# JP | しかけの あとだ・・・
+# JP | こまかい しくみは
+# JP | けいさつが しらべるよな
+Trap traces.
+Police check
+the workings
+
+--- S36.M006 ---
+# JP | ・・・いまは
+# JP | さわらないで おこう
+...Best not
+touch it now
+
+--- S36.M007 ---
+# JP | まずは みんなに
+# JP | はなしを きこう
+First, let's
+ask everyone
+about it.

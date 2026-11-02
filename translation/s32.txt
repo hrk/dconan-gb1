@@ -1,0 +1,396 @@
+# STREAM 32  (bank 2 @69A3)  -- 42 messages
+# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
+# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+
+--- S32.M000 ---
+# JP | ねえ その にもつ
+# JP | どうして むこうに
+# JP | もって いくの？
+Why move the
+package over
+there?
+
+--- S32.M001 ---
+# JP | ぎくうっ！！
+Gack!!
+
+--- S32.M002 ---
+# JP | お・・・ おまえらが
+# JP | きにする ことじゃ
+# JP | ない・・・
+I-it's none
+of your
+business...
+
+--- S32.M003 ---
+# JP | ・・・すっごく
+# JP | きに なるなあ・・・
+Now I'm very
+curious...
+
+--- S32.M004 ---
+# JP | ねえ ねえ・・・
+# JP |  おしえてよ
+# JP |  まあ いいや<0A>
+# JP | {R:00}
+Come on...
+Tell me
+Forget it<0A>
+{R:00}
+
+--- S32.M005 ---
+# JP | しかた ない・・・
+# JP | おまえ コナン って
+# JP | いったよな
+# JP | {PAGE}
+# JP | いいか？
+# JP | ほかの コドモには
+# JP | ないしょ だぞ・・・
+Fine...
+Conan, yes?
+{PAGE}
+Okay? Keep
+it from the
+other kids
+
+--- S32.M006 ---
+# JP | ・・・ゴクリ・・・
+...Gulp...
+
+--- S32.M007 ---
+# JP | じつは これ
+# JP | へんぴん しょうひん
+# JP | でな・・・
+# JP | {PAGE}
+# JP | おくりかえす しなもの
+# JP | だから いりぐちの
+# JP | ところに おいといたんだ
+Actually,
+this is a
+return item
+{PAGE}
+It's going
+back, so I
+put it here.
+
+--- S32.M008 ---
+# JP | だがな・・・
+# JP | いっしょう けんめい
+# JP | はこんで くれたのに
+# JP | {PAGE}
+# JP | そんなこと いえるわけ
+# JP | ないだろう？
+# JP | だから ないしょ だぞ
+But you all
+worked so
+hard...
+{PAGE}
+How could I
+say so? Keep
+it secret!
+
+--- S32.M009 ---
+# JP | いいか わかったな？
+Got it? OK?
+
+--- S32.M010 ---
+# JP | あー いいこと した
+# JP | あとって
+# JP | キモチ イイね！
+Ahh, a good
+deed done!
+Feels great!
+
+--- S32.M011 ---
+# JP | よろこんで もらえた
+# JP | みたいで
+# JP | よかった ですね
+He seems
+pleased.
+Glad we did.
+
+--- S32.M012 ---
+# JP | な！？
+# JP | やって よかった
+# JP | だろ！？
+Right!? Glad
+you did it,
+right!?
+
+--- S32.M013 ---
+# JP | （や・・・ やっぱり
+# JP |  ないしょに して
+# JP |  おこう・・・）
+(S-sure...
+Better keep
+it secret)
+
+--- S32.M014 ---
+# JP | ウム・・・
+# JP | コドモは すなおな
+# JP | ほうが いいぞ
+Hmm... Kids
+do best when
+obedient.
+
+--- S32.M015 ---
+# JP | オーナーの くびが
+# JP | なくなってる・・・
+The owner's
+head is
+gone...
+
+--- S32.M016 ---
+# JP | （そう いうと
+# JP |  おもったよ・・・）
+(Knew you'd
+say that...)
+
+--- S32.M017 ---
+# JP | （こうでも いわなきゃ
+# JP |  ここから だして
+# JP |  もらえない もんな）
+(Say that or
+he won't let
+us out...)
+
+--- S32.M018 ---
+# JP | シナリオの オールクリア
+# JP | おめでとう！
+# JP | よく やったな
+# JP | {PAGE}
+# JP | ランクは どうだった？
+# JP | この ゲーム じつは
+# JP | Dから Aの ほかに
+You cleared
+every story!
+Well done!
+{PAGE}
+How's your
+rank? Beyond
+D to A,
+
+--- S32.M019 ---
+# JP | スペシャル ランクも
+# JP | あるって はなしだぜ
+# JP | しかも その じんぶつは
+# JP | {PAGE}
+# JP | オレの そんけいする
+# JP | {R:0F}
+# JP | {R:02}
+# JP | ・・・！？
+a special
+rank exists,
+I hear. And
+{PAGE}
+that is who
+I admire
+{R:0F}
+{R:02}
+...!?
+
+--- S32.M020 ---
+# JP | やべえっ！
+# JP | ちょっと かくれるぜ！
+Uh-oh! Time
+to hide!
+
+--- S32.M021 ---
+# JP | ふう・・・
+# JP | コナンくん どこへ
+# JP | いっちゃったのかしら？
+Hmm... where
+did Conan
+go off to?
+
+--- S32.M022 ---
+# JP | やーね らん
+# JP | なに キョロ キョロ
+# JP | してるのよ
+Ran, why are
+you looking
+around?
+
+--- S32.M023 ---
+# JP | あ・・・ うん
+# JP | コナンくんも ここに
+# JP | くるはず なんだけど
+Oh... Conan
+should be
+coming too.
+
+--- S32.M024 ---
+# JP | きっと オトモダチと
+# JP | あそびに いったのよ
+# JP | いいから でかけましょ！
+He's playing
+with pals.
+Let's go!
+
+--- S32.M025 ---
+# JP | そーね いきましょ！
+Right! Let's
+go!
+
+--- S32.M026 ---
+# JP | あー びっくりした・・・
+# JP | {R:0F}
+# JP | {R:02}
+# JP | ・・・！？
+# JP | {PAGE}
+# JP | やべえっ！
+# JP | もういっかい
+# JP | かくれるぜ！
+Whew, that
+scared me...
+{R:0F}
+{R:02}
+...!?
+{PAGE}
+Uh-oh! Time
+to hide
+again!
+
+--- S32.M027 ---
+# JP | フン フン フン・・・
+# JP | きょうは おおきな
+# JP | じけんも ないし・・・
+# JP | {PAGE}
+# JP | へいわな いちにちに
+# JP | なりそーだな
+# JP | フン フン フン・・・
+Hum hum...
+No big cases
+today...
+{PAGE}
+Looks like a
+peaceful day
+Hum hum...
+
+--- S32.M028 ---
+# JP | あー あせった・・・
+# JP | {PAGE}
+# JP | それじゃ ミニゲームで
+# JP | あおーぜ！！
+Phew, that
+was close...
+{PAGE}
+Now let's go
+play some
+mini-games!
+
+--- S32.M029 ---
+# JP | なに！？
+What!?
+
+--- S32.M030 ---
+# JP | こら まて コナン
+# JP | いちおう ひととおり
+# JP | みていくぞ
+Hey, Conan!
+Let's check
+everything.
+
+--- S32.M031 ---
+# JP | でもね にいさまが
+# JP | そういうの とくいよ
+# JP | {PAGE}
+# JP | {R:0F}
+# JP | {R:02}
+# JP | きいて みたら？
+# JP |  うん ありがとう
+# JP |  それよりも・・・<0A>
+# JP | {R:00}
+But Brother
+is good at
+that stuff.
+{PAGE}
+{R:0F}
+{R:02}
+Ask him?
+ Thanks
+ Actually...<0A>
+{R:00}
+
+--- S32.M032 ---
+# JP | いいえ
+# JP | どういたしまして
+You're
+welcome.
+
+--- S32.M033 ---
+# JP | ついでに ききたいん
+# JP | だけど まことさんって
+# JP | {PAGE}
+# JP | たむらさんに なんて
+# JP | よばれてたのか
+# JP | おねーさん しってる？
+By the way,
+what did Mr.
+Tamura call
+{PAGE}
+Makoto? Do
+you know,
+Miss?
+
+--- S32.M034 ---
+# JP | え？ えーっとね・・・
+# JP |  ぼっちゃん
+# JP |  2だいめ<0A>
+# JP | {R:00}
+Huh? Um...
+ Young sir
+ Junior<0A>
+{R:00}
+
+--- S32.M035 ---
+# JP | たむらさん にいさまの
+# JP | こと いっつも
+# JP | ぼっちゃんて よんでたわ
+Tamura calls
+him 'young
+sir' always.
+
+--- S32.M036 ---
+# JP | （なるほどね・・・
+# JP |  それで
+# JP |  コドモあつかい か）
+(I see... So
+he's treated
+like a kid)
+
+--- S32.M037 ---
+# JP | たむらさんたら
+# JP | にいさまの こと
+# JP | 2だいめって よぶのよ
+That Tamura
+calls him
+'Junior'!
+
+--- S32.M038 ---
+# JP | え！？
+# JP | 2だいめ！？
+What!?
+'Junior'!?
+
+--- S32.M039 ---
+# JP | ・・・なーんて
+# JP | ウソ ウソ
+# JP | じょーだんよ
+...Kidding!
+It's a joke!
+
+--- S32.M040 ---
+# JP | （こっ
+# JP |  このひとって・・・）
+(Th-this
+person...)
+
+--- S32.M041 ---
+# JP | はんにんが わかりました
+# JP | {R:08}
+# JP |  です！
+I know who
+did it...
+{R:08}
+!
