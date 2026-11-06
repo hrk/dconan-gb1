@@ -63,3 +63,10 @@ Line terminator 07 = insert a NUMBER, 08 = insert a NAME, inline: the next line 
 (that's why a 'page' can show 4+ JP lines but only 3 rows). A raw {R:01} forces the new row. Row budget:
 prefix + value + suffix <= 12 glyphs. Raw {R:08}/{R:0E} bytes (top-level) also insert names.
 build check: a control-token comparison (JP vs EN) caught 3 mismatches; intentional differences are listed in open_points.md.
+
+## Non-dialogue text (nondialogue.py)
+- Menu/attraction/command/rank strings are length-prefixed `[0x80+n][n codes]` in banks 3 and 6, same code table and font as dialogue. nondialogue.py rewrites them in place padded to the original length (header byte verified first).
+- Title menu / config / password strings: bank 3 table @0xF694 (ptr, width, BG address); attraction strings: pointer table @0xF70F; command window strings inside bank 3 code area (0xCB27..0xCB64, 0xD54A, 0xD249, 0xFE2D).
+- `<08>` NAME inserts: 8 far pointers (lo,hi,bank) at 0x1C68B, read by bank-0 code at 0x1E96 (index*3 + 0x468B); strings are `[0x80+n][chars]` with no terminator. Repacked from 0x1C6A3.
+- Dakuten/handakuten marks over old kana labels are separate banner/box tile variants (menu scroll tiles 0x17/0x28, password page 0x13/0x14, config box = font glyphs 0x0C/0x0D); replaced by plain tiles.
+- Map room labels (e.g. the B2F hall), title logo: baked graphics (later MVP).

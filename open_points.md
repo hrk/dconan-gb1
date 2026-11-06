@@ -3,9 +3,9 @@
 Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DONE.
 
 ## Engine / technical
-- [T1] OPEN  Inline inserts: terminator `<08>` prints a NAME and `<07>` a NUMBER on the SAME ROW; the next line continues that row; a raw `{R:01}` forces a new row. English rows are written so prefix+value+suffix <= 12 (e.g. "So <08>" + " is"). Check long names (Horiguchi=9 letters) -- which name strings does `08` print and how wide? (S05 M37/41/42/43, S08 M02/M34/M45/M46.)
+- [T1] OPEN  Inline inserts: terminator `<08>` prints a NAME and `<07>` a NUMBER on the SAME ROW; the next line continues that row; a raw `{R:01}` forces a new row. English rows are written so prefix+value+suffix <= 12 (e.g. "So <08>" + " is"). RESOLVED for width: the `<08>` name table (bank 7 @0x1C6A3, 8 far pointers @0x1C68B) now holds Tamura / Owner / Makoto / Midori / Okubo / Taeko / Ken / Mizuho (max 6 letters, no honorifics), so the 12-glyph row budget can no longer overflow. Still check how it reads in context. (S05 M37/41/42/43, S08 M02/M34/M45/M46.)
 - [T2] OPEN  Pages with 4 lines (S05 M01, M37) kept as in the JP structure. Check rendering (does the 4th line show, scroll, or clip?).
-- [T3] OPEN  `<07>` number insert (S01 M46/M48: "me <07> times!"): check 1 vs 2 digits fit on the row.
+- [T3] DONE (confirmed by user: `<07>` range is 1-20, at most two digits, fits)  `<07>` number insert (S01 M46/M48: "me <07> times!"): check 1 vs 2 digits fit on the row.
 - [T4] OPEN  Control codes `{R:0F}{R:02}`, `{R:03}`, `{R:0C}`, `{R:13}{R:00}`, `{R:16}{R:0A}` precede choice prompts / special windows. Semantics unknown, preserved verbatim.
 - [T5] OPEN  Choice prompts (leading space + `<0A>` last line): S02 M17, S03 M05/M15/M23, S06 M29/M30/M32/M34/M42. Check layout/cursor position and that options are readable.
 - [T6] OPEN  Evidence label messages (S03 M00-M02: `{R:01}` + 1 line). Check the window width/height.
@@ -67,7 +67,20 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [N4] DONE  All 37 dialogue streams translated: 1544/1565 messages; the other 21 are empty or control-only messages (kept as is). No Japanese glyph codes remain in dialogue.
 
 ## Not yet done
-- [N1] Title/menu/config strings (bank 3, uncompressed): GAME START, PASSWORD ENTRY, QUIT, etc.
+- [N1] DONE (needs playtest, see M-items)  Menus, config, password screen, attraction names, command window, accusation names, NAME-insert table, result/rank screen -- all in nondialogue.py.
 - [N2] Staff credits (bank 2).
 - [N3] Text baked into graphics (backgrounds, title logo, menu scrolls) -- later MVP.
-- [N4] Streams 32-36 (in progress; streams 0-31 done, see translation/ folder).
+- [N4] DONE  Streams 32-36 translated; all 37 dialogue streams complete.
+
+
+## Menus / non-dialogue text (this session)  -- all patched by nondialogue.py (in-place, same length, no pointers moved except the name table)
+- [M1] OPEN  Title menu: "START" (JP: Game Start, 7 cells), "CODE" (Password, 5 cells), "SETUP" (Config, 5 cells). Password is shortened to CODE everywhere (title menu, password screen "ENTER CODE", results screen) because the JP label is only 5 cells wide. Tell me if you prefer PASS/PW.
+- [M2] OPEN  Config screen: "TEXT SPEED" with HI / MID / LOW (JP: fast / normal / slow, 3 cells each, so FAST/NORMAL/SLOW do not fit).
+- [M3] OPEN  Password screen cancel button reads END (JP: yameru = stop; 3 cells). Also END on the attraction OK/cancel prompts.
+- [M4] OPEN  Attraction / mini-game select (cannot be reached by auto-play; please check each in the real screen): HORROR (Horror House), COASTER (Jet Coaster), MAZE (Giant Maze), "STORY / GAMES" (Story / Mini Game; second option kept at the same column so the cursor lines up), CRANE GAME, SKATING (Skateboard Experience), MIMIC (Mimic Ghost), PUZZLE (Wall-push puzzle), JUGGLING (Shinichi's Juggling). Names were cut to the JP cell widths; if a window has extra room I can lengthen them.
+- [M5] OPEN  Command window: "VIEW MAP  ACCUSE" / "PEOPLE  THINK" (JP: map / culprit deduction / profile / think). PEOPLE = JP "profile"; PROFILE (7) does not fit the 6-cell slot. Seen working in the emulator.
+- [M6] OPEN  Accusation name list (bank 3 @0xD262, 6 glyphs each): Tamura, Owner, Makoto, Midori, Okubo, Taeko, Ken, Mizuho. "Ken" stands for Horiguchi (9 letters do not fit); the JP "-da!" ending is dropped. Please check where this list shows.
+- [M7] OPEN  Results screen (bank 6): TIME / CODE / RANK, and the five ranks "D DET. BOYS", "C KOGORO", "B MEGURE", "A CONAN", "S S. HOLMES" (JP: Junior Detective Boys, Kogoro, Inspector Megure, Great Detective Conan, Sherlock Holmes). Abbreviated to fit; not seen on screen yet. Also check no stray dakuten marks remain over these labels.
+- [M8] DONE  Baked dakuten / handakuten marks above the old labels (title scrolls, password book page, config box) were separate tile variants; 7 tiles were replaced by their plain versions. Marks over other screens (attractions, results) may remain if those screens use the same trick.
+- [M9] LATER  Japanese baked into graphics, now confirmed visible in: title logo, map room labels (e.g. the "Hall" on the B2F map), possibly attraction signs. These belong to the graphics MVP (N3).
+- [M10] NOTE  Name inserts (`<08>`) now print Tamura / Owner / Makoto / Midori / Okubo / Taeko / Ken / Mizuho. The Owner appears as just "Owner"; tell me if you want "Mr. Nobuhara" style (needs more bytes, would require relocating the table).

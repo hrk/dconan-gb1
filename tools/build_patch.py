@@ -58,7 +58,12 @@ def main(tdir='translation', out_rom='conan_en.gb', out_ips='conan_en.ips'):
     print('translated %d / %d messages (%d TODO in files)' % (done, total, todo))
     for e in errors: print('  ERROR', e)
     R, placed = build_rom(orig, streams)
-    apply_font(R); fix_header(R)
+    apply_font(R)
+    import nondialogue
+    nd = nondialogue.apply(R)
+    for e in nd: print('  ERROR non-dialogue:', e); errors.append(e)
+    print('non-dialogue strings patched: %d' % len(nondialogue.PATCHES), '+ %d names' % len(nondialogue.NAMES))
+    fix_header(R)
     open(out_rom, 'wb').write(R)
     open(out_ips, 'wb').write(ips_make(orig, R))
     print('banks used', sorted(set(p[0] for p in placed)), '| stream bytes', sum(p[2] for p in placed),
