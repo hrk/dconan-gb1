@@ -11,8 +11,8 @@ from fonttool import encode
 
 PATCHES = [
  # ---- title menu / config / password screen (bank 3, table @0xF694: ptr,width,BG addr) ----
- ('menu: GAME START',      0xF6C6, 7,  ' START '),
- ('menu: PASSWORD',        0xF6CF, 5,  ' CODE'),
+ ('menu: GAME START',      0xF6C6, 7,  'START  '),
+ ('menu: PASSWORD',        0xF6CF, 5,  'CODE '),
  ('menu: CONFIG',          0xF6D6, 5,  'SETUP'),
  ('config: MESSAGE SPEED', 0xF6DD, 10, 'TEXT SPEED'),
  ('config: fast',          0xF6E9, 3,  '>>>'),
