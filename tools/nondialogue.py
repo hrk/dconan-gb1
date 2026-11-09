@@ -15,9 +15,9 @@ PATCHES = [
  ('menu: PASSWORD',        0xF6CF, 5,  ' CODE'),
  ('menu: CONFIG',          0xF6D6, 5,  'SETUP'),
  ('config: MESSAGE SPEED', 0xF6DD, 10, 'TEXT SPEED'),
- ('config: fast',          0xF6E9, 3,  ' HI'),
- ('config: normal',        0xF6EE, 3,  'MID'),
- ('config: slow',          0xF6F3, 3,  'LOW'),
+ ('config: fast',          0xF6E9, 3,  '>>>'),
+ ('config: normal',        0xF6EE, 3,  '>>'),
+ ('config: slow',          0xF6F3, 3,  '>'),
  ('password: title',       0xF6F8, 12, ' ENTER CODE '),
  ('password: cancel',      0xF70A, 3,  'END'),
  # ---- attraction / mini-game select (bank 3, pointer table @0xF70F) ----
