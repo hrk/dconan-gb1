@@ -70,3 +70,8 @@ build check: a control-token comparison (JP vs EN) caught 3 mismatches; intentio
 - `<08>` NAME inserts: 8 far pointers (lo,hi,bank) at 0x1C68B, read by bank-0 code at 0x1E96 (index*3 + 0x468B); strings are `[0x80+n][chars]` with no terminator. Repacked from 0x1C6A3.
 - Dakuten/handakuten marks over old kana labels are separate banner/box tile variants (menu scroll tiles 0x17/0x28, password page 0x13/0x14, config box = font glyphs 0x0C/0x0D); replaced by plain tiles.
 - Map room labels (e.g. the B2F hall), title logo: baked graphics (later MVP).
+
+## Coverage logging (dualPyBoy.py / coverage_report.py)
+- Hook: bank 0, 0x191C = state 1 of the message loader (dispatcher 0x190E on $C2A5). Fires once per message request from any caller (script opcode at 0x3749, bank 2/3 menu code, ...). $C2BA = stream, $C2B9 = message. Verified 22/22 against the script-opcode hook and a per-frame poll; survives load_state.
+- translation-coverage.txt: one `SnnMnnn` per line, appended, deduplicated across runs. `python3 coverage_report.py [--missing] [--stream N] [--show SnnMnnn]`.
+- Not covered: non-stream text (menus, name table, ranks) and per-page display (a message counts when it is requested).
