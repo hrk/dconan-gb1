@@ -52,13 +52,15 @@ GLYPHS = {
  '&': G(".###..","##.##.",".###..","###.##","##.###","##..##",".###.#"),
  '<': G(E, E, "...##.", ".##...", "##....", ".##...", "...##."),
  '>': G(E, E, ".##...", "...##.", "....##", "...##.", ".##..."),
+ '…': G(E, E, E, E, E, "#.#.#.", "#.#.#."),
 }
 # code assignment: a-z -> 0x34..0x4D ; punctuation after
 CODES = {}
 for i, ch in enumerate("abcdefghijklmnopqrstuvwxyz"): CODES[ch] = 0x34 + i
-for i, ch in enumerate(",.'\":;-()/&<>"): CODES[ch] = 0x4E + i
+for i, ch in enumerate(",.'\":;-()/&<>…"): CODES[ch] = 0x4E + i
 # pre-existing glyphs we keep using
-CODES.update({' ': 0x00, '!': 0xCA, '?': 0xCB, '…': 0xCE, '+': 0xCF})
+#CODES.update({' ': 0x00, '!': 0xCA, '?': 0xCB, '…': 0xCE, '+': 0xCF})
+CODES.update({' ': 0x00, '!': 0xCA, '?': 0xCB, '+': 0xCF})
 for i in range(10): CODES[str(i)] = 0x10 + i
 for i in range(26): CODES[chr(65 + i)] = 0x1A + i
 
