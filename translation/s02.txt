@@ -7,8 +7,8 @@
 # JP | ・・・って なにも
 # JP | わかってないじゃないか<00>
 The culprit
-is... wait,
-no clue yet!<00>
+is… wait, no
+clue yet!<00>
 
 --- S02.M001 ---
 # JP | いのちを ねらわれている
@@ -38,18 +38,17 @@ sense, then.<00>
 # JP | わかったぞ！
 # JP | はんにんは・・・
 # JP | {R:00}
-I got it!
-The culprit
-is...
+Got it! The
+culprit is…
 {R:00}
 
 --- S02.M005 ---
 # JP | そうだよな
 # JP | まだ わからないこと
 # JP | だらけだ<00>
-Right...
+Right…
 Still a lot
-unknown...<00>
+unknown…<00>
 
 --- S02.M006 ---
 # JP | いや まて
@@ -65,7 +64,7 @@ to think.<00>
 # JP | {R:00}
 I see!
 The culprit
-is...
+is…
 {R:00}
 
 --- S02.M008 ---
@@ -105,9 +104,9 @@ pin it down<00>
 # JP | オレの すいりが
 # JP | ただしければ・・・
 # JP | はんにんは <00>
-If my guess
-is right...
-culprit is <00>
+If I'm right
+the culprit
+is… <00>
 
 --- S02.M013 ---
 # JP | このしたには はんにんが
@@ -115,7 +114,7 @@ culprit is <00>
 # JP | それは・・・<00>
 The culprit
 is below us!
-It's...<00>
+It's…<00>
 
 --- S02.M014 ---
 
@@ -130,7 +129,7 @@ It's...<00>
 # JP |  やっぱり やめる<0A>
 # JP | {R:00}
 {R:02}
-Final guess?
+Is that it?
  OK
  Never mind<0A>
 {R:00}

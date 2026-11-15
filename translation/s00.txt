@@ -12,11 +12,11 @@
 # JP | そこの オーナーからだ
 Uncle and I
 received an
-invitation
+invite from
 {PAGE}
-The owner of
-the hot new
-park sent it
+the owner of
+a new amuse-
+ment park.
 
 --- S00.M001 ---
 # JP | あなたがたの かつやくは
@@ -26,13 +26,17 @@ park sent it
 # JP | つきましては ぜひ
 # JP | あなたがたを
 # JP | しょうたい したいのです
-We see your
-work in the
-news and TV.
+I always
+follow your
+cases in the
 {PAGE}
-So we'd like
-to invite
-all of you.
+papers and
+on TV. So I
+would be de-
+{PAGE}
+lighted to
+have all of
+you here.
 
 --- S00.M002 ---
 # JP | みなさまで どうぞ
@@ -42,9 +46,9 @@ all of you.
 # JP | {T:00,00}
 # JP | そんな ないようの
 # JP | しょうたいじょう だった
-Please come,
-all of you.
-Awaiting you
+Please come
+along with
+everyone.
 {PAGE}
 {T:00,00}
 That's what
@@ -64,8 +68,8 @@ the kids got
 one as well.
 {PAGE}
 {T:04,02}
-Sounds fun,
-Conan!
+Sounds like
+fun, Conan!
 
 --- S00.M004 ---
 # JP | {T:03,02}
@@ -78,12 +82,13 @@ Conan!
 # JP | あそべるなんて
 {T:03,02}
 We've become
-famous, huh?
+really fa-
+mous, huh?
 {PAGE}
 {T:05,02}
 So exciting!
-Our own park
-to play in!
+A whole park
+for us!
 
 --- S00.M005 ---
 # JP | {T:00,00}
@@ -98,16 +103,17 @@ to play in!
 # JP | つぎの にちようびに
 # JP | でかけることに なった
 {T:00,00}
-Honestly,
-so am I.
+Honestly, I
+am interest-
+ed too, but
 {PAGE}
-I sense some
-huge case is
-coming...
+I feel some
+huge case
+will happen…
 {PAGE}
-We promised
-to go next
-Sunday.
+We agreed to
+go next Sun-
+day.
 
 --- S00.M006 ---
 # JP | ようこそ みなさん
@@ -118,9 +124,12 @@ Sunday.
 # JP | じつは みなさんに
 # JP | おねがいしたい ことが
 # JP | あるんです
-Welcome all!
-I'm Genji
-Nobuhara.
+Welcome ev-
+eryone! I'm
+the owner,
+{PAGE}
+Genji Nobu-
+hara.
 {PAGE}
 {T:07,00}
 Actually, I
@@ -135,20 +144,23 @@ to ask you.
 # JP | そこで めいたんていの
 # JP | あなたたちに
 # JP | たすけて いただきたい
-Apparently,
-my life is
-in danger.
+It seems my
+life is in
+danger.
 {PAGE}
 So I'd like
-your help,
-detectives.
+the help of
+great detec-
+{PAGE}
+tives like
+you.
 
 --- S00.M008 ---
 # JP | どうか よろしく
 # JP | おねがい いたします
 # JP | {R:0D}
-I'm begging
-you, please.
+Please, I
+beg you.
 {R:0D}
 
 --- S00.M009 ---
@@ -165,9 +177,11 @@ Ha ha ha!
 Don't worry,
 everyone!
 {PAGE}
-Since you're
-at the park,
-do have fun!
+Since you
+came all the
+way here, do
+{PAGE}
+have fun!
 
 --- S00.M010 ---
 # JP | {T:07,00}
@@ -180,12 +194,14 @@ do have fun!
 # JP | こえを かけてやって
 # JP | ください
 {T:07,00}
-First, some
-others want
-to meet you.
+Before that,
+the others
+are dying to
+{PAGE}
+meet you.
 {PAGE}
 {T:07,02}
-Please say a
+Go and say a
 word to each
 of them.
 
@@ -210,7 +226,7 @@ all today.
 # JP | {PAGE}
 # JP | せいびしの
 # JP | ほりぐち けんです
-...Nice to
+… Nice to
 meet you.
 {PAGE}
 I'm Ken
@@ -226,12 +242,14 @@ a mechanic.
 # JP | つれてきて もらいました
 # JP | のぶはら まことです
 Nice to meet
-you! I read
-of you often
+you! I often
+read of you
 {PAGE}
-Dad brought
-me along.
+in the news.
+I asked Dad
+to bring me
 {PAGE}
+along.
 I'm Makoto
 Nobuhara.
 
@@ -242,12 +260,12 @@ Nobuhara.
 # JP | せっけいしの
 # JP | ふじもと たえこです
 Nice to meet
-you, famous
+you, great
 detectives.
 {PAGE}
-I'm Taeko
-Fujimoto,
-a designer.
+I'm the de-
+signer, Tae-
+ko Fujimoto.
 
 --- S00.M015 ---
 # JP | やあ はじめまして
@@ -258,12 +276,15 @@ a designer.
 # JP | そうせきにんしゃ
 # JP | おおくぼ えいじです
 Well, hello!
-I've waited
-to meet you!
+I was eager
+to finally
 {PAGE}
-Eiji Okubo,
-the park's
-lead planner
+meet you! I
+am Eiji Oku-
+bo, the lead
+{PAGE}
+planner for
+the park.
 
 --- S00.M016 ---
 # JP | うれしい ほんものの
@@ -277,6 +298,7 @@ Yay! Real
 detectives!
 I'm so happy
 {PAGE}
+to meet you!
 I begged Dad
 to bring me!
 {PAGE}
@@ -290,11 +312,12 @@ Nobuhara!
 # JP | {PAGE}
 # JP | きょうは たのしんで
 # JP | いって くださいね
-Hello! I'm
+Nice meeting
+you. I am
 Yasuo Tamura
-secretary.
 {PAGE}
-Please enjoy
+the secre-
+tary. Enjoy
 yourselves!
 
 --- S00.M018 ---
@@ -316,9 +339,9 @@ say hello.
 # JP | どこでも きょうみのある
 # JP | アトラクションに
 # JP | はいって ください
-Now, let me
-show you
-around.
+Now then,
+let me show
+you around.
 {PAGE}
 Feel free to
 try any ride
@@ -329,7 +352,7 @@ you like.
 # JP | みんなに ちゃんと
 # JP | あいさつ しなさい
 Conan, no!
-Say hello to
+Go say hi to
 everyone!
 
 --- S00.M021 ---
@@ -346,7 +369,7 @@ guide you!
 # JP | いいませんよね・・・
 You're not
 leaving now,
-are you...?
+are you…?
 
 --- S00.M023 ---
 # JP | ここは
@@ -360,7 +383,7 @@ Horror House
 # JP | ここは
 # JP | きょだいめいろ です
 This is the
-Giant Maze
+Giant Maze.
 
 --- S00.M025 ---
 # JP | ここは
@@ -395,16 +418,18 @@ for the buzz
 # JP | なにを してるんです？
 # JP | さあ いきましょう
 What are you
-doing? Come
-along!
+doing? Let's
+go!
 
 --- S00.M029 ---
 # JP | あっ いけない！
 # JP | きょうの ゴルフを
 # JP | キャンセル しそこねた！
-Oh no!
-I forgot to
-cancel golf!
+Ah! I forgot
+to cancel 
+today's golf
+{PAGE}
+game!
 
 --- S00.M030 ---
 # JP | なんだと！？ たむら！！
@@ -414,24 +439,26 @@ What?!
 Tamura!!
 {PAGE}
 I told you
-long ago!!
+to do that
+ages ago!!
 
 --- S00.M031 ---
 # JP | まったく おまえと
 # JP | きたら・・・
 # JP | くど くど くど・・・
 Honestly,
-you...
-Nag, nag...
+you… <nag, 
+nag, nag…>
 
 --- S00.M032 ---
 # JP | ながく なりそうだな
 # JP | おい コナン
 # JP | さきに すすむぞ
-Looks like a
-long one...
-Hey Conan,
+Looks like
+this will
+take awhile.
 {PAGE}
+Hey Conan,
 let's go on
 ahead.
 

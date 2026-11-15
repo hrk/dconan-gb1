@@ -410,6 +410,11 @@ translated one temporarily (keys `1`/`2`), turbo (`T`), mute (`M`), save/load bo
 `python3 coverage_report.py [--missing] [--stream N] [--show S24M003]` compares the log to the translation files.
 Menus, names and ranks are not covered by this mechanism (they are not stream messages).
 
+**Revision tracking**: keep a hand-written `translation-revised.txt` (one `SnnMnnn` per line, `#` comments allowed;
+missing file = empty) with the messages you have already re-read and improved after playing. `coverage_report.py`
+then shows, per stream, how many *seen* messages are revised and how many are still **to do**;
+`--pending` lists the ids to revise (`--revised FILE` overrides the default path).
+
 How to find such a hook in another game: trace the code that fetches a message by index (the script opcode that
 "shows a message"), find the lowest-level function that every caller uses, and read the stream/message variables there.
 

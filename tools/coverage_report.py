@@ -4,9 +4,13 @@
     python3 coverage_report.py                       # per-stream summary
     python3 coverage_report.py --missing             # also list every message not seen yet
     python3 coverage_report.py --missing --stream 24 # only stream 24
+    python3 coverage_report.py --pending             # list messages seen in play but not revised yet
     python3 coverage_report.py --show S24M003        # print the English text of one id
 
-Defaults: --translation translation  --coverage translation-coverage.txt
+Defaults: --translation translation  --coverage translation-coverage.txt  --revised translation-revised.txt
+translation-coverage.txt = messages met while playing (written by dualPyBoy.py).
+translation-revised.txt  = messages you have manually revised after playing (same SnnMnnn format, one per
+line, maintained by hand; a missing file counts as empty). "to do" = seen but not revised yet.
 Control-only messages (no visible text) are left out of the totals; use --all to include them.
 """
 import argparse
@@ -39,6 +43,17 @@ def has_text(lines):
     return any(not (l.startswith("{") and not re.match(r"\{[0-9A-F]{2}\}", l)) for l in lines)
 
 
+def load_ids(path):
+    """-> set of (stream, msg) from a file of SnnMnnn lines; missing file = empty; other lines ignored."""
+    ids = set()
+    if os.path.exists(path):
+        for line in open(path, encoding="utf-8"):
+            m = re.fullmatch(r"S(\d+)M(\d+)", line.split("#")[0].strip().upper())
+            if m:
+                ids.add((int(m.group(1)), int(m.group(2))))
+    return ids
+
+
 def ranges(nums):
     out, start, prev = [], None, None
     for n in nums:
@@ -57,6 +72,9 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--translation", default="translation")
     ap.add_argument("--coverage", default="translation-coverage.txt")
+    ap.add_argument("--revised", default="translation-revised.txt",
+                    help="file of manually revised ids (SnnMnnn per line; missing file = empty)")
+    ap.add_argument("--pending", action="store_true", help="list messages seen but not revised yet")
     ap.add_argument("--missing", action="store_true", help="list messages not seen yet")
     ap.add_argument("--stream", type=int, help="restrict to one stream")
     ap.add_argument("--all", action="store_true", help="count control-only messages too")
@@ -73,14 +91,10 @@ def main():
         print("\n".join(msgs[(int(m.group(1)), int(m.group(2)))]))
         return
 
-    seen = set()
-    if os.path.exists(a.coverage):
-        for line in open(a.coverage, encoding="utf-8"):
-            m = re.fullmatch(r"S(\d+)M(\d+)", line.strip().upper())
-            if m:
-                seen.add((int(m.group(1)), int(m.group(2))))
-    else:
+    seen = load_ids(a.coverage)
+    if not os.path.exists(a.coverage):
         print("(no coverage file %r yet)" % a.coverage)
+    revised = load_ids(a.revised)
 
     counted = {k for k, v in msgs.items() if a.all or has_text(v)}
     skipped = len(msgs) - len(counted)
@@ -89,22 +103,36 @@ def main():
     if a.stream is not None:
         streams = [s for s in streams if s == a.stream]
 
-    tot = hit = 0
-    print("%-7s %9s  %s" % ("stream", "seen", ""))
-    for s in streams:
-        ids = sorted(m for (ss, m) in counted if ss == s)
-        got = [m for m in ids if (s, m) in seen]
-        tot += len(ids); hit += len(got)
+    tot = hit = rev = 0
+    print("%-7s %9s  %-20s %9s %6s" % ("stream", "seen", "", "revised", "to do"))
+    for s_ in streams:
+        ids = sorted(m for (ss, m) in counted if ss == s_)
+        got = [m for m in ids if (s_, m) in seen]
+        done = [m for m in got if (s_, m) in revised]
+        tot += len(ids); hit += len(got); rev += len(done)
         bar = "#" * round(20 * len(got) / len(ids)) if ids else ""
-        print("S%02d     %4d/%-4d  %s" % (s, len(got), len(ids), bar))
+        print("S%02d     %4d/%-4d  %-20s %4d/%-4d %5d" % (s_, len(got), len(ids), bar,
+                                                      len(done), len(got), len(got) - len(done)))
         if a.missing and len(got) != len(ids):
-            print("        missing: " + ranges([m for m in ids if (s, m) not in seen]))
-    print("-" * 40)
-    print("total   %4d/%-4d  (%.1f%%)   [%d control-only messages not counted]" % (
+            print("        not seen: " + ranges([m for m in ids if (s_, m) not in seen]))
+        if a.pending and len(got) != len(done):
+            print("        to revise: " + ranges([m for m in got if (s_, m) not in revised]))
+    print("-" * 56)
+    print("seen    %4d/%-4d  (%.1f%%)   [%d control-only messages not counted]" % (
         hit, tot, 100.0 * hit / max(1, tot), skipped))
+    print("revised %4d/%-4d  of the seen ones (%.1f%%);  %d still to revise" % (
+        rev, hit, 100.0 * rev / max(1, hit), hit - rev))
     if unknown:
         print("ids in the coverage file that are not in the translation files: " +
               ", ".join("S%02dM%03d" % k for k in unknown[:10]) + (" ..." if len(unknown) > 10 else ""))
+    extra = sorted(revised - set(msgs))
+    if extra:
+        print("ids in the revised file that are not in the translation files: " +
+              ", ".join("S%02dM%03d" % k for k in extra[:10]) + (" ..." if len(extra) > 10 else ""))
+    early = sorted(k for k in revised - seen if k in counted)
+    if early:
+        print("note: %d revised message(s) are not in the coverage file (revised without being logged): %s" % (
+            len(early), ", ".join("S%02dM%03d" % k for k in early[:10]) + (" ..." if len(early) > 10 else "")))
 
 
 if __name__ == "__main__":
