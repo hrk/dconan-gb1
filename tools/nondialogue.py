@@ -11,8 +11,8 @@ from fonttool import encode
 
 PATCHES = [
  # ---- title menu / config / password screen (bank 3, table @0xF694: ptr,width,BG addr) ----
- ('menu: GAME START',      0xF6C6, 7,  'START  '),
- ('menu: PASSWORD',        0xF6CF, 5,  'CODE '),
+ ('menu: GAME START',      0xF6C6, 7,  'START'),
+ ('menu: PASSWORD',        0xF6CF, 5,  'CODE'),
  ('menu: CONFIG',          0xF6D6, 5,  'SETUP'),
  ('config: MESSAGE SPEED', 0xF6DD, 10, 'TEXT SPEED'),
  ('config: fast',          0xF6E9, 3,  '>>>'),
@@ -53,11 +53,11 @@ PATCHES = [
  ('result: clear time',    0x183C2, 6,  'TIME'),
  ('result: password',      0x183CA, 5,  ' CODE'),
  ('result: rank label',    0x183D1, 7,  'RANK'),
- ('result: rank D',        0x183E4, 15, 'D DET. BOYS'),
- ('result: rank C',        0x183F4, 8,  'C KOGORO'),
- ('result: rank B',        0x183FD, 10, 'B MEGURE'),
- ('result: rank A',        0x18408, 13, 'A CONAN'),
- ('result: rank S',        0x18416, 14, 'S S. HOLMES'),
+ ('result: rank D',        0x183E4, 15, 'DDET.BOYS'),
+ ('result: rank C',        0x183F4, 8,  'CKOGORO'),
+ ('result: rank B',        0x183FD, 10, 'BMEGURE'),
+ ('result: rank A',        0x18408, 13, 'ACONANEDOGAWA'),
+ ('result: rank S',        0x18416, 14, 'SHOLMES'),
 ]
 
 # ---- tiles with baked-in dakuten / handakuten marks above the old Japanese labels ----
@@ -71,9 +71,24 @@ TILE_PATCHES = [
  ('menu scroll: handakuten tile',     0x2EDE0, '00017e01ffff00000207050502070000', PLAIN_BANNER),
  ('password page: handakuten tile',   0x2EE20, 'ffff0000000000000207050502070000', PLAIN_PAGE),
  ('password page: dakuten tile',      0x2EE30, 'ffff0000000000000000050505050000', PLAIN_PAGE),
+ ('code label: handakuten tile',     0x2CF20, 'ffffff000000ff000207050502070000', 'ffffff000000ff000000000000000000'),
+ ('code label: dakuten tile',         0x2CF30, 'ffffff000000ff000000050505050000', 'ffffff000000ff000000000000000000'),
  ('config box: handakuten tile',      0x3F5E9, 'ffffff00ffff00000207050502070000', PLAIN_FRAME),
  ('config box: dakuten tile',         0x3F5F9, 'ffffff00ffff00000000050505050000', PLAIN_FRAME),
 ]
+
+# ---- results rank layouts: 5 ranks (D,C,B,A,S) x 3 rows x 7 cells; byte<0x80 = char index in the rank
+# string, 0x80 = blank.  Original had 0x8B (dakuten glyph) cells; English uses none.
+RANK_LAYOUT_OFF = 0x18425
+_B = 0x80
+RANK_LAYOUTS = [
+ [_B,_B,_B,0,_B,_B,_B,  1,2,3,4,_B,_B,_B,  5,6,7,8,_B,_B,_B],            # D / DET. / BOYS
+ [_B,_B,_B,0,_B,_B,_B,  1,2,3,4,5,6,_B,    _B,_B,_B,_B,_B,_B,_B],        # C / KOGORO
+ [_B,_B,_B,0,_B,_B,_B,  1,2,3,4,5,6,_B,    _B,_B,_B,_B,_B,_B,_B],        # B / MEGURE
+ [_B,_B,_B,0,_B,_B,_B,  1,2,3,4,5,_B,_B,  6,7,8,9,10,11,12],            # A / CONAN / EDOGAWA
+ [_B,_B,_B,0,_B,_B,_B,  1,2,3,4,5,6,_B,    _B,_B,_B,_B,_B,_B,_B],       # S / HOLMES
+]
+RANK_ORIG_HASH_LEN = 105
 
 # ---- NAME inserts (<08>): 8 far pointers (lo,hi,bank) at 0x1C68B, strings packed from 0x1C6A3 ----
 NAME_PTR_TABLE = 0x1C68B
@@ -103,6 +118,11 @@ def apply(R, verbose=False):
             problems.append('%s: tile bytes at %05X unexpected %s' % (label, off, R[off:off + 16].hex())); continue
         R[off:off + 16] = bytes.fromhex(new)
         if verbose: print('  tile: %s @%05X' % (label, off))
+    # rank layouts
+    if len(R[RANK_LAYOUT_OFF:RANK_LAYOUT_OFF+105]) == 105 and R[RANK_LAYOUT_OFF] == 0 and R[RANK_LAYOUT_OFF+7] == 4:
+        R[RANK_LAYOUT_OFF:RANK_LAYOUT_OFF+105] = bytes(b for l in RANK_LAYOUTS for b in l)
+    else:
+        problems.append('rank layout table at %05X unexpected' % RANK_LAYOUT_OFF)
     # name table
     for i, p in enumerate(ORIG_NAME_PTRS):
         o = NAME_PTR_TABLE + 3 * i
