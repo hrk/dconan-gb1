@@ -1,4 +1,7 @@
 /rom/
 /tools/*.gb
+/tools/*.ips
 /tools/__pycache__
 /tools/translation
+/.project
+/.pydevproject
