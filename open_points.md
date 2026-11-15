@@ -61,17 +61,15 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [L25] OPEN  S30 M3/M25-M29 refer to 'ED 18' and to the typed answer; wording assumes the redesign above. S30 reveals Okubo as the culprit in the cipher branch (true ending path).
 
 - [L26] OPEN  S33 M00-M07 (character profile cards): full names don't fit 12 glyphs, so the Nobuhara family and some staff use initials (Genji N., Makoto N., Midori N., T. Fujimoto, K. Horiguchi, M. Shiraishi). Cards dropped the JP leading indent. Tell me if you prefer another scheme (e.g. surname only).
-- [L27] OPEN  S35 M08 (button-guide menu): two-column options shortened to ' A Btn B Btn' / ' Start Sel.' to fit 12 glyphs; the original used two-space column gaps. Check the cursor lands on the right word.
+- [L27] DONE  S35 M08 (button-guide menu): two-column options shortened to ' A Btn B Btn' / ' Start Sel.' to fit 12 glyphs; the original used two-space column gaps. Check the cursor lands on the right word.
 - [L28] OPEN  S32 M18-M19: the 'special rank' joke is cut off mid-sentence by the interruption (as in JP); check the pause/reaction reads naturally.
 - [L29] OPEN  S34 is hint/tutorial text and several lines are compressed; S34 M19 ('no planning') is a faithful rendering of a slightly contradictory JP line.
-- [N4] DONE  All 37 dialogue streams translated: 1544/1565 messages; the other 21 are empty or control-only messages (kept as is). No Japanese glyph codes remain in dialogue.
 
 ## Not yet done
 - [N1] DONE (needs playtest, see M-items)  Menus, config, password screen, attraction names, command window, accusation names, NAME-insert table, result/rank screen -- all in nondialogue.py.
 - [N2] Staff credits (bank 2).
 - [N3] Text baked into graphics (backgrounds, title logo, menu scrolls) -- later MVP.
-- [N4] DONE  Streams 32-36 translated; all 37 dialogue streams complete.
-
+- [N4] DONE  All 37 dialogue streams translated: 1544/1565 messages; the other 21 are empty or control-only messages (kept as is). No Japanese glyph codes remain in dialogue.
 
 ## Menus / non-dialogue text (this session)  -- all patched by nondialogue.py (in-place, same length, no pointers moved except the name table)
 - [M1] OPEN  Title menu: "START" (JP: Game Start, 7 cells), "CODE" (Password, 5 cells), "SETUP" (Config, 5 cells). Password is shortened to CODE everywhere (title menu, password screen "ENTER CODE", results screen) because the JP label is only 5 cells wide. Tell me if you prefer PASS/PW.
@@ -80,7 +78,7 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [M4] OPEN  Attraction / mini-game select (cannot be reached by auto-play; please check each in the real screen): HORROR (Horror House), COASTER (Jet Coaster), MAZE (Giant Maze), "STORY / GAMES" (Story / Mini Game; second option kept at the same column so the cursor lines up), CRANE GAME, SKATING (Skateboard Experience), MIMIC (Mimic Ghost), PUZZLE (Wall-push puzzle), JUGGLING (Shinichi's Juggling). Names were cut to the JP cell widths; if a window has extra room I can lengthen them.
 - [M5] OPEN  Command window: "VIEW MAP  ACCUSE" / "PEOPLE  THINK" (JP: map / culprit deduction / profile / think). PEOPLE = JP "profile"; PROFILE (7) does not fit the 6-cell slot. Seen working in the emulator.
 - [M6] OPEN  Accusation name list (bank 3 @0xD262, 6 glyphs each): Tamura, Owner, Makoto, Midori, Okubo, Taeko, Ken, Mizuho. "Ken" stands for Horiguchi (9 letters do not fit); the JP "-da!" ending is dropped. Please check where this list shows.
-- [M7] OPEN  Results screen (bank 6): TIME / CODE / RANK, and the five ranks "D DET. BOYS", "C KOGORO", "B MEGURE", "A CONAN", "S S. HOLMES" (JP: Junior Detective Boys, Kogoro, Inspector Megure, Great Detective Conan, Sherlock Holmes). Abbreviated to fit; not seen on screen yet. Also check no stray dakuten marks remain over these labels.
+- [M7] FIXED, NEEDS RE-CHECK  Results screen. Reported: stray marks from CODE (PA/DO) and the final ZU of S. HOLMES, and wrapped rank text. Cause: (1) two baked-dakuten tile variants behind CODE (replaced with the plain tile); (2) the rank text is placed through a 3x7 cell grid per rank that contained literal dakuten cells, and the old rows did not suit English. I rewrote all five grids: rank letter on top, then the name. D = DET. / BOYS, C = KOGORO, B = MEGURE, A = CONAN / EDOGAWA, S = HOLMES (the RANK label is already printed separately, so the title words were dropped). Not seen on screen yet: tell me how it looks.
 - [M8] DONE  Baked dakuten / handakuten marks above the old labels (title scrolls, password book page, config box) were separate tile variants; 7 tiles were replaced by their plain versions. Marks over other screens (attractions, results) may remain if those screens use the same trick.
 - [M9] LATER  Japanese baked into graphics, now confirmed visible in: title logo, map room labels (e.g. the "Hall" on the B2F map), possibly attraction signs. These belong to the graphics MVP (N3).
 - [M10] NOTE  Name inserts (`<08>`) now print Tamura / Owner / Makoto / Midori / Okubo / Taeko / Ken / Mizuho. The Owner appears as just "Owner"; tell me if you want "Mr. Nobuhara" style (needs more bytes, would require relocating the table).
