@@ -1,3 +1,5 @@
+"""Stream discovery, pass 1: strict scan for LZSS blocks whose decoded messages parse as dialogue.
+"""
 from lzss import lzss_decode
 import os
 ROM_PATH=os.environ.get('CONAN_ROM','conan.gb')

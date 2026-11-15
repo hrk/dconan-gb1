@@ -1,3 +1,6 @@
+"""Blind A/start/B button-masher on a ROM; saves contact sheets of every distinct screen reached.
+usage: python3 autoplay.py rom.gb out_prefix frames
+"""
 import sys, hashlib
 from pyboy import PyBoy
 from PIL import Image

@@ -1,3 +1,6 @@
+"""Stream discovery, pass 2: scans banks 1-15 for [size][offset table][LZSS] blocks and chains them.
+Used once to find all 37 script streams (the result is the table at 0x1C613). Needs CONAN_ROM.
+"""
 from lzss import lzss_decode
 import json
 import os

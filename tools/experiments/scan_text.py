@@ -1,3 +1,5 @@
+"""Scan the ROM for runs of valid text codes that look like kana: finds non-dialogue strings (menus etc.).
+"""
 from chartab import CH
 R=open('conan.gb','rb').read()[:0x40000]
 valid=set(CH)-{0}

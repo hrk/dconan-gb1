@@ -1,3 +1,6 @@
+"""Screenshot the title menu, password and config screens of a ROM.
+usage: python3 menu_nav.py rom.gb out_prefix
+"""
 import sys
 from pyboy import PyBoy
 rom,pre=sys.argv[1],sys.argv[2]

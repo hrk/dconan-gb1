@@ -1,3 +1,6 @@
+"""Screenshot the first screens after boot (title/menu) of a ROM.
+usage: python3 menu_shots.py rom.gb out_prefix
+"""
 import sys
 from pyboy import PyBoy
 rom=sys.argv[1]; pre=sys.argv[2]

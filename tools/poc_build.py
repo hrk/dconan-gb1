@@ -1,3 +1,6 @@
+"""Proof of concept (v1): replace message 0 of stream 0 by English uppercase text, with a literal-only "LZSS",
+relocated to bank 16. Obsolete; superseded by romtool.py + build_patch.py.
+"""
 import os,sys
 from script_io import *
 ROM=bytearray(rom)

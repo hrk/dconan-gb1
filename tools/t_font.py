@@ -1,3 +1,5 @@
+"""Test build: print a pangram into message 0 of stream 0 to check the English font in game.
+"""
 from romtool import *
 from script_io import *
 from fonttool import *

@@ -1,3 +1,5 @@
+"""Dump the title-menu BG tilemap and VRAM (first step of the dakuten hunt).
+"""
 import sys
 from pyboy import PyBoy
 pb=PyBoy('conan.gb',window='null',sound_emulated=False)

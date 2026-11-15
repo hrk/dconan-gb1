@@ -1,3 +1,5 @@
+"""Print the sprite table (OAM) of the menu/password/config screens (to rule out sprites as the source of marks).
+"""
 import sys
 from pyboy import PyBoy
 rom=sys.argv[1]

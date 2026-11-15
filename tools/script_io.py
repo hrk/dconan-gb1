@@ -1,3 +1,5 @@
+"""Script stream I/O: reads the master stream table (0x1C613), decodes streams, tokenizes messages losslessly
+(line / tag / c12 / raw) and converts between tokens and bytes. Needs CONAN_ROM (default ./conan.gb)."""
 from lzss import lzss_decode
 import os
 ROM_PATH=os.environ.get('CONAN_ROM','conan.gb')

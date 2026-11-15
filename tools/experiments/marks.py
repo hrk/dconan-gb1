@@ -1,3 +1,6 @@
+"""Dump the BG tilemap + VRAM of the password and config screens (used to locate baked dakuten tiles).
+usage: python3 marks.py rom.gb
+"""
 import sys
 from pyboy import PyBoy
 rom=sys.argv[1]

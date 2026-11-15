@@ -1,3 +1,5 @@
+"""Early check: run the Python emulator (sm83.py) to the first dialogue and compare its VRAM with PyBoy.
+"""
 from sm83 import GB
 import collections
 def reach_dialog(rom, log=True):

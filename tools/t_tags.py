@@ -1,3 +1,5 @@
+"""Test build: render portrait tags {T:aa,bb} for many combinations and make a contact sheet (tags.png).
+"""
 from romtool import *
 from script_io import *
 from fonttool import *

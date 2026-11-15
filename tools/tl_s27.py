@@ -1,3 +1,5 @@
+"""Translation source, stream 27. Translation source for one stream: a dict {message index: [lines]} passed to tl_write.write_stream(); run it to regenerate translation/sNN.txt.
+"""
 from tl_write import *
 tr={
 0:["As for the","owner's seat",P,"there were","blade marks","on the rail."],

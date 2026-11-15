@@ -1,3 +1,5 @@
+"""Character table (code -> Japanese glyph) of the game. Derived by comparing decoded text with in-game screenshots.
+"""
 # Character table for Meitantei Conan: Chika Yuuenchi Satsujin Jiken (GB)
 def build():
     t={}

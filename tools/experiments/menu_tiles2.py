@@ -1,3 +1,5 @@
+"""Dump tilemap/VRAM one screen later and report which VRAM tiles do not exist verbatim in the ROM.
+"""
 import sys,pickle
 from pyboy import PyBoy
 pb=PyBoy('conan.gb',window='null',sound_emulated=False)

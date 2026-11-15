@@ -1,3 +1,5 @@
+"""Lint: print translation lines longer than 12 glyphs (counting {xx} as one glyph) for chosen stream files.
+"""
 import sys,re
 from translate_tool import read_file
 from fonttool import CODES
