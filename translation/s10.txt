@@ -12,13 +12,17 @@
 # JP | みがわりに して
 The culprit
 staged these
-murders as a
+murders like
 {PAGE}
-curse, using
-Mizuho, who
-is her size
+results of a
+curse while
+using Mizuho
 {PAGE}
-as a decoy.
+who has a
+similar body
+as a scape-
+{PAGE}
+goat.
 
 --- S10.M001 ---
 # JP | はじめに オーナーの
@@ -39,14 +43,14 @@ fake death.
 --- S10.M002 ---
 # JP | その どうきは・・・
 Her motive
-was...
+was…
 
 --- S10.M003 ---
 # JP | もう いいわよ
 # JP | めいたんてい さん
 # JP | ・・・
 Enough, Mr.
-Detective...
+Detective…
 
 --- S10.M004 ---
 # JP | あの オーナーはね
@@ -56,13 +60,13 @@ Detective...
 # JP | ごういんに おみあいを
 # JP | すすめたり して
 # JP | ・・・
-That owner
+The owner
 wanted him
 away from me
 {PAGE}
-He pushed
+arranging
 blind dates
-on him...
+for him…
 
 --- S10.M005 ---
 # JP | {T:0B,00}
@@ -76,13 +80,13 @@ on him...
 # JP | いうんですもの・・・
 {T:0B,00}
 And Mizuho…
-Sweet girl,
-but...
+A good girl,
+but… she'd
 {PAGE}
 {T:0B,03}
-She'd only
-trash him in
-front of me
+always bad-
+mouth him in
+front of me.
 
 --- S10.M006 ---
 # JP | フフ・・・ へんよね
@@ -92,13 +96,12 @@ front of me
 # JP | それも これも
 # JP | みんな かれが
 # JP | わるいのよ
-Heh heh...
-Odd to kill
-for this?
+Heh… Killing
+someone for
+this reason…
 {PAGE}
 But it's all
-his fault,
-really.
+his fault.
 
 --- S10.M007 ---
 # JP | わたしが こんなに
@@ -109,28 +112,28 @@ really.
 # JP | くれないんですもの
 # JP | ・・・
 I loved him
-this much,
-and yet...
+so much, and
+yet…
 {PAGE}
 he wouldn't
 even look at
-me...
+me…
 
 --- S10.M008 ---
 # JP | でも これで
 # JP | やっと いっしょに
 # JP | なれるのよ・・・
 But now, at
-last we're
-together...
+last, we can
+be together…
 
 --- S10.M009 ---
 # JP | いけない！
 # JP | かのじょは しぬ
 # JP | つもりだ！
-No! She
-means to
-die!
+No! She's
+gonna kill
+herself!
 
 --- S10.M010 ---
 # JP | やめろ！！
@@ -140,9 +143,9 @@ Stop!!
 # JP | どうして・・・
 # JP | どうして じゃまを
 # JP | するの！？
-Why...
-Why do you
-stop me!?
+Why… Why did
+you stop
+me!?
 
 --- S10.M012 ---
 # JP | たえこさん
@@ -155,13 +158,13 @@ Taeko,
 please hear
 me out.
 {PAGE}
-Okubo never
-hated you,
-not at all.
+Okubo didn't
+dislike you
+at all.
 
 --- S10.M013 ---
 # JP | うそ・・・！
-Lies...!
+Lies…!
 
 --- S10.M014 ---
 # JP | ほんとうです
@@ -172,12 +175,12 @@ Lies...!
 # JP | うつ・・・
 # JP | そう いったんです
 It's true.
-When Okubo
-saw the head
+After he saw
+your head-
 {PAGE}
-'I'll avenge
-Taeko...'
-he said.
+less body,
+he said he'd
+avenge you.
 
 --- S10.M015 ---
 # JP | おおくぼさんも あなたと
@@ -185,7 +188,7 @@ he said.
 # JP | いたんですよ・・・
 Okubo felt
 just as you
-did...
+did…
 
 --- S10.M016 ---
 # JP | そ・・・ そんな・・・
@@ -194,13 +197,13 @@ did...
 # JP | わ・・・ わたしったら
 # JP | かれを・・・ う・・・
 # JP | うう・・・・・・・・<00>
-N-no...
+N-no… That…
 That can't
-be...
+be…
 {PAGE}
-And I...
-to him...
-Uuuu.......<00>
+A… and I…
+to him…
+Uuuu…………………<00>
 
 --- S10.M017 ---
 # JP | ほんとう です
