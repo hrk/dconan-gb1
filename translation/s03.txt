@@ -49,7 +49,7 @@ Hit, killed,
 and beheaded
 that fast?
 {PAGE}
-...Can't be
+…Can't be
 done in that
 little time.
 
@@ -103,7 +103,7 @@ Then dumped
 the body out
 as a curse.
 {PAGE}
-But... why
+But… why
 do that?
 
 --- S03.M008 ---
@@ -155,7 +155,7 @@ as a curse.
 --- S03.M011 ---
 # JP | だけど・・・
 # JP | なぜ そんなことを？
-But... why
+But… why
 do that?
 
 --- S03.M012 ---
@@ -194,7 +194,7 @@ bodies yet.
 # JP |  どこかに したいが？
 # JP |  だれか いきている？<0A>
 # JP | {R:00}
-Then...
+Then…
  A body?
  A survivor?<0A>
 {R:00}
@@ -262,7 +262,7 @@ Then is it
 the one with
 no body?
 {PAGE}
-...Something
+…Something
 bothers me.
 What is it?
 
@@ -274,7 +274,7 @@ What is it?
 # JP | はじめに オーナーの
 # JP | くびがあった ところに
 # JP | さっき のっていたのは？
-Wait...
+Wait…
 Where it was
 then and now
 {PAGE}
@@ -288,7 +288,7 @@ head was in?
 # JP | だけど どうきは？
 I see! Maybe
 the culprit
-is... Why?
+is… Why?
 
 --- S03.M022 ---
 # JP | {R:02}
@@ -317,11 +317,11 @@ the same way
 # JP |  おおくぼは とくべつ？
 # JP |  みつかると こまる？<0A>
 # JP | {R:00}
-...But why
+…But why
 is Okubo's
 head gone?
 {PAGE}
-..Why...?
+..Why…?
  Is special
  Hiding it<0A>
 {R:00}
@@ -346,7 +346,7 @@ the culprit?
 {R:05}
 I see! The
 culprit and
-Okubo...
+Okubo…
 
 --- S03.M025 ---
 # JP | それじゃ もしかして
@@ -358,11 +358,11 @@ Okubo...
 # JP | かくれて いるのは・・・
 Then maybe
 the culprit
-will die...?
+will die…?
 {PAGE}
 Hurry!
 The culprit
-is hiding...
+is hiding…
 
 --- S03.M026 ---
 # JP | くびの はこが

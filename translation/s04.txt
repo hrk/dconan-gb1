@@ -33,9 +33,9 @@ my forte!
 # JP | あーん
 # JP | また とれなかった
 # JP | ・・・
-Awww...
+Awww…
 Lost again
-...
+…
 
 --- S04.M005 ---
 # JP | でもね このゲーム
@@ -64,7 +64,7 @@ games. Phew!
 --- S04.M007 ---
 # JP | フム・・・
 # JP | なるほど
-Hmm...
+Hmm…
 I see.
 
 --- S04.M008 ---
@@ -94,9 +94,9 @@ later, but…
 # JP | パパ・・・
 # JP | だいじょうぶ かしら
 # JP | ・・・
-Daddy...
+Daddy…
 Is he okay?
-...
+…
 
 --- S04.M011 ---
 # JP | だいじょうぶだよ みどり
@@ -114,7 +114,7 @@ will turn up
 # JP | いなくなって くれれば
 # JP | オレは たすかるけどな
 Where'd the
-owner go...?
+owner go…?
 {PAGE}
 Well, if he
 stayed gone,
@@ -139,7 +139,7 @@ said that!
 --- S04.M014 ---
 # JP | ・・・ここは
 # JP | かんけい なさそうだ
-...Nothing
+…Nothing
 of note here
 
 --- S04.M015 ---
@@ -185,19 +185,19 @@ What is it!?
 # JP | くびが ない・・・
 The owner's
 head is
-gone...
+gone…
 
 --- S04.M020 ---
 # JP | とうさん・・・
 # JP | だれが こんなことを
 # JP | ・・・
-Daddy...
+Daddy…
 Who would do
-this...?
+this…?
 
 --- S04.M021 ---
 # JP | の のろいだ・・・
-A c-curse...
+A c-curse…
 
 --- S04.M022 ---
 # JP | え！？
@@ -233,7 +233,7 @@ Nobuhara.
 # JP | もうりさん！
 # JP | じつは・・・
 Mr. Mouri!
-Actually...
+Actually…
 
 --- S04.M026 ---
 # JP | なに！？
@@ -249,9 +249,9 @@ Two women
 are gone!?
 {PAGE}
 {T:02,00}
-Hmm...
+Hmm…
 I hope not,
-but...
+but…
 
 --- S04.M027 ---
 # JP | なんだよ その
@@ -265,7 +265,7 @@ hope not'?
 # JP | あるいは・・・
 Either they
 were killed,
-or maybe...
+or maybe…
 
 --- S04.M029 ---
 # JP | まさか たえこさんや
@@ -321,7 +321,7 @@ owner?
 {PAGE}
 {R:0F}
 {R:02}
-...I need to
+…I need to
 calm down
 and think.
 
@@ -341,46 +341,46 @@ on!?
 --- S04.M035 ---
 # JP | ・・・ここは
 # JP | かんけい なさそうだ
-...Nothing
+…Nothing
 of note here
 
 --- S04.M036 ---
 # JP | と とうさん・・・
 # JP | ・・・！！
-F-Father...
-...!!
+F-Father…
+…!!
 
 --- S04.M037 ---
 # JP | パ・・・
 # JP | パパが・・・
-Da...
-Daddy's...
+Da…
+Daddy's…
 
 --- S04.M038 ---
 # JP | なんて こった・・・
-How awful...
+How awful…
 
 --- S04.M039 ---
 # JP | ・・・オーナー
-...Owner
+…Owner
 
 --- S04.M040 ---
 # JP | だ・・・
 # JP | だんなさま・・・
-M-Master...
+M-Master…
 
 --- S04.M041 ---
 # JP | まったく・・・
 # JP | せわの やける
 # JP | おんなども だぜ
-Honestly...
+Honestly…
 Women are
 such a pain!
 
 --- S04.M042 ---
 # JP | みずほ・・・
 # JP | どこに いったんだ？
-Mizuho...
+Mizuho…
 Where did
 you go?
 
@@ -390,7 +390,7 @@ you go?
 # JP | よく できとるな・・・
 Still, these
 dolls are
-well made...
+well made…
 
 --- S04.M044 ---
 # JP | ・・・・・・・・・・
@@ -398,7 +398,7 @@ well made...
 
 --- S04.M045 ---
 # JP | ・・・とうさん・・・
-...Father...
+…Father…
 
 --- S04.M046 ---
 # JP | ・・・やっぱり
@@ -407,9 +407,9 @@ well made...
 # JP | おまけに かいがいから
 # JP | ゆにゅうした あの
 # JP | ゾンビの にんぎょう
-...It's the
+…It's the
 graveyard
-curse...
+curse…
 {PAGE}
 Worse, that
 zombie doll
@@ -423,13 +423,13 @@ from abroad
 # JP | わたしが あれほど
 # JP | はんたい したのに
 # JP | ・・・・・・・・・・
-...That box,
-old well...
+…That box,
+old well…
 guillotine
 {PAGE}
 I argued so
 hard against
-it, yet...
+it, yet…
 
 --- S04.M048 ---
 # JP | ん？
@@ -459,7 +459,7 @@ kind of odd
 {R:0A}
 Ah! This is
 a real
-corpse...!?
+corpse…!?
 {PAGE}
 T-terrible!
 Somebody!
@@ -469,7 +469,7 @@ Come quick!!
 # JP | これは・・・
 # JP | いなくなった じょせいの
 # JP | うちの ひとりか？
-This is...
+This is…
 one of the
 missing two?
 
@@ -477,7 +477,7 @@ missing two?
 # JP | た たえこ・・・！？
 # JP | この ようふくは
 # JP | たえこの ものだ！！
-T-Taeko...!?
+T-Taeko…!?
 That outfit
 is Taeko's!!
 
@@ -485,7 +485,7 @@ is Taeko's!!
 # JP | なんだって！？
 # JP | じゃあ・・・
 What!?
-Then...
+Then…
 
 --- S04.M052 ---
 # JP | たえこさんが ころされた
@@ -493,7 +493,7 @@ Then...
 # JP | みずほも・・・！！
 If Taeko was
 killed, then
-Mizuho...!!
+Mizuho…!!
 
 --- S04.M053 ---
 # JP | いかん！！

@@ -6,13 +6,13 @@
 # JP | オーナーは
 # JP | しんでいる・・・
 The owner
-is dead...
+is dead…
 
 --- S14.M001 ---
 # JP | フム・・・
 # JP | ネクタイが みだれるほど
 # JP | ひっしだった わけですな
-Hmm... So he
+Hmm… So he
 fought hard,
 tie askew.
 
@@ -26,7 +26,7 @@ tie askew.
 # JP | あわてて さがしました
 I-I'd been
 scolded by
-the owner...
+the owner…
 {PAGE}
 Then he left
 and I rushed
@@ -38,7 +38,7 @@ to search.
 # JP | しまいました・・・
 As a result
 I'm utterly
-exhausted...
+exhausted…
 
 --- S14.M004 ---
 # JP | コナンくんも みんなも
@@ -64,13 +64,13 @@ case. OK?
 # JP | まさか とうさんが
 # JP | ころされて しまう
 # JP | なんて・・・
-...Ran said
+…Ran said
 it's best to
 stay here.
 {PAGE}
 Who'd think
 Father would
-be killed...
+be killed…
 
 --- S14.M006 ---
 # JP | ボクも みどりも
@@ -82,7 +82,7 @@ what to do.
 
 --- S14.M007 ---
 # JP | ・・・パパ・・・
-...Daddy...
+…Daddy…
 
 --- S14.M008 ---
 # JP | どこの だれが
@@ -116,13 +116,13 @@ think so.
 # JP | たしかに オーナーは
 # JP | いろんな やつに
 # JP | うらまれて いたが・・・
-...Who
+…Who
 killed the
 owner?
 {PAGE}
 Sure, he was
 resented by
-many, but...
+many, but…
 
 --- S14.M011 ---
 # JP | ころされる ほどの
@@ -130,7 +130,7 @@ many, but...
 # JP | おもうがな・・・
 Hardly worth
 killing him,
-I'd say...
+I'd say…
 
 --- S14.M012 ---
 # JP | ケンちゃん どうしよう
@@ -148,9 +148,9 @@ be suspected
 {PAGE}
 {R:0F}
 {R:03}
-...Long ago
+…Long ago
 we clashed
-over land...
+over land…
 
 --- S14.M013 ---
 # JP | なに いってる
@@ -177,7 +177,7 @@ Don't worry.
 
 --- S14.M015 ---
 # JP | ケンちゃん・・・
-Ken...
+Ken…
 
 --- S14.M016 ---
 # JP | まさか オーナーが
@@ -189,7 +189,7 @@ Ken...
 # JP | しかけは わからずじまい
 The owner
 killed? How
-shocking...
+shocking…
 {PAGE}
 Too bad, he
 never solved
@@ -205,7 +205,7 @@ the maze.
 # JP | だと おもうわよ
 I kind of
 feel sorry
-for him...
+for him…
 {PAGE}
 But in his
 case, it's
@@ -216,7 +216,7 @@ just karma.
 # JP | かわりなしか・・・
 No change at
 the scene,
-I see...
+I see…
 
 --- S14.M019 ---
 # JP | あれ？ あの
@@ -260,9 +260,9 @@ body? Gross!
 # JP | しかたない・・・
 # JP | おっちゃんを
 # JP | よんで くるか・・・
-Fine...
+Fine…
 Let's go get
-Uncle...
+Uncle…
 
 --- S14.M025 ---
 # JP | いやぁ
@@ -302,7 +302,7 @@ Mr. Mouri?
 # JP | どんな じけんでも
 Leave it to
 me! With me,
-any case...
+any case…
 
 --- S14.M029 ---
 # JP | パーッと かいけつ
@@ -324,11 +324,11 @@ Mr. Mouri!
 # JP | {R:0C}
 # JP | オーナーの そばの
 # JP | たからばこが・・・
-...Say,
-Uncle...
+…Say,
+Uncle…
 {R:0C}
 The chest by
-the owner...
+the owner…
 
 --- S14.M032 ---
 # JP | うるせーぞ コナン
@@ -348,7 +348,7 @@ me!
 
 --- S14.M034 ---
 # JP | だめだ こりゃ・・・
-Hopeless...
+Hopeless…
 
 --- S14.M035 ---
 # JP | はなしを きいても
@@ -390,7 +390,7 @@ ourselves!
 # JP | いくか！
 If Uncle's
 no help,
-no choice...
+no choice…
 {PAGE}
 Okay!
 We'll go it
@@ -432,7 +432,7 @@ Mr. Mouri!
 # JP | まだ はんにんが
 # JP | つかまって ないから
 # JP | あぶないんだよ
-My, my...
+My, my…
 What's up,
 little ones?
 {PAGE}
@@ -444,7 +444,7 @@ so be wary.
 # JP | うん・・・
 # JP | ところで おじさんは
 # JP | なに してるの？
-Yeah... So,
+Yeah… So,
 what are you
 doing, sir?
 
@@ -457,10 +457,10 @@ doing, sir?
 # JP | なくしたのかな・・・
 Just a bit
 looking for
-something...
+something…
 {PAGE}
 Where did I
-lose it...?
+lose it…?
 
 --- S14.M048 ---
 # JP | キミたち どうして
@@ -494,7 +494,7 @@ or the lady.
 # JP | ないぞ
 What are you
 doing, you
-kids...?
+kids…?
 {PAGE}
 Don't wander
 around here,

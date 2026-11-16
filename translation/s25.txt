@@ -10,9 +10,9 @@
 # JP | なぞなぞ みたいな
 # JP | ものだと
 # JP | おもったんだけどね
-...Tamura
+…Tamura
 told me this
-once...
+once…
 {PAGE}
 I thought it
 was a riddle
@@ -35,7 +35,7 @@ other line.'
 # JP | みよ・・・？ ポスター
 # JP | なんて あったかしら？
 Oh? It's all
-numbers...
+numbers…
 Related?
 {PAGE}
 And 'See the
@@ -49,26 +49,26 @@ there one?
 # JP | すうじが いっぱい
 # JP | かいてある・・・
 # JP | なんなんだろうな・・・
-...Hm? You
+…Hm? You
 picked up
 a note?
 {PAGE}
 It's full of
-numbers...
+numbers…
 What is it?
 
 --- S25.M004 ---
 # JP | わるい・・・
 # JP | オレ こういうの
 # JP | ニガテ なんだ・・・
-Sorry... I'm
+Sorry… I'm
 bad at this.
 
 --- S25.M005 ---
 # JP | あら どうしたの？
 # JP | ・・・え？ メモ？
 What's up?
-...Huh?
+…Huh?
 A note?
 
 --- S25.M006 ---
@@ -98,7 +98,7 @@ picked up a
 note?
 {PAGE}
 Might be a
-code? Hmm...
+code? Hmm…
 Say, Conan
 
 --- S25.M009 ---
@@ -114,14 +114,14 @@ Let me try!
 --- S25.M010 ---
 # JP | ありがと
 # JP | ・・・どれ どれ？
-Thanks...
-Let's see...
+Thanks…
+Let's see…
 
 --- S25.M011 ---
 # JP | や やっぱり やめとくわ
 # JP | ・・・ホラ なんか
 # JP | イタズラがきっぽいしー
-Forget it...
+Forget it…
 Looks like
 a prank.
 
@@ -131,7 +131,7 @@ a prank.
 # JP |  いいのに・・・）
 (Just admit
  you can't
- do it...)
+ do it…)
 
 --- S25.M013 ---
 # JP | なんでよー！？
@@ -188,7 +188,7 @@ cheapskate!
 # JP | うーん うーん・・・
 # JP | コナンくん
 # JP | はなし かけないで・・・
-Hmm... hmm
+Hmm… hmm
 Conan, don't
 talk to me
 
@@ -225,7 +225,7 @@ Leave it!
 # JP | ・・・でも はなし
 # JP | かけないで くださいよ
 # JP | きが ちるから・・・
-...But no
+…But no
 talking, it
 breaks focus
 
@@ -269,7 +269,7 @@ Me too!
 --- S25.M025 ---
 # JP | チッ うつすのか・・・
 # JP | めんどーだが まあいいや
-Tch... copy?
+Tch… copy?
 Annoying but
 fine.
 
@@ -286,13 +286,13 @@ to ME!?
 # JP | ヒント くれよ・・・
 Hey Conan,
 gimme a hint
-...
+…
 
 --- S25.M028 ---
 # JP | ・・・え？ あんごうの
 # JP | メモ？ ・・・わたし
 # JP | そういうの ニガテだわ
-...Huh? A
+…Huh? A
 code memo?
 Not my thing
 
@@ -317,7 +317,7 @@ Ask him?
 # JP | {R:00}
 Oh? You got
 a code memo?
-Wow...
+Wow…
 {PAGE}
 {R:0F}
 {R:02}
@@ -336,8 +336,8 @@ May I see?
 # JP | 2つずつの すうじの
 # JP | くみあわせで 1つの
 # JP | もじに なるんだよ
-Let's see...
-...Ah, this
+Let's see…
+…Ah, this
 type works
 {PAGE}
 {R:0F}
@@ -356,9 +356,9 @@ character.
 # JP | 2ぎょうの もじれつから
 # JP | ぶんが なりたって
 # JP | いるんじゃ ないかな
-1726 2228...
+1726 2228…
 It's like
-that, so...
+that, so…
 {PAGE}
 {R:0F}
 {R:02}
@@ -386,15 +386,15 @@ pick letters
 # JP | ・・・でも
 # JP | ポスター なんて
 # JP | どこに あったかな・・・
-...But where
+…But where
 was a poster
-around...?
+around…?
 
 --- S25.M035 ---
 # JP | ざんねん だな・・・
 # JP | ボクは そういうの
 # JP | とくい なんだけど・・・
-Too bad...
+Too bad…
 I'm good at
 these things
 
@@ -404,7 +404,7 @@ these things
 # JP | ・・・か
 'Our
 Wonderland!'
-...huh
+…huh
 
 --- S25.M037 ---
 # JP | おおきなゆめは
@@ -412,7 +412,7 @@ Wonderland!'
 # JP | ・・・か
 'Big dreams
 are here!'
-...huh
+…huh
 
 --- S25.M038 ---
 # JP | え！？ こ この
@@ -420,7 +420,7 @@ are here!'
 # JP | ・・・
 Huh!? These
 two lines
-are...
+are…
 
 --- S25.M039 ---
 # JP | この すうじの
@@ -428,7 +428,7 @@ are...
 # JP | あわせて みると・・・
 Compare this
 number code
-with them...
+with them…
 
 --- S25.M040 ---
 # JP | そ そうか！！

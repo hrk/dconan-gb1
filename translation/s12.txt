@@ -36,7 +36,7 @@ Seriously!?
 # JP | みんな！
 # JP | とにかく かべを
 # JP | しらべるぞ！
-...I see.
+…I see.
 'Prove your
 worth,' eh?
 {PAGE}
@@ -63,7 +63,7 @@ walls first!
 {T:00,00}
 {C:00}
 Huh? A note
-is posted...
+is posted…
 {PAGE}
 Restore the
 path, then
@@ -117,7 +117,7 @@ confused!
 # JP | {R:00}
 {T:05,00}
 {C:00}
-'To me'...
+'To me'…
 means the
 treasure?
 {PAGE}
@@ -157,7 +157,7 @@ then fix it!
 # JP | {R:00}
 {T:00,00}
 {C:00}
-...?
+…?
 Something is
 written here
 {PAGE}
@@ -178,7 +178,7 @@ solved it!
 --- S12.M012 ---
 # JP | ・・・で
 # JP | なにが おこるのかな？
-...So what
+…So what
 happens now?
 
 --- S12.M013 ---
@@ -195,7 +195,7 @@ to the deep?
 # JP | ひらいたって ことか
 So a door to
 the deep has
-opened...
+opened…
 
 --- S12.M015 ---
 # JP | よし！

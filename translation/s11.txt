@@ -17,7 +17,7 @@ Crane game!
 # JP |  よまない
 # JP |  よむ<0A>
 # JP | {R:00}
-Controls...?
+Controls…?
  Skip
  Read<0A>
 {R:00}
@@ -67,7 +67,7 @@ return.
 {PAGE}
 Work it well
 to win the
-prize...huh?
+prize…huh?
 
 --- S11.M005 ---
 # JP | それじゃ やってみるか
@@ -77,7 +77,7 @@ Let's try it
 # JP | {R:02}
 # JP | おーし つぎは・・・<00>
 {R:02}
-OK, next...<00>
+OK, next…<00>
 
 --- S11.M007 ---
 # JP | {R:02}
@@ -142,7 +142,7 @@ I did it!<04>
 {R:0B}
 {R:04}
 {R:04}
-Tch...
+Tch…
 Failed that.
 
 --- S11.M010 ---
@@ -158,12 +158,12 @@ Failed that.
 # JP | {T:00,00}
 # JP | {R:00}
 {T:00,01}
-Th-this...!!
+Th-this…!!
 Nile's Tear,
 priceless!?
 {PAGE}
 {T:00,02}
-...As if!
+…As if!
 Not here.
 {PAGE}
 {T:00,00}
@@ -190,7 +190,7 @@ Result:
 {R:09}
 {R:02}
 {R:07}
-0 points...
+0 points…
 
 --- S11.M013 ---
 # JP | {T:00,02}
@@ -212,7 +212,7 @@ Perfect!!<03>
 # JP | って とこかな？<03>
 # JP | {R:00}
 {T:00,00}
-Not bad...
+Not bad…
 I guess?<03>
 {R:00}
 
@@ -242,7 +242,7 @@ Got it?
 --- S11.M017 ---
 # JP | ふう・・・ しかたねーな
 # JP | おしえて やるよ
-Phew...
+Phew…
 Fine, I'll
 teach you.
 
@@ -250,7 +250,7 @@ teach you.
 # JP | {R:02}
 # JP | よーし つぎは・・・
 {R:02}
-OK, next...
+OK, next…
 
 --- S11.M019 ---
 # JP | {R:0F}
@@ -261,7 +261,7 @@ OK, next...
 {R:0F}
 {R:14}
 Over here!
-...Try it.<03>
+…Try it.<03>
 {R:00}
 
 --- S11.M020 ---
@@ -282,7 +282,7 @@ mirror, OK?<03>
 # JP | {R:02}
 # JP | よーし さいごは・・・
 {R:02}
-OK, last...
+OK, last…
 
 --- S11.M022 ---
 # JP | {R:02}
@@ -329,7 +329,7 @@ Sis Ran!?
 Where from!?
 {PAGE}
 {T:01,02}
-Heh heh...
+Heh heh…
 {R:0D}
 
 --- S11.M025 ---
@@ -344,12 +344,12 @@ Heh heh...
 # JP | {T:00,00}
 # JP | {R:00}
 {T:00,00}
-...What are
+…What are
 you doing
 with that?
 {PAGE}
 {T:01,02}
-Heh heh...
+Heh heh…
 Se-cret!
 {PAGE}
 {T:00,00}
@@ -374,7 +374,7 @@ Skateboard!
 # JP |  よまない
 # JP |  よむ<0A>
 # JP | {R:00}
-Controls...?
+Controls…?
  Skip
  Read<0A>
 {R:00}
@@ -404,7 +404,7 @@ the poles
 # JP | {R:00}
 Now you can
 try it too!
-...OK, go!
+…OK, go!
 {PAGE}
 {R:13}
 {R:00}
@@ -448,11 +448,11 @@ Game over.
 # JP | {R:00}
 {T:11,00}
 {C:00}
-Finally...!
+Finally…!
 Always stuck
-as Conan...
+as Conan…
 {PAGE}
-Now then...
+Now then…
  Let's go!
  Controls?<0A>
 {R:00}
@@ -465,7 +465,7 @@ Now then...
 # JP | Aボタンで ボールを
 # JP | はじいて リフティングだ
 # JP | どのくらい つづくかな
-Um... D-pad
+Um… D-pad
 turns and
 moves me,
 {PAGE}
@@ -508,9 +508,9 @@ A to start!
 # JP | {PAGE}
 # JP | {R:13}
 # JP | {R:00}
-Hmm...
+Hmm…
 Total slump,
-I'd say...
+I'd say…
 {PAGE}
 {R:13}
 {R:00}
@@ -522,7 +522,7 @@ I'd say...
 # JP | {PAGE}
 # JP | {R:13}
 # JP | {R:00}
-W-well...
+W-well…
 this stuff
 happens.
 {PAGE}

@@ -71,7 +71,7 @@ Seems gentle<00>
 # JP | リアルで
 # JP | きみが わるいな・・・
 A zombie in
-a grave...
+a grave…
 So real. Eek
 
 --- S33.M009 ---
@@ -86,29 +86,29 @@ kind of cute
 # JP | ・・・！？
 # JP | い・・・ いま
 # JP | うごいた ような・・・
-...!? It
+…!? It
 just moved?
 
 --- S33.M011 ---
 # JP | は・・・ はは・・・
 # JP | き・・・
 # JP | きの せい だよな・・・
-Ha... ha...
+Ha… ha…
 It's just
-my mind...
+my mind…
 
 --- S33.M012 ---
 # JP | ほんものの したい
 # JP | みたいだ・・・
 # JP | リアル だよな・・・
 Looks like a
-real body...
-Too real...
+real body…
+Too real…
 
 --- S33.M013 ---
 # JP | ・・・なにか
 # JP | でて くるかな・・・
-...Will
+…Will
 something
 come out?
 
@@ -118,14 +118,14 @@ come out?
 # JP | よんで みたりして・・・
 Hey!
 Maybe I'll
-call out...
+call out…
 
 --- S33.M015 ---
 # JP | ・・・やっぱり
 # JP | なにも でないか・・・
-...Guess
+…Guess
 nothing
-comes out...
+comes out…
 
 --- S33.M016 ---
 # JP | なんだよー
@@ -155,30 +155,30 @@ no reason.
 # JP | イヤ だろうな・・・
 If monsters
 like these
-were real...
+were real…
 
 --- S33.M020 ---
 # JP | きれいな おんなの
 # JP | ひとの え だ・・・
 A picture of
 a beautiful
-woman...
+woman…
 
 --- S33.M021 ---
 # JP | ・・・！？
 # JP | い・・・ いま え が
 # JP | わらったような・・・
-...!? The
+…!? The
 picture just
-smiled...
+smiled…
 
 --- S33.M022 ---
 # JP | は・・・ はは・・・
 # JP | き・・・
 # JP | きの せい だよな・・・
-Ha... ha...
+Ha… ha…
 It's just
-my mind...
+my mind…
 
 --- S33.M023 ---
 # JP | ということは オレたちが
@@ -196,7 +196,7 @@ What was it?
 
 --- S33.M024 ---
 # JP | ということは・・・
-Meaning...
+Meaning…
 
 --- S33.M025 ---
 # JP | ・・・でも なんで
@@ -208,7 +208,7 @@ But why is
 just Okubo's
 head gone?
 {PAGE}
-Why...?
+Why…?
 
 --- S33.M026 ---
 # JP | ・・・だけど こんな
@@ -220,7 +220,7 @@ Who could
 have rigged
 this early?
 {PAGE}
-Who...?
+Who…?
 
 --- S33.M027 ---
 # JP | どういう ことだ？
@@ -230,11 +230,11 @@ that mean?
 --- S33.M028 ---
 # JP | ！？ もしかして・・・
 !? Could it
-be...?
+be…?
 
 --- S33.M029 ---
 # JP | なんで だろう？
-I wonder...
+I wonder…
 
 --- S33.M030 ---
 # JP | いったい たえこさんが
@@ -246,7 +246,7 @@ was Taeko
 killed?
 {PAGE}
 What was the
-reason...?
+reason…?
 
 --- S33.M031 ---
 # JP | ・・・！？ まてよ
@@ -254,11 +254,11 @@ reason...?
 # JP | くわしいって ことは
 # JP | {PAGE}
 # JP | つまり・・・
-...!? Wait.
+…!? Wait.
 The owner
 knew it well
 {PAGE}
-meaning...
+meaning…
 
 --- S33.M032 ---
 # JP | たえこは ふだんから
@@ -288,7 +288,7 @@ today.
 {R:03}
 She looked
 all stressed
-out...
+out…
 {PAGE}
 Tch! I worry
 for once and
@@ -304,7 +304,7 @@ I get this!
 # JP | あったが・・・
 Taeko never
 showed her
-feelings...
+feelings…
 {PAGE}
 Though she
 was a bit

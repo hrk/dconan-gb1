@@ -26,7 +26,7 @@ Now explain,
 --- S08.M003 ---
 # JP | う・・・ うあ・・・
 # JP | うわあああああっ！！
-U-ugh...
+U-ugh…
 Waaaaah!!
 
 --- S08.M004 ---
@@ -41,7 +41,7 @@ W-what!?
 # JP | そのうち けいびいんが
 # JP | みっしつに きづいて
 # JP | けいさつを よんでくれた
-...We then
+…We then
 pinned down
 wild Tamura.
 {PAGE}
@@ -65,7 +65,7 @@ Tamura, but
 # JP | めいきゅういりと なった<00>
 No answers
 were found:
-cold case...<00>
+cold case…<00>
 
 --- S08.M008 ---
 # JP | みそこないましたよ
@@ -79,7 +79,7 @@ you, Mouri…
 # JP | ひどいわ！！
 A famous
 detective?
-All lies...
+All lies…
 {PAGE}
 How awful!!
 
@@ -90,7 +90,7 @@ How awful!!
 # JP | {PAGE}
 # JP | きょう はじめて
 # JP | ここに きたんだ
-Honestly...
+Honestly…
 These kids
 like you two
 {PAGE}
@@ -126,7 +126,7 @@ they do it?
  off!)
 {PAGE}
 {T:00,03}
-...Kidding!
+…Kidding!
 I don't know
 yet, really.
 
@@ -134,14 +134,14 @@ yet, really.
 # JP | ・・・そうか
 # JP | なら もう つまらん
 # JP | じょうだんは よすんだな
-...I see.
+…I see.
 Then no more
 dumb jokes.
 
 --- S08.M014 ---
 # JP | （ホッ・・・
 # JP |  うまく ごまかせたな）
-(Phew...
+(Phew…
  Fooled them
  nicely)
 
@@ -216,7 +216,7 @@ on the case,
 {PAGE}
 but learned
 nothing. It
-went cold...<00>
+went cold…<00>
 
 --- S08.M021 ---
 # JP | さあ かんねんして・・・
@@ -227,18 +227,18 @@ went cold...<00>
 # JP | さがして こないと
 # JP | ・・・
 Now, confess
-...Huh!?
-Gone...
+…Huh!?
+Gone…
 {PAGE}
-Damn...
+Damn…
 I'll have to
-find them...
+find them…
 
 --- S08.M022 ---
 # JP | ふう・・・
 # JP | ・・・しっかり しろよ
 # JP | めいたんてい
-Phew...
+Phew…
 Get a grip,
 Detective.
 
@@ -246,7 +246,7 @@ Detective.
 # JP | あなたです・・・
 # JP | って オーナーは
 # JP | もう しんでるぞ
-It's you...
+It's you…
 The owner is
 dead!
 
@@ -257,7 +257,7 @@ dead!
 --- S08.M025 ---
 # JP | ・・・ブツ ブツ ブツ
 # JP | ・・・・・・・・・・
-...Mutter...
+…Mutter…
 …………………………
 
 --- S08.M026 ---
@@ -285,12 +285,12 @@ confess!
 # JP | ！
 # JP | ・・・っっ！
 !
-...Nnh!
+…Nnh!
 
 --- S08.M029 ---
 # JP | ・・・？
 # JP | ようすが へんだな
-...?
+…?
 Seems odd.
 
 --- S08.M030 ---
@@ -324,7 +324,7 @@ No way!!
 # JP | もっとも あやしいのは
 # JP | その くるまいすの
 # JP | なかだ
-...You and
+…You and
 {R:0E}
  made
 this plan.
@@ -341,9 +341,9 @@ wheelchair.
 # JP | （ぶんかいした それを
 # JP |  くむには じかんが
 # JP |  かかりすぎる・・・）
-(...Wait. If
+(…Wait. If
  it was put
- there...)
+ there…)
 {PAGE}
 (Assembling
  it takes
@@ -370,14 +370,14 @@ I said!
 # JP | おっちゃん・・・<00>
 Later the
 police saved
-us, but...
+us, but…
 {PAGE}
 Uncle lost
 face for
-a while...
+a while…
 {PAGE}
-...Sorry,
-Uncle...<00>
+…Sorry,
+Uncle…<00>
 
 --- S08.M038 ---
 # JP | かくれても むだです
@@ -455,7 +455,7 @@ Come on out,
 # JP | ホラーハウスで
 We searched
 desperately
-for Taeko...
+for Taeko…
 {PAGE}
 Soon after,
 Horiguchi,
@@ -471,7 +471,7 @@ found stairs
 going below.
 {PAGE}
 What we saw
-there was...
+there was…
 
 --- S08.M049 ---
 # JP | だんとうだいの そばで
@@ -499,7 +499,7 @@ dead there.
 # JP | けっきょく わからず
 Why did she
 kill three
-people...?
+people…?
 {PAGE}
 What reason
 she had was
@@ -535,4 +535,4 @@ The vanished
 guillotine…
 {R:0F}
 {R:02}
-...?
+…?

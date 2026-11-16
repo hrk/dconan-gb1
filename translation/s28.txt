@@ -43,7 +43,7 @@ came today!
 # JP | ・・・ったく
 # JP | もうすこし マシな
 # JP | すいり できねーのか？
-...Honestly,
+…Honestly,
 can't you do
 better?
 
@@ -51,9 +51,9 @@ better?
 # JP | ・・・めいたんていも
 # JP | たいした こと
 # JP | ないんだな
-...Not much
+…Not much
 of a great
-detective...
+detective…
 
 --- S28.M007 ---
 # JP | な なに！？
@@ -103,7 +103,7 @@ this.
 # JP | といて きたのか！？
 Letting you
 run your
-mouth...
+mouth…
 {PAGE}
 You solve
 cases just
@@ -137,9 +137,9 @@ w/o proof!
 # JP | そのうち けいびいんが
 # JP | みっしつに きづき
 # JP | けいさつを よび
-...Then I
+…Then I
 hunted for
-proof...
+proof…
 {PAGE}
 A guard soon
 noticed us &
@@ -155,7 +155,7 @@ got police.
 # JP | かいけつ した・・・<00>
 We were all
 saved, but
-no proof...
+no proof…
 {PAGE}
 Tamura took
 the blame,
@@ -168,7 +168,7 @@ case closed<00>
 # JP | そんなんじゃ しょうこ
 # JP | ふじゅうぶんって ことに
 # JP | なるんじゃ ないのかい？
-...Yet it's
+…Yet it's
 just a guess
 {PAGE}
 Isn't that
@@ -186,7 +186,7 @@ know soon.
 --- S28.M020 ---
 # JP | フウン・・・
 # JP | そうかい・・・？
-Hmm...
+Hmm…
 Is that so?
 
 --- S28.M021 ---
@@ -234,7 +234,7 @@ soon after.
 # JP | しばらく ヤツを
 # JP | およがせて みるさ
 Evidence was
-too thin...
+too thin…
 {PAGE}
 Mouri's idea
 is fine; we
@@ -273,7 +273,7 @@ proof.
 
 --- S28.M027 ---
 # JP | し しかし・・・
-B-but...
+B-but…
 
 --- S28.M028 ---
 # JP | しかしも なにも
@@ -289,7 +289,7 @@ detective!!
 # JP | ・・・
 Now, now,
 Taeko, don't
-shout so...
+shout so…
 
 --- S28.M030 ---
 # JP | みずほちゃん・・・
@@ -298,7 +298,7 @@ shout so...
 # JP | {PAGE}
 # JP | これが おこらずに
 # JP | いられると おもう！？
-Mizuho...
+Mizuho…
 I'm about to
 be blamed!?
 {PAGE}
@@ -313,19 +313,19 @@ stay calm!?
 # JP | たえこさん そんなこと
 # JP | する ひとじゃ
 # JP | ないんですよ・・・
-True...
+True…
 Mr. Mouri,
 think again
 {PAGE}
 Taeko isn't
 the type to
-do that...
+do that…
 
 --- S28.M032 ---
 # JP | ・・・そ そうですね
 # JP | すこし かんがえ
 # JP | なおして みましょう
-...R-right.
+…R-right.
 Let me think
 again.
 
@@ -376,7 +376,7 @@ Too far!
 # JP | おい・・・
 # JP | ほりぐちは ともかくって
 # JP | なんだ？
-Hey...
+Hey…
 'Never mind
 Horiguchi?'
 
@@ -384,22 +384,22 @@ Horiguchi?'
 # JP | ちょっと・・・
 # JP | なんで みずほちゃんを
 # JP | かばってるのよ？
-Hold on...
+Hold on…
 Why defend
 Mizuho?
 
 --- S28.M039 ---
 # JP | え？ い いや・・・
 H-huh?
-N-no...
+N-no…
 
 --- S28.M040 ---
 # JP | ま・・・ まあ まあ
 # JP | ここは ひとつ
 # JP | おんびんに・・・
-Now, now...
+Now, now…
 let's be
-peaceful...
+peaceful…
 
 --- S28.M041 ---
 # JP | ・・・だれの せいだと

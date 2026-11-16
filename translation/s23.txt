@@ -11,8 +11,8 @@ Oh? So?
 # JP | とつぜんの ことで・・・
 # JP | どうしたら いいか・・・
 W-well, it's
-so sudden...
-I'm lost...
+so sudden…
+I'm lost…
 
 --- S23.M002 ---
 # JP | ・・・へんな はなしだ
@@ -21,12 +21,12 @@ I'm lost...
 # JP | {PAGE}
 # JP | どこも いじょう
 # JP | なかったのに・・・
-...It's odd.
+…It's odd.
 We inspected
 the coaster,
 {PAGE}
 and nothing
-was wrong...
+was wrong…
 
 --- S23.M003 ---
 # JP | ・・・あら ボウヤ
@@ -36,7 +36,7 @@ was wrong...
 # JP | あの おねえさんに
 # JP | おこられるわよ
 # JP | はやく いきなさい
-...Oh, kid.
+…Oh, kid.
 Wandering
 here is OK?
 {PAGE}
@@ -52,7 +52,7 @@ along.
 # JP | だいたい オレと
 # JP | いっしょに コースターを
 # JP | てんけん してたのは
-Mizuho...
+Mizuho…
 Even you can
 make me mad
 {PAGE}
@@ -72,7 +72,7 @@ Your guy,
 wasn't he?
 He'd say so.
 {PAGE}
-...But your
+…But your
 taste in men
 is odd, huh.
 
@@ -85,7 +85,7 @@ is odd, huh.
 # JP | ・・・なーんて きくのよ
 That Okubo…
 after what
-happened...
+happened…
 {PAGE}
 He asks me
 if I'm free
@@ -103,9 +103,9 @@ I got angry:
 'Weren't you
 the killer?'
 {PAGE}
-...So unkind
+…So unkind
 to Taeko's
-feelings...
+feelings…
 
 --- S23.M008 ---
 # JP | ゲームか・・・ ボクは
@@ -117,25 +117,25 @@ feelings...
 # JP | すき でね・・・
 Games, I've
 not played
-much, but...
+much, but…
 {PAGE}
-...Father
+…Father
 loved these
-a lot...
+a lot…
 
 --- S23.M009 ---
 # JP | ・・・よく てつやして
 # JP | ゲーム してたっけ・・・
-...He'd play
-all night...
+…He'd play
+all night…
 
 --- S23.M010 ---
 # JP | ・・・もう そういう
 # JP | とうさんを みることも
 # JP | ないのか・・・
-...Never to
+…Never to
 see him so
-again...
+again…
 
 --- S23.M011 ---
 # JP | わたし・・・
@@ -151,7 +151,7 @@ with Daddy
 {PAGE}
 Daddy never
 beat me even
-once...
+once…
 
 --- S23.M012 ---
 # JP | こんなことに なるのなら
@@ -165,7 +165,7 @@ him win once
 # JP | ・・・ん？
 # JP | オーナーの せきの
 # JP | セーフティ ガード・・・
-...Hm? The
+…Hm? The
 owner's seat
 safety guard
 
@@ -220,9 +220,9 @@ was turned.
 # JP | {PAGE}
 # JP | おじさん あのね・・・
 (Tamura's
- gone...?)
+ gone…?)
 {PAGE}
-Uncle, um...
+Uncle, um…
 
 --- S23.M019 ---
 # JP | なんだって！？
@@ -240,7 +240,7 @@ rail!?
 # JP | よし！
 # JP | たむらを さがして
 # JP | じんもん するぞ！
-Hmm...
+Hmm…
 Tamura looks
 guiltier now
 {PAGE}
@@ -254,7 +254,7 @@ T-Tamura!!
 
 --- S23.M022 ---
 # JP | ・・・ピッ ピッ
-...Beep beep
+…Beep beep
 
 --- S23.M023 ---
 # JP | まて！！ たむら！！
@@ -273,7 +273,7 @@ Let's wait.
 # JP | {R:02}
 # JP | ・・・まだかな・・・<00>
 {R:02}
-...Not yet?<00>
+…Not yet?<00>
 
 --- S23.M026 ---
 # JP | {R:02}
@@ -308,7 +308,7 @@ and go in!!
 --- S23.M030 ---
 # JP | た・・・
 # JP | たむらさん・・・
-T-Tamura...
+T-Tamura…
 
 --- S23.M031 ---
 # JP | ど どうやって
@@ -320,9 +320,9 @@ way here!?
 --- S23.M032 ---
 # JP | ・・・ん？ なんだ？
 # JP | この ヒモは・・・
-...Hm? What
+…Hm? What
 is this
-string...?
+string…?
 
 --- S23.M033 ---
 # JP | おじさん これ
@@ -345,13 +345,13 @@ the coaster
 # JP | こった つくりだな
 drags it and
 it goes off.
-How neat...
+How neat…
 
 --- S23.M035 ---
 # JP | この・・・ おまえは
 # JP | また そうやって・・・
-You... again
-with that...
+You… again
+with that…
 
 --- S23.M036 ---
 # JP | もうりさん！
@@ -363,7 +363,7 @@ dropped!
 --- S23.M037 ---
 # JP | これは・・・
 # JP | たむらの いしょ！？
-This is...
+This is…
 Tamura's
 will!?
 
@@ -392,8 +392,8 @@ politicians,
 # JP | おじょうさまにも ケガを
 # JP | させて しまいました
 I forced the
-purchase...
-But that...
+purchase…
+But that…
 {PAGE}
 bred hatred;
 Miss Midori
@@ -426,28 +426,28 @@ The rest I
 leave to the
 executives.
 {PAGE}
-Makoto...
-Midori...
+Makoto…
+Midori…
 Forgive me.
 
 --- S23.M042 ---
 # JP | フーム・・・
 # JP | じさつ か・・・
-Hmm...
-A suicide...
+Hmm…
+A suicide…
 
 --- S23.M043 ---
 # JP | ふせいの うわさは
 # JP | ホント だったのね・・・
 So the shady
 rumors were
-true...
+true…
 
 --- S23.M044 ---
 # JP | おどろいたな・・・
 # JP | まさかとは おもって
 # JP | いたが・・・
-Shocking...
+Shocking…
 I never
 thought so
 
@@ -455,9 +455,9 @@ thought so
 # JP | でも・・・ でも
 # JP | こんな やりかたを
 # JP | しなくても・・・
-But... but
+But… but
 he didn't
-have to...
+have to…
 
 --- S23.M046 ---
 # JP | みずほ きにするな
@@ -465,7 +465,7 @@ have to...
 # JP | あるんだ・・・
 Don't mind,
 Mizuho. It
-happens...
+happens…
 
 --- S23.M047 ---
 # JP | いずれに しても
@@ -478,7 +478,7 @@ Either way,
 we can't get
 out of here.
 {PAGE}
-...Anyway,
+…Anyway,
 all of you
 find an exit
 
@@ -503,17 +503,17 @@ from them.
 # JP | あんなに こった
 # JP | しかけを つくらなくても
 # JP | よさそうなのに・・・
-But... that
+But… that
 suicide was
-strange...
+strange…
 {PAGE}
 No need for
 so elaborate
-a trap...
+a trap…
 
 --- S23.M050 ---
 # JP | ・・・すこし おちついて
 # JP | かんがえて みるか・・・
-...Let me
+…Let me
 think calmly
-for a bit...
+for a bit…

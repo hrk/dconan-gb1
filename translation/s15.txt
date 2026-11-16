@@ -8,7 +8,7 @@
 # JP | ・・・
 Huh?
 The owner
-vanished...
+vanished…
 
 --- S15.M001 ---
 # JP | でも これで
@@ -22,14 +22,14 @@ note!
 # JP | ・・・で なんて
 # JP | かいて あるんだ？
 Right!
-...So what
+…So what
 does it say?
 
 --- S15.M003 ---
 # JP | ボクが よみましょう
 # JP | えーっと・・・
 Let me read.
-Um...
+Um…
 
 --- S15.M004 ---
 # JP | ひだりてを かべに そえ
@@ -41,12 +41,12 @@ Keep your
 left hand on
 the wall for
 {PAGE}
-29 steps...
+29 steps…
 then turn at
 upper right,
 {PAGE}
 and wait at
-its end...
+its end…
 
 --- S15.M005 ---
 # JP | なんだ そりゃ？
@@ -61,7 +61,7 @@ that mean?
 # JP | （・・・なるほどね）
 # JP | とにかく いって
 # JP | みようぜ
-(...I see.)
+(…I see.)
 Let's just
 go and see.
 
@@ -106,7 +106,7 @@ with us!!
 # JP | メモが はさまってる
 # JP | ・・・どうやら これが
 # JP | つぎの なぞ みたいだな
-A note...
+A note…
 This is the
 next puzzle.
 
@@ -129,7 +129,7 @@ say?
 # JP | わたしが よんであげる！
 # JP | えーっと・・・
 Let me read!
-Um...
+Um…
 
 --- S15.M017 ---
 # JP | みぎてを かべに そえ
@@ -143,7 +143,7 @@ Right hand
 on the wall,
 to the Great
 {PAGE}
-Hall... Then
+Hall… Then
 left hand on
 the wall, go
 {PAGE}
@@ -160,7 +160,7 @@ here?
 --- S15.M019 ---
 # JP | ・・・とにかく
 # JP | いって みようぜ
-...Anyway,
+…Anyway,
 let's go
 and see!
 
@@ -168,7 +168,7 @@ and see!
 # JP | メモが はさまってる
 # JP | ・・・つぎの なぞは
 # JP | これか・・・
-A note...
+A note…
 Is this the
 next puzzle?
 
@@ -178,7 +178,7 @@ next puzzle?
 # JP | えーっと・・・
 Gimme that!
 I'll read it
-Um...
+Um…
 
 --- S15.M022 ---
 # JP | ここより ひたすら
@@ -212,13 +212,13 @@ me a break!
 # JP | えーっと・・・
 # JP | ひだりかどの こべやにて
 # JP | さいごに まつもの あり
-Um...
+Um…
 In the small
 room at the
 {PAGE}
 left corner,
 something
-awaits...
+awaits…
 
 --- S15.M027 ---
 # JP | どうやら これで
@@ -239,7 +239,7 @@ crack it!
 # JP | げんきんな ひとですね
 # JP | げんたくんは・・・
 How fickle,
-Genta...
+Genta…
 
 --- S15.M030 ---
 # JP | なにが まってるのかな
@@ -251,7 +251,7 @@ So exciting!
 # JP | ほんものの おたから
 # JP | だったりして・・・
 Maybe it's
-real loot...
+real loot…
 
 --- S15.M032 ---
 # JP | とにかく
@@ -269,17 +269,17 @@ let's go see
 # JP | ひらく ものなり・・・
 Huh? Another
 note's stuck
-here...
+here…
 {PAGE}
 I shall open
 the door to
-the abyss...
+the abyss…
 
 --- S15.M034 ---
 # JP | ・・・かべを しらべよ
 # JP | なんじらの じつりょくを
 # JP | しめせ・・・？
-...Check the
+…Check the
 walls. Prove
 your worth?
 
@@ -321,9 +321,9 @@ come to me.
 # JP | {PAGE}
 # JP | いったい なにを
 # JP | なくしたんだ？
-...Is Tamura
+…Is Tamura
 still on his
-search...?
+search…?
 {PAGE}
 What was it
 he lost?
@@ -374,12 +374,12 @@ down there!
 # JP | おちてるんだろ・・・
 Huh? What
 is lying
-there...?
+there…?
 
 --- S15.M045 ---
 # JP | これは・・・
 # JP | ネクタイピン？
-This is...
+This is…
 a tie pin?
 
 --- S15.M046 ---
@@ -414,7 +414,7 @@ building it?
 # JP | だとすると オレたちの
 # JP | ほかにも ぬけみちを
 # JP | とおったヤツが いる？
-...No, this
+…No, this
 was clearly
 dropped now.
 {PAGE}
@@ -430,7 +430,7 @@ this way?
 # JP | スタートボタンを おして
 # JP | あたらしい コマンドを
 # JP | つかって みよう
-...No idea.
+…No idea.
 Let's calm
 down, think.
 {PAGE}
@@ -444,4 +444,4 @@ new command.
 # JP | ・・・
 Left corner
 small room:
-something...
+something…

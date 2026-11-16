@@ -7,7 +7,7 @@
 # JP | {PAGE}
 # JP | こどもが こんなところに
 # JP | くるもんじゃ ないぞ
-...Conan,
+…Conan,
 was it?
 {PAGE}
 This is no
@@ -24,7 +24,7 @@ to, mister?
 
 --- S07.M002 ---
 # JP | ・・・おにいさん だろ？
-...Call me
+…Call me
 big brother,
 got it?
 
@@ -41,12 +41,12 @@ S-sorry!
 # JP | ・・・ここに あった
 # JP | だんとうだいが
 # JP | なくなっている・・・
-Forget it...
+Forget it…
 Just looking
 {PAGE}
 {R:0F}
 {R:03}
-...The
+…The
 guillotine's
 gone…
 
@@ -68,7 +68,7 @@ Yeah. Owner
 imported it,
 a cursed one
 {PAGE}
-...Where did
+…Where did
 it go?
 
 --- S07.M007 ---
@@ -78,18 +78,18 @@ it go?
 # JP | {PAGE}
 # JP | ・・・どこへ
 # JP | いったんだろう？
-...The
+…The
 guillotine's
-gone...
+gone…
 {PAGE}
-...Where did
+…Where did
 it go?
 
 --- S07.M008 ---
 # JP | ちょっと このはこを
 # JP | しらべてみるか・・・
 Let me check
-this box...
+this box…
 
 --- S07.M009 ---
 # JP | あれ？
@@ -101,10 +101,10 @@ this box...
 # JP | くらくて よく みえない
 Huh? There's
 a hole where
-heads go...
+heads go…
 {PAGE}
 Blood in the
-box...? Too
+box…? Too
 dark to see.
 
 --- S07.M010 ---
@@ -129,13 +129,13 @@ Conan was so
 late, so I
 came to see,
 {PAGE}
-and then...
+and then…
 
 --- S07.M013 ---
 # JP | したいが あったって
 # JP | わけか・・・
 So there was
-a body...
+a body…
 
 --- S07.M014 ---
 # JP | こ このふくは
@@ -149,7 +149,7 @@ is Okubo's
 # JP | おおくぼさんも・・・
 What!?
 That means
-Okubo too...
+Okubo too…
 
 --- S07.M016 ---
 # JP | みんな
@@ -161,7 +161,7 @@ moving out!
 
 --- S07.M017 ---
 # JP | でも・・・！！
-But...!!
+But…!!
 
 --- S07.M018 ---
 # JP | だいじょうぶさ
@@ -216,11 +216,11 @@ the entrance
 # JP | 3つ おいてあった・・・
 Next, only
 Taeko's body
-was found...
+was found…
 {PAGE}
 Then three
 heads sat on
-the box...
+the box…
 
 --- S07.M022 ---
 # JP | そして こんどは
@@ -232,11 +232,11 @@ the box...
 # JP | したいは・・・
 And now
 Okubo's been
-beheaded...
+beheaded…
 {PAGE}
 So far, the
 bodies we
-witnessed...
+witnessed…
 
 --- S07.M023 ---
 # JP | くびが 3つ
@@ -249,7 +249,7 @@ witnessed...
 # JP | それに きえたという
 # JP | だんとうだい・・・
 3 heads,
-3 bodies...
+3 bodies…
 {PAGE}
 Unseen:
 Mizuho's
@@ -268,11 +268,11 @@ guillotine…
 # JP | ある・・・
 Position of
 the scaffold
-and box...
+and box…
 {PAGE}
 The exit and
 entrance are
-close by...
+close by…
 
 --- S07.M025 ---
 # JP | ・・・おちついて
@@ -282,7 +282,7 @@ close by...
 # JP | それと もういちど
 # JP | ホラーハウスを
 # JP | しらべて みよう
-...I need to
+…I need to
 calm down
 and think.
 {PAGE}
@@ -304,7 +304,7 @@ I told you
 to evacuate!
 {PAGE}
 {T:02,00}
-Hopeless...
+Hopeless…
 Stay by me!
 
 --- S07.M027 ---
@@ -312,7 +312,7 @@ Stay by me!
 # JP | {PAGE}
 # JP | はやく みんなの
 # JP | ところに もどれ！
-...Again?!
+…Again?!
 {PAGE}
 Go back to
 the others
@@ -345,16 +345,16 @@ staff only.
 # JP | {PAGE}
 # JP | みずほの かたきを
 # JP | うちたいんです・・・
-Yes...
-I know...
-But...
+Yes…
+I know…
+But…
 {PAGE}
 Like Okubo,
-I...
+I…
 {PAGE}
 I want to
 avenge
-Mizuho...
+Mizuho…
 
 --- S07.M030 ---
 # JP | （そうか
@@ -365,9 +365,9 @@ Mizuho...
 # JP | ねえ おおくぼさんと
 # JP | たえこさんって
 # JP | つきあって いたの？
-(I see...
+(I see…
  Horiguchi &
- Mizuho...)
+ Mizuho…)
 {PAGE}
 {T:00,00}
 Were Okubo
@@ -382,7 +382,7 @@ dating?
 # JP | あいつは ちょうしが
 # JP | よくてな・・・
 # JP | うわきもの だった
-No...
+No…
 Not exactly
 dating.
 {PAGE}
@@ -403,13 +403,13 @@ he hit on
 {PAGE}
 Mizuho too…
 I yelled at
-him once...
+him once…
 
 --- S07.M033 ---
 # JP | ・・・まあ いい
 # JP | いまは ひなんしたほうが
 # JP | よさそうだ・・・ いこう
-...Whatever.
+…Whatever.
 We'd better
 get out now.
 
@@ -431,7 +431,7 @@ suspicious?
 # JP | また おまえは・・・
 # JP | いまは それどころじゃ
 # JP | ないだろう
-You again...
+You again…
 Not the time
 for this!
 
@@ -443,7 +443,7 @@ for this!
 # JP | すこしでも あやしい
 # JP | ばしょは しらべて
 # JP | みましょう
-...Mouri,
+…Mouri,
 the kid has
 a point.
 {PAGE}
@@ -459,7 +459,7 @@ place.
 # JP | もうりさん！
 # JP | これ うごきますよ！
 …………………………
-...Hm?
+…Hm?
 {PAGE}
 {T:0C,02}
 Mr. Mouri!
@@ -481,14 +481,14 @@ let's push!
 # JP | ええ！
 # JP | せーの・・・！
 Right! Heave
-ho...!
+ho…!
 
 --- S07.M042 ---
 # JP | こ こんなところに
 # JP | かいだんが・・・！？
 S-stairs in
 a place like
-this...!?
+this…!?
 
 --- S07.M043 ---
 # JP | と とにかく

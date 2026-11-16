@@ -60,7 +60,7 @@ don't joke!!
 --- S09.M006 ---
 # JP | （しょうこ・・・
 # JP |  そういえば ないな）
-(Evidence...
+(Evidence…
  Right, we
  have none)
 
@@ -84,7 +84,7 @@ No needles!!
 # JP | {R:01}
 # JP | はんにんは あなただ！
 I've got it!
-...<08>
+…<08>
 {R:01}
 It was you!
 
@@ -94,18 +94,18 @@ What!?
 
 --- S09.M011 ---
 # JP | ・・・うそ！！
-...No way!!
+…No way!!
 
 --- S09.M012 ---
 # JP | そんな・・・！！
-No way...!!
+No way…!!
 
 --- S09.M013 ---
 # JP | ・・・さあ
 # JP | でてくるんだ！！
 # JP | {R:08}
 # JP | ！！
-...Come out,
+…Come out,
 {R:08}
 !!
 
@@ -118,7 +118,7 @@ No way...!!
 # JP | しかたなく みんなで
 # JP | そうこを くまなく
 # JP | さがしたが
-...But
+…But
 {R:08}
  never
 came out.
@@ -135,7 +135,7 @@ storeroom,
 # JP | 4にんぶんの したい
 # JP | だけ だった・・・<00>
 At the back
-we found...
+we found…
 in a sea of
 {PAGE}
 blood, only
@@ -151,7 +151,7 @@ What!?
 
 --- S09.M019 ---
 # JP | ・・・うそ！！
-...No way!!
+…No way!!
 
 --- S09.M020 ---
 # JP | なぜだ！？
@@ -189,7 +189,7 @@ myself!
 # JP | オレは みどりさんを
 # JP | うたがい きずつかせて
 # JP | なかせて しまった
-...But
+…But
 Midori's leg
 bore a scar.
 {PAGE}
@@ -216,7 +216,7 @@ nothing
 suspicious
 about them.
 {PAGE}
-...I mustn't
+…I mustn't
 doubt others
 …………………………<00>
 
@@ -261,7 +261,7 @@ suspicious.
 # JP | あんた だよ
 # JP | {PAGE}
 # JP | それでも いいのか？
-...A great
+…A great
 sleuth needs
 no proof?
 {PAGE}
@@ -277,7 +277,7 @@ Is that OK?
 # JP | こと ですからね・・・
 No shame.
 A check will
-prove it...
+prove it…
 
 --- S09.M031 ---
 # JP | よーし いつもどおり
@@ -285,7 +285,7 @@ prove it...
 # JP | ・・・
 Time to put
 Uncle to
-sleep...
+sleep…
 
 --- S09.M032 ---
 # JP | しまった！！
@@ -298,7 +298,7 @@ No needles!!<00>
 # JP | ・・・ん？
 # JP | どうした コナン
 {R:02}
-...Hm?
+…Hm?
 What is it?
 
 --- S09.M034 ---
@@ -313,7 +313,7 @@ Sorry, Uncle
 # JP | {R:0F}
 # JP | {R:0A}
 # JP | ドカ バキ バシッ！！
-W-what...!!
+W-what…!!
 …………………………
 {R:0F}
 {R:0A}
@@ -321,31 +321,31 @@ Bam Pow Thud
 
 --- S09.M036 ---
 # JP | キュウ・・・
-Nnng...
+Nnng…
 
 --- S09.M037 ---
 # JP | ふう・・・
 # JP | これで よし
 # JP | ・・・さてと
-Phew...
+Phew…
 That's that.
-...Now then.
+…Now then.
 
 --- S09.M038 ---
 # JP | これで よし・・・
 # JP | おっちゃんの こえは
 # JP | 59ばん・・・
-All set...
+All set…
 Uncle's tone
-is no. 59...
+is no. 59…
 
 --- S09.M039 ---
 # JP | カチ・・・
 # JP | カチ カチ・・・
 # JP | あー・・・ あー・・・
-Click...
+Click…
 Click click
-Ah... ah...
+Ah… ah…
 
 --- S09.M040 ---
 # JP | わかりましたよ
@@ -360,7 +360,7 @@ mystery and
 culprit too…
 {PAGE}
 The culprit
-is... you!
+is… you!
 Taeko!!
 
 --- S09.M041 ---
@@ -370,25 +370,25 @@ T-Taeko!?
 --- S09.M042 ---
 # JP | ・・・い いきて
 # JP | いたのか！
-...She was
+…She was
 alive!?
 
 --- S09.M043 ---
 # JP | そ そんな・・・
-N-no way...
+N-no way…
 
 --- S09.M044 ---
 # JP | このひとが・・・
 # JP | パパを・・・！？
-She...
+She…
 killed
-Daddy...!?
+Daddy…!?
 
 --- S09.M045 ---
 # JP | つまり こういう
 # JP | ことだったんですよ・・・
 This is how
-it went...
+it went…
 
 --- S09.M046 ---
 # JP | たえこさんは
@@ -427,7 +427,7 @@ now, Taeko!!
 # JP | なぜ わたしが わざわざ
 # JP | せつめい しなければ
 # JP | ならないの！？
-Heh...
+Heh…
 Explain?!
 {PAGE}
 Why should I
@@ -445,10 +445,10 @@ explain?!
 # JP | グサッ！！
 I owe you no
 explanation.
-Besides...
+Besides…
 {PAGE}
 {T:0B,00}
-At last...
+At last…
 …………………………
 Stab!!
 
@@ -470,7 +470,7 @@ in her chest
 {PAGE}
 Why did she
 kill three
-people...?
+people…?
 
 --- S09.M052 ---
 # JP | どんな りゆうが

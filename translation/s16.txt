@@ -12,7 +12,7 @@ Taeko?
 
 --- S16.M001 ---
 # JP | おい コナン・・・
-Hey Conan...
+Hey Conan…
 
 --- S16.M002 ---
 # JP | （チッ またかよ・・・）
@@ -24,26 +24,26 @@ are you OK?
 
 --- S16.M003 ---
 # JP | ・・・！？
-...!?
+…!?
 
 --- S16.M004 ---
 # JP | お おい・・・
 # JP | なんだよ その
 # JP | おどろきかたは・・・
-H-hey... Why
+H-hey… Why
 the shocked
-look...?
+look…?
 
 --- S16.M005 ---
 # JP | ま まさか
 # JP | また・・・
-N-no way...
-Not again...
+N-no way…
+Not again…
 
 --- S16.M006 ---
 # JP | ・・・このひとも
 # JP | しんでる！！
-...This one
+…This one
 is dead too!
 
 --- S16.M007 ---
@@ -89,7 +89,7 @@ stay here.
 # JP | わたしも はんにんを
 # JP | さがして パパのかたきを
 # JP | うってやるのに・・・
-Damn it...
+Damn it…
 If my leg
 weren't hurt
 {PAGE}
@@ -101,7 +101,7 @@ avenge Daddy
 # JP | みどり・・・ たのむから
 # JP | そういう カゲキなこと
 # JP | いわないで くれよ・・・
-Midori...
+Midori…
 Please don't
 be so rash.
 
@@ -125,7 +125,7 @@ Uncle here!?
 # JP | でぐちを さがして・・・
 Uh, he's out
 looking for
-an exit...
+an exit…
 
 --- S16.M016 ---
 # JP | たいへん なんだよ！！
@@ -145,7 +145,7 @@ What!?
 # JP | ところへ・・・
 So I have
 to go to
-Uncle...
+Uncle…
 
 --- S16.M019 ---
 # JP | だめよ コナンくん！！
@@ -158,22 +158,22 @@ Stay here!!
 --- S16.M020 ---
 # JP | う・・・
 # JP | わ わかったよ・・・
-U-ugh...
-O-okay...
+U-ugh…
+O-okay…
 
 --- S16.M021 ---
 # JP | お・・・
 # JP | おっかねー
 # JP | ねーちゃん だぜ・・・
-Wh-whoa...
+Wh-whoa…
 Sis Ran is
-scary...
+scary…
 
 --- S16.M022 ---
 # JP | コナンくん・・・
 # JP | おねがいだから
 # JP | しんぱい させないでね
-Conan...
+Conan…
 Please don't
 worry me!
 
@@ -196,7 +196,7 @@ not to go!?
 # JP |  ホント
 # JP |  じつは うそ<0A>
 # JP | {R:00}
-Hey... was
+Hey… was
 Taeko killed
 in the maze?
 {PAGE}
@@ -216,20 +216,20 @@ Really?
 # JP | じぶんが つくった
 # JP | めいろの なかで
 # JP | ころされる なんて・・・
-I see...
+I see…
 How awful.
 {PAGE}
 {R:0F}
 {R:02}
 To be killed
 in her own
-maze...
+maze…
 
 --- S16.M026 ---
 # JP | たえこさんが めいろを
 # JP | つくった・・・？
 Taeko made
-the maze...?
+the maze…?
 
 --- S16.M027 ---
 # JP | それと たえこさんが
@@ -247,7 +247,7 @@ murder?
 {PAGE}
 {R:0F}
 {R:02}
-...No idea.
+…No idea.
 Let's calm
 down, think.
 
@@ -255,7 +255,7 @@ down, think.
 # JP | なんだ・・・
 # JP | でも そういう うそって
 # JP | よくないわよ
-Aw... but
+Aw… but
 lying like
 that is bad.
 
@@ -287,7 +287,7 @@ the adults.
 # JP | オレたち
 # JP | しょうねん たんていだん
 # JP | なんだろ！？
-...Are you
+…Are you
 guys OK with
 that?
 {PAGE}
@@ -307,7 +307,7 @@ alone.
 # JP | しかたない・・・
 # JP | あゆみちゃんは
 # JP | ここに のこってくれ
-Fine...
+Fine…
 Ayumi, stay
 here.
 
@@ -327,27 +327,27 @@ go with you!
 # JP | あゆみちゃん じゃなきゃ
 # JP | このやくは できないんだ
 # JP | たのむよ・・・
-Please...
+Please…
 Keep Sis Ran
 distracted.
 {PAGE}
 Only you can
 do this job.
-Please...
+Please…
 
 --- S16.M037 ---
 # JP | ・・・わかった
 # JP | コナンくんが
 # JP | そう いうんなら
-...Okay. If
+…Okay. If
 Conan says
-so...
+so…
 
 --- S16.M038 ---
 # JP | おい コナン・・・
 # JP | あゆみの まえで
 # JP | カッコ つけんなよ
-Hey Conan...
+Hey Conan…
 No showing
 off to Ayumi
 
@@ -355,7 +355,7 @@ off to Ayumi
 # JP | まったく・・・
 # JP | ひとりで ポイント
 # JP | あげないで くださいよ
-Honestly...
+Honestly…
 Don't earn
 points solo.
 
@@ -364,7 +364,7 @@ points solo.
 # JP | そんな つもりじゃ
 # JP | なかったのに・・・
 I-I didn't
-mean to...
+mean to…
 
 --- S16.M041 ---
 # JP | おまえら！
@@ -390,14 +390,14 @@ Ran, now!!
 --- S16.M043 ---
 # JP | ない・・・ ない・・・
 # JP | どこへ いったんだ？
-Not here...
-Not here...
+Not here…
+Not here…
 Where is it?
 
 --- S16.M044 ---
 # JP | ・・・いったい
 # JP | なにを さがしてるんだ？
-...What's he
+…What's he
 looking for?
 
 --- S16.M045 ---
@@ -411,7 +411,7 @@ looking for?
 # JP |  オレたちが やった
 # JP |  しらない<0A>
 # JP | {R:00}
-...A ladder
+…A ladder
 below just
 appeared!
 {PAGE}
@@ -465,13 +465,13 @@ might see it
 --- S16.M049 ---
 # JP | やっぱりな・・・
 Just as I
-thought...
+thought…
 
 --- S16.M050 ---
 # JP | ・・・とつぜん めいろに
 # JP | ちかへの はしごが
 # JP | あらわれたんだ
-...A ladder
+…A ladder
 below just
 appeared!
 
@@ -489,17 +489,17 @@ killed.
 {PAGE}
 Sick joke,
 isn't it?
-Honestly...
+Honestly…
 
 --- S16.M052 ---
 # JP | あのー・・・
-Um...
+Um…
 
 --- S16.M053 ---
 # JP | そりゃ ホントの
 # JP | こと・・・
 But that's
-true...
+true…
 
 --- S16.M054 ---
 # JP | おい！
@@ -509,19 +509,19 @@ Stop!
 
 --- S16.M055 ---
 # JP | え？ だって・・・
-Huh? But...
+Huh? But…
 
 --- S16.M056 ---
 # JP | ・・・いまは
 # JP | いわない ほうが
 # JP | いいよ・・・
-...Not now,
+…Not now,
 better not
-say it...
+say it…
 
 --- S16.M057 ---
 # JP | ・・・そうですね
-...Right.
+…Right.
 
 --- S16.M058 ---
 # JP | ・・・・・・・・・・

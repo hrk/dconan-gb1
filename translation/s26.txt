@@ -7,7 +7,7 @@
 # JP | じけん・・・
 # JP | まさか な<00>
 On a coaster
-a murder...
+a murder…
 Can't be<00>
 
 --- S26.M001 ---
@@ -16,16 +16,16 @@ Can't be<00>
 # JP | {R:00}
 I got it!
 The culprit
-is...
+is…
 {R:00}
 
 --- S26.M002 ---
 # JP | そうだよな
 # JP | まだ わからないこと
 # JP | だらけだ<00>
-Right...
+Right…
 Still a lot
-unknown...<00>
+unknown…<00>
 
 --- S26.M003 ---
 # JP | ・・・たむらが じさつ
@@ -57,7 +57,7 @@ comes first<00>
 # JP | {R:00}
 At last!
 The culprit
-is...
+is…
 {R:00}
 
 --- S26.M007 ---
@@ -101,7 +101,7 @@ accident was
 {PAGE}
 planned from
 the start by
-someone...
+someone…
 
 --- S26.M012 ---
 # JP | ・・・だけど こんな
@@ -112,7 +112,7 @@ someone...
 # JP |  となりの せきの ひと
 # JP |  かかりの ひと<0A>
 # JP | {R:00}
-...Who could
+…Who could
 prep this in
 advance?
 {PAGE}
@@ -135,7 +135,7 @@ Who is it?
 {R:05}
 I see! Even
 if rigged in
-advance...
+advance…
 {PAGE}
 Someone had
 to sit next
@@ -144,7 +144,7 @@ to guide him
 --- S26.M014 ---
 # JP | ・・・と いうことは
 # JP | やっぱり あのひとだな
-...So it's
+…So it's
 surely that
 person.
 
@@ -164,7 +164,7 @@ I see! Only
 ride staff
 could set it
 {PAGE}
-So... a park
+So… a park
 employee.
 
 --- S26.M016 ---
@@ -175,11 +175,11 @@ employee.
 # JP | ・・・もしかして
 # JP | じこを おこす ことが
 # JP | ねらい だったのか？
-...The owner
+…The owner
 may not sit
-there...
+there…
 {PAGE}
-...Maybe the
+…Maybe the
 aim was an
 accident?
 
@@ -189,7 +189,7 @@ accident?
 # JP | {R:00}
 I see!
 The culprit
-is...
+is…
 {R:00}
 
 --- S26.M018 ---
@@ -258,7 +258,7 @@ someone?
 {R:05}
 I see! Then
 behind this
-case...
+case…
 
 --- S26.M026 ---
 # JP | たむらを あやつって
@@ -274,13 +274,13 @@ the owner?
 {PAGE}
 That person
 killed him
-as well...
+as well…
 
 --- S26.M027 ---
 # JP | ・・・だれ なんだ？
 # JP | いしょも そいつが
 # JP | かいたんだろうか？
-...Who? Did
+…Who? Did
 they write
 the note too
 
@@ -313,7 +313,7 @@ owner, no?
 {R:05}
 I see! He
 loathed
-himself...
+himself…
 {PAGE}
 So he killed
 the owner,
@@ -323,9 +323,9 @@ and himself!
 # JP | だけど・・・ まだ
 # JP | ふに おちない てんも
 # JP | あるんだよな・・・
-But... some
+But… some
 things still
-don't fit...
+don't fit…
 
 --- S26.M031 ---
 # JP | {R:02}
@@ -337,7 +337,7 @@ don't fit...
 # JP | しても あんな しかけを
 # JP | つくるなんて・・・
 {R:02}
-...A trick
+…A trick
 that big for
 suicide?
 {PAGE}
@@ -350,7 +350,7 @@ build that?
 # JP |  コースターでの うらみ
 # JP |  ぎじゅつの じまん<0A>
 # JP | {R:00}
-!? Maybe...
+!? Maybe…
  Ride grudge
  Skill pride<0A>
 {R:00}
@@ -385,7 +385,7 @@ the culprit
 # JP | ありえる ことだな
 hated the
 owner and
-Tamura...
+Tamura…
 {PAGE}
 Job trouble?
 That could
@@ -409,7 +409,7 @@ technology?
 {R:05}
 I see! Then
 a trap on a
-coaster...
+coaster…
 
 --- S26.M036 ---
 # JP | はんにんに とっては
@@ -420,12 +420,12 @@ coaster...
 # JP | じぶんの ぎじゅつを
 # JP | ひけらかす ような・・・
 For them it
-was easy...
+was easy…
 But
 {PAGE}
 Showing off
 their skill
-like that...
+like that…
 
 --- S26.M037 ---
 # JP | はんにんは そういう

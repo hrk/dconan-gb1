@@ -5,9 +5,9 @@
 --- S06.M000 ---
 # JP | パパ・・・ ほんとに
 # JP | のろわれてたのかな・・・
-Daddy...
+Daddy…
 Was it truly
-cursed...?
+cursed…?
 
 --- S06.M001 ---
 # JP | ・・・きみ
@@ -16,12 +16,12 @@ cursed...?
 # JP | あぶないから きみも
 # JP | うえに いったほうが
 # JP | いいよ・・・
-...Conan,
+…Conan,
 was it?
 {PAGE}
 It's risky,
 You'd better
-go up too...
+go up too…
 
 --- S06.M002 ---
 # JP | うん
@@ -35,8 +35,8 @@ you all too.
 # JP | {PAGE}
 # JP | それじゃあ みどり
 # JP | うえに あがろう
-...Thanks,
-Conan...
+…Thanks,
+Conan…
 {PAGE}
 Come on,
 Midori,
@@ -45,14 +45,14 @@ let's go up.
 --- S06.M004 ---
 # JP | ・・・ブツ ブツ ブツ
 # JP | ・・・・・・・・・・
-...Mutter...
+…Mutter…
 …………………………
 
 --- S06.M005 ---
 # JP | ・・・だいじょうぶか？
 # JP | このひと・・・
-...Is he OK?
-That man...
+…Is he OK?
+That man…
 
 --- S06.M006 ---
 # JP | あれ？
@@ -80,14 +80,14 @@ T-this is!!<03>
 # JP | オーナー！ たえこ！
 # JP | みずほも・・・
 Owner! Taeko
-Mizuho...
+Mizuho…
 
 --- S06.M008 ---
 # JP | ひいっ！！
 # JP | み みずほが・・・
 # JP | みずほが！！
 Eeek!!
-M-Mizuho...
+M-Mizuho…
 Mizuho!!
 
 --- S06.M009 ---
@@ -101,7 +101,7 @@ Mizuho!!
 # JP | ここは いったん
 # JP | ぜんいんで いっかしょに
 # JP | ひなん しよう！
-How awful...
+How awful…
 All three…!
 {PAGE}
 Anyway, the
@@ -130,7 +130,7 @@ doing? Come!
 # JP | あつめたり して・・・
 Dad, what's
 up? Why call
-everyone...?
+everyone…?
 
 --- S06.M013 ---
 # JP | ・・・いなくなった
@@ -138,7 +138,7 @@ everyone...?
 # JP | されて いたんだ・・・
 The missing
 were reduced
-to heads...
+to heads…
 
 --- S06.M014 ---
 # JP | ええっ！？
@@ -154,11 +154,11 @@ What!?
 # JP | うごかないで・・・
 The killer
 may still be
-lurking...
+lurking…
 {PAGE}
 It's risky,
 so don't go
-off alone...
+off alone…
 
 --- S06.M016 ---
 # JP | ふざけるな！
@@ -172,7 +172,7 @@ sit here!
 # JP | おおくぼさん！
 # JP | おちついて・・・
 Mr. Okubo!
-Calm down...
+Calm down…
 
 --- S06.M018 ---
 # JP | オレが はんにんを
@@ -183,9 +183,9 @@ Calm down...
 # JP | うってやる！
 I'll track
 down the
-culprit...
+culprit…
 {PAGE}
-For her...
+For her…
 I'll avenge
 Taeko!
 
@@ -222,7 +222,7 @@ Don't go off
 {T:02,00}
 Honestly,
 every one of
-you...
+you…
 {PAGE}
 This guy can
 behead a man
@@ -238,9 +238,9 @@ in no time!
 # JP | したよりは あんぜんだ！
 No idea how
 he'll attack
-us, but...
+us, but…
 {PAGE}
-Fine... Ran,
+Fine… Ran,
 stay here!
 {PAGE}
 It's safer
@@ -259,19 +259,19 @@ Yes!
 # JP | くらいだからな・・・
 Safer than
 below, huh?
-...True.
+…True.
 {PAGE}
 Genta's gang
 just played
-till now...
+till now…
 
 --- S06.M025 ---
 # JP | ブツ ブツ ブツ・・・
 # JP | やっぱり のろいだ・・・
 # JP | のろい なんだよお・・・
-Mumble...
-A curse...
-Cursed...
+Mumble…
+A curse…
+Cursed…
 
 --- S06.M026 ---
 # JP | おっちゃんに いわれて
@@ -287,7 +287,7 @@ said so, but
 {PAGE}
 I should've
 checked that
-head more...
+head more…
 
 --- S06.M027 ---
 # JP | それに オーナーと
@@ -309,7 +309,7 @@ Feels off.
 # JP | ・・・おちついて
 # JP | かんがえてみる
 # JP | ひつようが あるな
-...I need to
+…I need to
 calm down
 and think.
 
@@ -352,7 +352,7 @@ happen?
 {R:0F}
 {R:02}
 Tell me!
- Actually...
+ Actually…
  Nothing<0A>
 {R:00}
 
@@ -374,7 +374,7 @@ boring.
 # JP | {R:00}
 This stinks!
 I was having
-fun...
+fun…
 {PAGE}
 {R:0F}
 {R:02}
@@ -408,7 +408,7 @@ case happen?
 {R:0F}
 {R:02}
 Tell me!
- Actually...
+ Actually…
  Nothing<0A>
 {R:00}
 
@@ -416,7 +416,7 @@ Tell me!
 # JP | なんだ そうですか
 # JP | ・・・ホッ
 Oh, I see.
-...Whew.
+…Whew.
 
 --- S06.M036 ---
 # JP | とうさん だけじゃなく
@@ -449,7 +449,7 @@ I doubt he
 was hated so
 much to die.
 {PAGE}
-...Maybe we
+…Maybe we
 really are
 cursed?
 
@@ -479,9 +479,9 @@ over me.
 # JP | あんな めに・・・
 Daddy let me
 have my way
-so often...
+so often…
 {PAGE}
-...Yet that
+…Yet that
 is why Daddy
 met this end
 
@@ -491,7 +491,7 @@ met this end
 # JP | あたったんだわ・・・
 I must be
 paying for
-my whims...
+my whims…
 
 --- S06.M041 ---
 # JP | コナンくん！
@@ -515,7 +515,7 @@ I'm fine,
 # JP | なんだ・・・
 # JP | でも はやく
 # JP | もどって いらっしゃいね
-Oh... Come
+Oh… Come
 back soon,
 okay?
 
@@ -523,7 +523,7 @@ okay?
 # JP | ・・・きっさしつに
 # JP | はいったら もう
 # JP | らんが だしてくれないな
-...Once I go
+…Once I go
 in the cafe,
 Ran won't
 {PAGE}
@@ -536,7 +536,7 @@ again.
 # JP | なくなっている・・・
 Huh? The
 three heads
-are gone...
+are gone…
 
 --- S06.M046 ---
 # JP | ん？ おい コナン
@@ -559,13 +559,13 @@ It's unsafe!
 # JP | なくなっている・・・
 The three
 heads are
-gone...
+gone…
 
 --- S06.M048 ---
 # JP | それにしても・・・
 # JP | おおくぼの やつ
 # JP | どこへ きえたんだ？
-Even so...
+Even so…
 Where did
 Okubo go?
 

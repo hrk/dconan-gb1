@@ -20,7 +20,7 @@ Me too!
 # JP | こいつら・・・
 Tch, these
 kids are
-noisy...
+noisy…
 
 --- S35.M003 ---
 # JP | みんな！
@@ -36,13 +36,13 @@ too excited!
 # JP |  だな・・・）
 (Ran has
 become their
-guardian...)
+guardian…)
 
 --- S35.M005 ---
 # JP | あ・・・
 # JP | いりぐちが
 # JP | みえて きましたよ
-Oh... I can
+Oh… I can
 see the
 entrance now
 
@@ -65,7 +65,7 @@ Hm?
 A guide for
 new players?
 {PAGE}
-...Read it?
+…Read it?
  No
  Yes<0A>
 {R:00}
@@ -165,7 +165,7 @@ pre-opening.
 # JP | たからばこ・・・？
 # JP | ・・・なんだ かざりの
 # JP | オモチャだ あかないのか
-A chest...?
+A chest…?
 Just a toy;
 won't open.
 
@@ -208,6 +208,6 @@ Check it?
 --- S35.M021 ---
 # JP | ・・・よこから だと
 # JP | みえないじゃ ないか
-...You can't
+…You can't
 see from the
 side, right?

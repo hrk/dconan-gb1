@@ -19,8 +19,8 @@ get lost.
 --- S13.M001 ---
 # JP | あ・・・
 # JP | あのー・・・
-Ah...
-Um...
+Ah…
+Um…
 
 --- S13.M002 ---
 # JP | あ・・・ すみません
@@ -30,9 +30,9 @@ Um...
 # JP | もうしわけ ありませんが
 # JP | さきに いってて
 # JP | もらえますか？
-Ah... sorry
+Ah… sorry
 in front of
-guests...
+guests…
 {PAGE}
 Excuse me,
 could you go
@@ -54,7 +54,7 @@ owner here?
 # JP | このままだと オレたちが
 # JP | まよっちまうぜ・・・
 # JP | さがして くるか
-Honestly...
+Honestly…
 What's the
 owner doing?
 {PAGE}
@@ -66,7 +66,7 @@ I'll search.
 # JP | コナンくん
 # JP | おとうさんを おいて
 # JP | いく つもり？
-Conan...
+Conan…
 leaving Dad
 behind?
 
@@ -76,7 +76,7 @@ behind?
 # JP | {R:0C}
 # JP | ちょっと
 # JP | さがして くるわね
-Oh, Dad...
+Oh, Dad…
 Is he lost?
 {R:0C}
 I'll just
@@ -129,7 +129,7 @@ mark the way
 # JP | あるって はなしだ
 # JP | {PAGE}
 # JP | きをつけて いけよ
-...This is
+…This is
 just the
 entrance.
 {PAGE}
@@ -152,7 +152,7 @@ step, OK?
 # JP | ゴールを めざしてね
 # JP | {PAGE}
 # JP | がんばってね
-Oh my... Are
+Oh my… Are
 you lost in
 the maze?
 {PAGE}
@@ -209,7 +209,7 @@ my brother.
 # JP | お おい
 # JP | みどり・・・
 H-hey,
-Midori...
+Midori…
 
 --- S13.M015 ---
 # JP | ボクに まかせろ！
@@ -226,7 +226,7 @@ he's no help
 # JP | きみたちも みちに
 # JP | まよわないよう
 # JP | きを つけてね
-Ha ha...
+Ha ha…
 Sorry,
 Midori.
 {PAGE}
@@ -237,13 +237,13 @@ lost, okay?
 --- S13.M017 ---
 # JP | たからばこが ある・・・
 A treasure
-chest...
+chest…
 
 --- S13.M018 ---
 # JP | まったく ひろい
 # JP | ところ だよな・・・
 This place
-is so big...
+is so big…
 
 --- S13.M019 ---
 # JP | おじさん
@@ -265,15 +265,15 @@ Not lost!!
 # JP | あ そう・・・
 # JP | （・・・やっぱり
 # JP |  まよったんだな・・・）
-Oh, sure...
-(...So he
+Oh, sure…
+(…So he
 is lost.)
 
 --- S13.M022 ---
 # JP | ふう・・・
 # JP | おとうさん どこへ
 # JP | いったのかしら？
-Phew...
+Phew…
 Where could
 Dad be?
 
@@ -281,7 +281,7 @@ Dad be?
 # JP | らん ねーちゃん・・・
 # JP | ひょっとして
 # JP | まよったの？
-Sis Ran...
+Sis Ran…
 Are you
 lost, maybe?
 
@@ -298,13 +298,13 @@ confusing!
 # JP | なんで
 # JP | たおれてるんでしょうか？
 Huh? The
-owner... why
+owner… why
 is he down?
 
 --- S13.M026 ---
 # JP | ほんとだ
 # JP | どうしたのかな？
-True...
+True…
 What's wrong
 with him?
 
@@ -320,7 +320,7 @@ out to him.
 # JP | え？
 # JP | なんで オレが・・・
 Huh?
-Why me...?
+Why me…?
 
 --- S13.M029 ---
 # JP | いいから
@@ -338,12 +338,12 @@ are you OK?
 
 --- S13.M031 ---
 # JP | ・・・！？
-...!?
+…!?
 
 --- S13.M032 ---
 # JP | ・・・？
 # JP | どうしたんだよ コナン
-...?
+…?
 What's up,
 Conan?
 
@@ -352,7 +352,7 @@ Conan?
 # JP | {R:0F}
 # JP | {R:04}
 # JP | しんでる！！
-O-Owner...
+O-Owner…
 {R:0F}
 {R:04}
 He's dead!!
@@ -369,13 +369,13 @@ No way!?
 # JP | ど・・・
 # JP | どうしましょう・・・
 W-what do
-we do...?
+we do…?
 
 --- S13.M037 ---
 # JP | ・・・と とにかく
 # JP | おっちゃんに
 # JP | しらせよう！！
-...A-anyway,
+…A-anyway,
 let's tell
 Uncle!!
 
@@ -392,7 +392,7 @@ Uncle!!
 # JP | おまえたち・・・
 Hm?
 What's up,
-you kids...?
+you kids…?
 
 --- S13.M040 ---
 # JP | なに！？
@@ -434,7 +434,7 @@ Dad fast!!
 # JP | あ・・・
 # JP | おとうさん いままで
 # JP | どこに いたの？
-Oh... Dad,
+Oh… Dad,
 where were
 you?
 
@@ -478,15 +478,15 @@ scene, now!!
 # JP | ・・・よし！
 # JP | とにかく けいさつに
 # JP | れんらくだ！
-Hmm... Looks
+Hmm… Looks
 like he was
-strangled...
+strangled…
 {PAGE}
 He's only
 been dead a
 short while.
 {PAGE}
-...Okay!
+…Okay!
 Call the
 police now!
 
@@ -494,7 +494,7 @@ police now!
 # JP | ・・・じゃあ わたしたち
 # JP | とじこめられて
 # JP | しまったのね
-...So we're
+…So we're
 trapped in
 here, huh?
 
@@ -533,7 +533,7 @@ Boys!
 --- S13.M054 ---
 # JP | （オイ オイ
 # JP |  マジかよ・・・）
-(Geez...
+(Geez…
  Seriously?)
 
 --- S13.M055 ---

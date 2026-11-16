@@ -54,7 +54,7 @@ it seem over
 # JP | ・・・しんはんにん にね
 Actually,
 Tamura was
-murdered...
+murdered…
 {PAGE}
 by the true
 culprit.
@@ -71,7 +71,7 @@ note, Tamura
 had a grudge
 {PAGE}
 against the
-owner... and
+owner… and
 maybe you.
 
 --- S27.M006 ---
@@ -98,13 +98,13 @@ seem odd?
 
 --- S27.M008 ---
 # JP | な・・・！
-W-what...!
+W-what…!
 
 --- S27.M009 ---
 # JP | やっぱり
 # JP | あんた だったのか・・・
 It was you
-after all...
+after all…
 
 --- S27.M010 ---
 # JP | そう・・・
@@ -113,7 +113,7 @@ after all...
 # JP | {PAGE}
 # JP | この はんこうは
 # JP | ふかのう です！
-Right...
+Right…
 The man next
 to him alone
 {PAGE}
@@ -125,12 +125,12 @@ this off!
 # JP | いや・・・ その・・・
 # JP | と とにかく
 N-no!
-I... well...
+I… well…
 A-anyway
 
 --- S27.M012 ---
 # JP | わ わたしは・・・
-I... I...
+I… I…
 
 --- S27.M013 ---
 # JP | みなさん とにかく
@@ -201,8 +201,8 @@ is debating.
 # JP | ・・・たむらは
 # JP | ころされたのか・・・？
 # JP | {R:00}
-...Was he
-murdered...?
+…Was he
+murdered…?
 {R:00}
 
 --- S27.M019 ---
@@ -220,7 +220,7 @@ the culprit!
 --- S27.M021 ---
 # JP | それは・・・
 # JP | わたしの カン です！
-That...
+That…
 is my hunch!
 
 --- S27.M022 ---
@@ -233,9 +233,9 @@ with me!!
 # JP | やっぱりな・・・
 # JP | なんで オレ こんなこと
 # JP | いっちゃったんだろ・・・<00>
-I knew it...
+I knew it…
 Why'd I say
-that...<00>
+that…<00>
 
 --- S27.M024 ---
 # JP | よーし いつもどおり
@@ -247,7 +247,7 @@ Nap time for
 Uncle…
 {R:0F}
 {R:02}
-...Huh!?
+…Huh!?
 
 --- S27.M025 ---
 # JP | ハッハッハ！
@@ -277,7 +277,7 @@ What!?
 # JP | あなたの ほうが
 At first I
 suspected
-Tamura...
+Tamura…
 {PAGE}
 Thinking
 again, you,
@@ -324,7 +324,7 @@ proof!?
 
 --- S27.M033 ---
 # JP | ・・・その しょうこは？
-...Proof?
+…Proof?
 
 --- S27.M034 ---
 # JP | ・・・あの
@@ -333,7 +333,7 @@ proof!?
 # JP | なにか しょうこが
 # JP | あって そういうこと
 # JP | おっしゃってるんですか？
-...Um, Mr.
+…Um, Mr.
 Mouri?
 {PAGE}
 Do you have
@@ -348,13 +348,13 @@ that claim?
 # JP | めいたんてい
 # JP | もうり こごろうの
 # JP | なに かけて
-Proof...?
+Proof…?
 Well, if you
-insist...
+insist…
 {PAGE}
 On the honor
 of Kogoro
-Mouri...
+Mouri…
 
 --- S27.M036 ---
 # JP | かならずや しょうこを
@@ -367,14 +367,14 @@ Ha ha ha!!
 --- S27.M037 ---
 # JP | お・・・ おっちゃん
 # JP | だいじょうぶ かよ
-U-Uncle...
+U-Uncle…
 Are you OK?
 
 --- S27.M038 ---
 # JP | ・・・でも
 # JP | しょうこ か・・・
-...Proof,
-huh...
+…Proof,
+huh…
 
 --- S27.M039 ---
 # JP | な なんだ！？
@@ -430,6 +430,6 @@ the coaster!
 # JP | ・・・これは あなたが
 # JP | たむらさんに しじ した
 # JP | ことじゃ ないんですか？
-...Did you
+…Did you
 order Tamura
 to do this?

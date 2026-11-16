@@ -16,15 +16,15 @@ well made.
 {PAGE}
 This looks
 just like
-the owner...
+the owner…
 {PAGE}
-...Hm?
+…Hm?
 
 --- S01.M001 ---
 # JP | こっ これは・・・！
 # JP | ほ ほんものの
 # JP | オーナーの くび！？
-Th-this...!
+Th-this…!
 The owner's
 real head!?
 
@@ -52,14 +52,14 @@ I'm scared!!
 --- S01.M005 ---
 # JP | あ・・・
 # JP | でんきが ついた
-Oh...
+Oh…
 The lights
 came back on
 
 --- S01.M006 ---
 # JP | あれ・・・？
 # JP | くびが なくなってる
-Huh...?
+Huh…?
 The head is
 gone!
 
@@ -67,7 +67,7 @@ gone!
 # JP | おとうさんたら・・・
 # JP | みまちがい なんじゃ
 # JP | ないの？
-Oh, Dad...
+Oh, Dad…
 You imagined
 it, right?
 
@@ -91,7 +91,7 @@ head was.
 # JP | ん・・・？
 # JP | おお たしかに・・・
 # JP | ほんものの ちの ようだ
-Hm...?
+Hm…?
 Indeed. It's
 real blood.
 
@@ -140,7 +140,7 @@ locked, too.
 # JP | ・・・じゃあ ボクらは
 # JP | とじこめられて
 # JP | しまったんですね
-...Then we
+…Then we
 are trapped,
 aren't we?
 
@@ -188,7 +188,7 @@ that ghost!
 # JP | さつじん じけん・・・
 Huh!?
 But this is
-murder...
+murder…
 
 --- S01.M022 ---
 # JP | なに いってるのよ
@@ -211,7 +211,7 @@ stuff, but
 {PAGE}
 Genta won't
 take no for
-an answer...
+an answer…
 
 --- S01.M024 ---
 # JP | みつひこ！
@@ -224,7 +224,7 @@ scared!?
 --- S01.M025 ---
 # JP | なっ なにを・・・！
 # JP | そんなこと ありません！
-W-what...!
+W-what…!
 That's not
 true at all!
 
@@ -240,7 +240,7 @@ Useless.)
 # JP | はは・・・
 # JP | オレ やっぱり
 # JP | やめとくよ
-Heh heh...
+Heh heh…
 Maybe I'll
 skip it.
 
@@ -255,7 +255,7 @@ ghosts too?
 --- S01.M029 ---
 # JP | そうじゃ ないけど・・・
 That's not
-it, but...
+it, but…
 
 --- S01.M030 ---
 # JP | コナンくんが いかない
@@ -293,7 +293,7 @@ Conan!
 What are you
 doing here?!
 {PAGE}
-Ayumi...?
+Ayumi…?
 {T:01,01}
 They went to
 the arcade!?
@@ -302,14 +302,14 @@ the arcade!?
 # JP | もう・・・ コナンくんは
 # JP | おとうさんの そばから
 # JP | はなれちゃ だめよ！
-Conan...
+Conan…
 Don't leave
 Dad's side!
 
 --- S01.M035 ---
 # JP | ・・・ここは
 # JP | かんけい なさそうだ
-...This spot
+…This spot
 seems to be
 unrelated.
 
@@ -317,7 +317,7 @@ unrelated.
 # JP | ・・・でぐち か
 # JP | やっぱり いりぐちから
 # JP | しらべたいな
-Exit...? I'd
+Exit…? I'd
 rather check
 the entrance
 
@@ -325,9 +325,9 @@ the entrance
 # JP | ・・・
 # JP | いりぐちは あいて
 # JP | いないんだった・・・
-...Right,
+…Right,
 the entrance
-is locked...
+is locked…
 
 --- S01.M038 ---
 # JP | おい コナン！
@@ -346,7 +346,7 @@ me!?
 # JP | もらった バッジ
 # JP | あいつらも もってたのか
 Whoa! That
-scared me...
+scared me…
 Transceiver?
 {PAGE}
 {T:00,00}
@@ -359,7 +359,7 @@ have it too?
 # JP | いってたっけな・・・
 Now I recall
 the Doc said
-so...
+so…
 
 --- S01.M041 ---
 # JP | これは
@@ -392,7 +392,7 @@ fun! Later!
 # JP | きっちまった・・・
 Genta just
 talked and
-hung up...
+hung up…
 
 --- S01.M044 ---
 # JP | {C:00}
@@ -426,7 +426,7 @@ again? Nope!
 {C:00}
 {R:0F}
 {R:0D}
-...Great!
+…Great!
 Too good!
 I give up!
 {PAGE}
@@ -507,7 +507,7 @@ all!
 # JP | {R:13}
 # JP | {R:00}
 {C:00}
-Heh heh...
+Heh heh…
 Fall behind?
 Too slow!
 {PAGE}
@@ -531,7 +531,7 @@ Cheer up!
 # JP | {R:13}
 # JP | {R:00}
 {C:00}
-Heh heh...
+Heh heh…
 Fall behind?
 Too slow!
 {PAGE}
@@ -568,7 +568,7 @@ Killed, then
 beheaded and
 left here?
 {PAGE}
-...So where
+…So where
 did the head
 go?
 {PAGE}

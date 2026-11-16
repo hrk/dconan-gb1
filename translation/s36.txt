@@ -16,14 +16,14 @@ sign is cute
 # JP | こってるよな・・・
 Coaster Ride
 This sign is
-fancy...
+fancy…
 
 --- S36.M002 ---
 # JP | きょだい めいろ か
 # JP | ・・・けっこう ムチャな
 # JP | かんばん だよな これ
 Giant Maze
-...Bold sign
+…Bold sign
 this one is.
 
 --- S36.M003 ---
@@ -53,7 +53,7 @@ the workings
 --- S36.M006 ---
 # JP | ・・・いまは
 # JP | さわらないで おこう
-...Best not
+…Best not
 touch it now
 
 --- S36.M007 ---

@@ -44,7 +44,7 @@ investigate!
 # JP | {PAGE}
 # JP | このあと けいびいんが
 # JP | みっしつに きづき
-...But
+…But
 {R:08}
  was
 surely dead.
@@ -107,7 +107,7 @@ this.
 # JP | なしに なんなの！？
 You say
 whatever you
-want...
+want…
 {PAGE}
 Enough!!
 Where's your
@@ -133,8 +133,8 @@ Stop it!!
 # JP | （うわ・・・ そーとー
 # JP |  おこってるな・・・
 # JP |  えんぎ なのか？）
-(Whoa... so
- mad... Is
+(Whoa… so
+ mad… Is
  it acting?)
 
 --- S29.M012 ---
@@ -143,7 +143,7 @@ Stop it!!
 # JP | はなしを・・・
 Anyway, the
 police can
-talk...
+talk…
 
 --- S29.M013 ---
 # JP | すきに すれば！？
@@ -161,24 +161,24 @@ go anywhere!
 # JP | もういっぺん いって
 # JP | みろ・・・ だれが
 # JP | はんにん だって？
-Hmph... Some
+Hmph… Some
 detective!
 {PAGE}
 Say that
-again... Who
+again… Who
 did it?
 
 --- S29.M015 ---
 # JP | と・・・ とにかく
 # JP | けいさつへ・・・
 A-anyway,
-to police...
+to police…
 
 --- S29.M016 ---
 # JP | ・・・すきに しろ
 # JP | オレは やってない
 # JP | しらべれば わかることだ
-...Do as you
+…Do as you
 like. Not me
 Look into it
 
@@ -189,7 +189,7 @@ Look into it
 # JP | {PAGE}
 # JP | そう
 # JP | おっしゃるんですね？
-Mr. Mouri...
+Mr. Mouri…
 So you still
 say it's me?
 {PAGE}
@@ -214,9 +214,9 @@ the police.
 # JP | しらべて くれる ハズね
 I can only
 say I don't
-know...
+know…
 {PAGE}
-...Oh well,
+…Oh well,
 police will
 investigate.
 
@@ -224,9 +224,9 @@ investigate.
 # JP | ただ・・・ わたし
 # JP | もうりさんを
 # JP | みそこないました・・・
-But... I
+But… I
 misread you,
-Mr. Mouri...
+Mr. Mouri…
 
 --- S29.M021 ---
 # JP | ・・・このあと
@@ -271,7 +271,7 @@ soon after.
 # JP | わかっとるのかね？
 Mouri, this
 is trouble!
-No proof...
+No proof…
 {PAGE}
 Police honor
 is at stake!
@@ -287,17 +287,17 @@ Understand?
 # JP | しまった・・・
 I seem to
 have totally
-misjudged...
+misjudged…
 {PAGE}
 Now I've
 shamed Uncle
-badly...
+badly…
 
 --- S29.M025 ---
 # JP | ごめんな
 # JP | おっちゃん・・・<00>
 Sorry,
-Uncle...<00>
+Uncle…<00>
 
 --- S29.M026 ---
 # JP | わかりましたよ
@@ -313,7 +313,7 @@ mystery and
 culprit too…
 {PAGE}
 The culprit
-is... you,
+is… you,
 {R:08}
 !!
 
@@ -326,7 +326,7 @@ M-me!?
 --- S29.M028 ---
 # JP | ちょっと・・・
 # JP | ウ ウソでしょう！？
-Hold on...
+Hold on…
 Y-you're
 joking!?
 
@@ -355,7 +355,7 @@ plan.
 # JP | {PAGE}
 # JP | まだ わからない
 # JP | ことも いくつか ある
-...My theory
+…My theory
 is only a
 guess so far
 {PAGE}
@@ -430,7 +430,7 @@ the claims.
 # JP | もって くるんだな！
 If you must
 make me the
-culprit...
+culprit…
 {PAGE}
 Bring even
 one proof!
@@ -440,7 +440,7 @@ one proof!
 # JP | けっていてきな
 # JP | しょうこ がね・・・
 I do have
-proof... a
+proof… a
 decisive one
 
 --- S29.M039 ---

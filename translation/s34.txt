@@ -10,7 +10,7 @@
 # JP | この ゲームは
 # JP | シナリオを すすめないと
 # JP | しんそうが みえないんだ
-...I want to
+…I want to
 end this and
 save lives,
 {PAGE}
@@ -41,7 +41,7 @@ story.<00>
 # JP | じけんを かいけつ
 # JP | する ための
 # JP | ヒントに なってるからな
-...The Think
+…The Think
 command is
 pretty vital
 {PAGE}
@@ -53,9 +53,9 @@ case.
 # JP | ・・・それに 3つの
 # JP | こうもくの せんたくしを
 # JP | ただしく こたえれば
-...Also, get
+…Also, get
 all 3 picks
-right and...
+right and…
 
 --- S34.M004 ---
 # JP | かんぜん かいけつを
@@ -81,7 +81,7 @@ correctly<00>
 # JP | 1ぽんしか ない
 # JP | ますいばりを つかって
 # JP | しまった あとなんだ
-...After you
+…After you
 guess, you
 can go back
 {PAGE}
@@ -140,9 +140,9 @@ Victims were
 beheaded by
 guillotine,
 {PAGE}
-...Splitting
+…Splitting
 heads and
-bodies...
+bodies…
 
 --- S34.M011 ---
 # JP | そうさに こんらんを
@@ -156,7 +156,7 @@ to confuse
 the search
 {PAGE}
 Now, about
-motive...
+motive…
 
 --- S34.M012 ---
 # JP | この りょうきてきな
@@ -194,7 +194,7 @@ cornered.
 # JP | ・・・とにかく
 # JP | あきらめずに じけんを
 # JP | かいけつして みせようぜ<00>
-...Anyway,
+…Anyway,
 never quit,
 solve it!<00>
 
@@ -210,7 +210,7 @@ The case was
 all planned
 meticulously
 {PAGE}
-...One slip:
+…One slip:
 they left
 a cipher.
 
@@ -237,7 +237,7 @@ or no end.
 # JP | はんにんは この
 # JP | けいかく はんざいに
 # JP | こだわりすぎて
-...And just
+…And just
 my hunch:
 {PAGE}
 the culprit
@@ -264,7 +264,7 @@ I can't see
 any planning
 in this one.
 {PAGE}
-...But the
+…But the
 culprit knew
 the shortcut
 
@@ -280,7 +280,7 @@ This case
 itself isn't
 that hard.
 {PAGE}
-...And while
+…And while
 playing the
 crane game,
 

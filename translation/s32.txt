@@ -20,20 +20,20 @@ Gack!!
 # JP | ない・・・
 I-it's none
 of your
-business...
+business…
 
 --- S32.M003 ---
 # JP | ・・・すっごく
 # JP | きに なるなあ・・・
 Now I'm very
-curious...
+curious…
 
 --- S32.M004 ---
 # JP | ねえ ねえ・・・
 # JP |  おしえてよ
 # JP |  まあ いいや<0A>
 # JP | {R:00}
-Come on...
+Come on…
 Tell me
 Forget it<0A>
 {R:00}
@@ -46,7 +46,7 @@ Forget it<0A>
 # JP | いいか？
 # JP | ほかの コドモには
 # JP | ないしょ だぞ・・・
-Fine...
+Fine…
 Conan, yes?
 {PAGE}
 Okay? Keep
@@ -55,7 +55,7 @@ other kids
 
 --- S32.M006 ---
 # JP | ・・・ゴクリ・・・
-...Gulp...
+…Gulp…
 
 --- S32.M007 ---
 # JP | じつは これ
@@ -83,7 +83,7 @@ put it here.
 # JP | だから ないしょ だぞ
 But you all
 worked so
-hard...
+hard…
 {PAGE}
 How could I
 say so? Keep
@@ -121,7 +121,7 @@ right!?
 # JP | （や・・・ やっぱり
 # JP |  ないしょに して
 # JP |  おこう・・・）
-(S-sure...
+(S-sure…
 Better keep
 it secret)
 
@@ -129,7 +129,7 @@ it secret)
 # JP | ウム・・・
 # JP | コドモは すなおな
 # JP | ほうが いいぞ
-Hmm... Kids
+Hmm… Kids
 do best when
 obedient.
 
@@ -138,13 +138,13 @@ obedient.
 # JP | なくなってる・・・
 The owner's
 head is
-gone...
+gone…
 
 --- S32.M016 ---
 # JP | （そう いうと
 # JP |  おもったよ・・・）
 (Knew you'd
-say that...)
+say that…)
 
 --- S32.M017 ---
 # JP | （こうでも いわなきゃ
@@ -152,7 +152,7 @@ say that...)
 # JP |  もらえない もんな）
 (Say that or
 he won't let
-us out...)
+us out…)
 
 --- S32.M018 ---
 # JP | シナリオの オールクリア
@@ -187,7 +187,7 @@ that is who
 I admire
 {R:0F}
 {R:02}
-...!?
+…!?
 
 --- S32.M020 ---
 # JP | やべえっ！
@@ -199,7 +199,7 @@ to hide!
 # JP | ふう・・・
 # JP | コナンくん どこへ
 # JP | いっちゃったのかしら？
-Hmm... where
+Hmm… where
 did Conan
 go off to?
 
@@ -215,7 +215,7 @@ around?
 # JP | あ・・・ うん
 # JP | コナンくんも ここに
 # JP | くるはず なんだけど
-Oh... Conan
+Oh… Conan
 should be
 coming too.
 
@@ -242,10 +242,10 @@ go!
 # JP | もういっかい
 # JP | かくれるぜ！
 Whew, that
-scared me...
+scared me…
 {R:0F}
 {R:02}
-...!?
+…!?
 {PAGE}
 Uh-oh! Time
 to hide
@@ -259,13 +259,13 @@ again!
 # JP | へいわな いちにちに
 # JP | なりそーだな
 # JP | フン フン フン・・・
-Hum hum...
+Hum hum…
 No big cases
-today...
+today…
 {PAGE}
 Looks like a
 peaceful day
-Hum hum...
+Hum hum…
 
 --- S32.M028 ---
 # JP | あー あせった・・・
@@ -273,7 +273,7 @@ Hum hum...
 # JP | それじゃ ミニゲームで
 # JP | あおーぜ！！
 Phew, that
-was close...
+was close…
 {PAGE}
 Now let's go
 play some
@@ -309,7 +309,7 @@ that stuff.
 {R:02}
 Ask him?
  Thanks
- Actually...<0A>
+ Actually…<0A>
 {R:00}
 
 --- S32.M032 ---
@@ -338,7 +338,7 @@ Miss?
 # JP |  ぼっちゃん
 # JP |  2だいめ<0A>
 # JP | {R:00}
-Huh? Um...
+Huh? Um…
  Young sir
  Junior<0A>
 {R:00}
@@ -355,7 +355,7 @@ sir' always.
 # JP | （なるほどね・・・
 # JP |  それで
 # JP |  コドモあつかい か）
-(I see... So
+(I see… So
 he's treated
 like a kid)
 
@@ -377,20 +377,20 @@ What!?
 # JP | ・・・なーんて
 # JP | ウソ ウソ
 # JP | じょーだんよ
-...Kidding!
+…Kidding!
 It's a joke!
 
 --- S32.M040 ---
 # JP | （こっ
 # JP |  このひとって・・・）
 (Th-this
-person...)
+person…)
 
 --- S32.M041 ---
 # JP | はんにんが わかりました
 # JP | {R:08}
 # JP |  です！
 I know who
-did it...
+did it…
 {R:08}
 !

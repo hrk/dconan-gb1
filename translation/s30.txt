@@ -5,7 +5,7 @@
 --- S30.M000 ---
 # JP | ・・・
 # JP | あ あれ！？
-...
+…
 H-huh!?
 
 --- S30.M001 ---
@@ -14,7 +14,7 @@ H-huh!?
 # JP | {PAGE}
 # JP | まるで いみが
 # JP | わからねーじゃ ねーか！
-Hmph... What
+Hmph… What
 kind of code
 is this!
 {PAGE}
@@ -25,7 +25,7 @@ nothing!
 # JP | おっかしーなー・・・
 # JP | どこで
 # JP | まちがえたんだ！？
-Strange...
+Strange…
 Where did I
 go wrong!?
 
@@ -38,7 +38,7 @@ go wrong!?
 # JP | かんねん したら
 # JP | どうですか！？
 CULPRIT IS
-OKUBO...
+OKUBO…
 It's Okubo!!
 {PAGE}
 Now stop
@@ -49,9 +49,9 @@ confess!?
 # JP | フッ・・・
 # JP | たむらの ヤツ
 # JP | あじな マネを・・・
-Heh...
+Heh…
 That Tamura,
-nice move...
+nice move…
 
 --- S30.M005 ---
 # JP | この じけんは あんたの
@@ -125,9 +125,9 @@ dead?
 # JP | しかけの せっけいを
 # JP | している うちに
 # JP | おもしろく なってきてさ
-...I failed.
+…I failed.
 The coaster
-trick was...
+trick was…
 {PAGE}
 Designing it
 got fun, see
@@ -152,22 +152,22 @@ for police.
 # JP | な・・・ なんて ヤツだ
 # JP | ふてぶてしいのか
 # JP | キモが すわってるのか
-Nervy guy...
+Nervy guy…
 Brazen? Or
 just calm?
 
 --- S30.M012 ---
 # JP | ・・・まさか そんな
 # JP | りゆうが あったなんて
-...To think
+…To think
 that was his
-reason...
+reason…
 
 --- S30.M013 ---
 # JP | ・・・しかし おおくぼ
 # JP | らしいと いえば
 # JP | らしいか・・・
-...Still,
+…Still,
 that's very
 like Okubo.
 
@@ -175,9 +175,9 @@ like Okubo.
 # JP | ホントに・・・
 # JP | どうしようも ない
 # JP | ひと よね・・・<00>
-Honestly...
+Honestly…
 He's a lost
-cause...<00>
+cause…<00>
 
 --- S30.M015 ---
 # JP | これを みて ください
@@ -231,7 +231,7 @@ poster.
 # JP | だったんですよ
 And the '!'
 riddle Taeko
-knew of...
+knew of…
 {PAGE}
 was the key
 to solve the
@@ -252,13 +252,13 @@ it now.
 # JP |  ぼくらの・・・
 # JP |  おおきなゆめは・・・<0A>
 # JP | {R:00}
-Now then...
+Now then…
 Which phrase
 do I start?
 {PAGE}
 Which one?
- 'Our...'
- 'Big...'<0A>
+ 'Our…'
+ 'Big…'<0A>
 {R:00}
 
 --- S30.M021 ---
@@ -279,7 +279,7 @@ Is this OK?
 
 --- S30.M023 ---
 # JP | ふう・・・
-Phew...
+Phew…
 
 --- S30.M024 ---
 # JP | ・・・まいったな
@@ -313,9 +313,9 @@ letter.
 # JP | すると おわってしまう
 28 digits;
 2 digits per
-letter...
+letter…
 {PAGE}
-...After 14
+…After 14
 inputs it
 ends.
 
@@ -331,7 +331,7 @@ If you think
 you're done,
 choose ED 18
 {PAGE}
-...It's the
+…It's the
 key proof,
 so go slow.
 
@@ -343,11 +343,11 @@ so go slow.
 # JP | ふざけやがって・・・
 # JP | そこまでして オレを
 # JP | はんにんに したいのか
-Hmph... you
+Hmph… you
 just typed
 random bits,
 {PAGE}
-Damn you...
+Damn you…
 You want me
 as culprit?
 
@@ -370,12 +370,12 @@ it's Okubo.
 --- S30.M030 ---
 # JP | たえこ！！ おまえ・・・
 Taeko!!
-You...
+You…
 
 --- S30.M031 ---
 # JP | ・・・いいかげんに
 # JP | あきらめたら？
-...Why not
+…Why not
 give up now?
 
 --- S30.M032 ---
@@ -390,6 +390,6 @@ like you.
 # JP | フン・・・
 # JP | おまえに いわれちゃ
 # JP | かなわねーな・・・
-Heh... From
+Heh… From
 you, I can't
-argue...
+argue…

@@ -18,7 +18,7 @@ Nap time for
 Uncle…
 {R:0F}
 {R:02}
-...Huh!?
+…Huh!?
 
 --- S05.M002 ---
 # JP | ハーッハッハ！
@@ -36,7 +36,7 @@ case this is
 {T:02,00}
 The culprit
 stayed with
-the owner...
+the owner…
 
 --- S05.M003 ---
 # JP | たむらさん！
@@ -62,7 +62,7 @@ Playing dumb
 is useless.
 Only you fit
 {PAGE}
-Now then...
+Now then…
 Until guards
 find us here
 
@@ -93,7 +93,7 @@ feels wrong…<00>
 # JP | ・・・
 Time to put
 Uncle to
-sleep...
+sleep…
 
 --- S05.M010 ---
 # JP | {R:0F}
@@ -105,15 +105,15 @@ sleep...
 {R:0F}
 {R:07}
 Pshh!
-...<0F>
+…<0F>
 {R:08}
 Poke!
 
 --- S05.M011 ---
 # JP | ふにゃ・・・？
 # JP | ・・・ZZZ・・・
-Huh...?
-...ZZZ...
+Huh…?
+…ZZZ…
 
 --- S05.M012 ---
 # JP | はんにんが わかりました
@@ -167,7 +167,7 @@ real family!
 --- S05.M017 ---
 # JP | ・・・って ことは
 # JP | オレの すいりミス！？<00>
-...Meaning
+…Meaning
 my deduction
 was wrong!?<00>
 
@@ -208,8 +208,8 @@ kids know!
 # JP | ・・・あ あれ！？
 # JP | いない・・・
 Now, confess
-...Huh!?
-Gone...
+…Huh!?
+Gone…
 
 --- S05.M024 ---
 # JP | たえこも みずほも
@@ -231,7 +231,7 @@ terrible!
 --- S05.M027 ---
 # JP | な・・・
 # JP | なんだって！？<00>
-W-what...
+W-what…
 Say what!?<00>
 
 --- S05.M028 ---
@@ -440,13 +440,13 @@ alerted the
 {PAGE}
 police. They
 asked us a
-lot, but...
+lot, but…
 
 --- S05.M045 ---
 # JP | ひ・・・ ひとが
 # JP | ホラーハウスの なかで
 # JP | しんでるわ！ 3にんも！
-P-people...
+P-people…
 Three bodies
 in the house
 

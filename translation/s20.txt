@@ -8,7 +8,7 @@
 # JP | {R:08}
 # JP | だ！
 I know who
-did it...
+did it…
 {R:08}
 !
 
@@ -20,7 +20,7 @@ What!?
 # JP | だって おまえ・・・
 # JP | あのひとは しんでるって
 # JP | いったじゃ ねーか！
-But you...
+But you…
 said they
 were dead!
 
@@ -52,13 +52,13 @@ here. Look!
 # JP | かべから
 # JP | なにか ころがって・・・
 Huh? Out of
-the wall...
+the wall…
 rolling out!
 
 --- S20.M007 ---
 # JP | え・・・！？
 # JP | きゃあああっ！！
-Huh...!?
+Huh…!?
 Eeeek!!
 
 --- S20.M008 ---
@@ -88,7 +88,7 @@ You did it!
 # JP | はいて もらおうか！
 Some things
 are unclear,
-but...
+but…
 {PAGE}
 Now, before
 Uncle, spill
@@ -98,7 +98,7 @@ it all!
 # JP | ・・・こんな ところに
 # JP | よびだして なにかと
 # JP | おもえば・・・
-...Calling
+…Calling
 me out here
 for this?
 
@@ -106,7 +106,7 @@ for this?
 # JP | ・・・おまえら
 # JP | いいかげんに しないと
 # JP | ほんきで おこるぞ
-...Knock it
+…Knock it
 off, or I'll
 get angry.
 
@@ -158,18 +158,18 @@ a scolding.
 # JP | していた らしい・・・<00>
 Looks like I
 misjudged
-things...<00>
+things…<00>
 
 --- S20.M018 ---
 # JP | ホントなの？
 # JP | コナンくん・・・
 Really?
-Conan...
+Conan…
 
 --- S20.M019 ---
 # JP | ・・・ああ
 # JP | まちがい ない
-...Yeah.
+…Yeah.
 No mistake.
 
 --- S20.M020 ---
@@ -178,7 +178,7 @@ No mistake.
 # JP | だいじょうぶ かよ・・・
 But will we
 be okay on
-our own...?
+our own…?
 
 --- S20.M021 ---
 # JP | や やっぱり おとなの
@@ -186,7 +186,7 @@ our own...?
 # JP | きた ほうが・・・
 Maybe we
 should fetch
-an adult...
+an adult…
 
 --- S20.M022 ---
 # JP | コドモの いうことなんて
@@ -196,7 +196,7 @@ an adult...
 # JP | おい！ きいてんだろ！？
 # JP | しんはんにん！！
 Adults won't
-listen...
+listen…
 Ready? Go!
 {PAGE}
 Hey! I know
@@ -211,7 +211,7 @@ me, killer!!
 # JP | でてきて せつめいして
 # JP | もらおうか！！
 # JP | たむらさん！！
-...I'm still
+…I'm still
 unsure of a
 few things.
 {PAGE}
@@ -225,7 +225,7 @@ Mr. Tamura!!
 # JP | ぼうやたち・・・
 Oh!?
 What's up,
-boys...?
+boys…?
 
 --- S20.M025 ---
 # JP | とぼけんなよ
@@ -246,7 +246,7 @@ saying!?
 # JP | いいかげんに・・・
 Y-you jerk!!
 Enough of
-this...
+this…
 
 --- S20.M028 ---
 # JP | それは こっちの
@@ -261,7 +261,7 @@ line, boys
 {PAGE}
 To accuse me
 on such weak
-deduction...
+deduction…
 
 --- S20.M029 ---
 # JP | ぼうやたちの おじさんが
@@ -281,7 +281,7 @@ W-what!?
 # JP | まえに つれていき
 We then took
 Tamura to
-Uncle and...
+Uncle and…
 
 --- S20.M032 ---
 # JP | いちぶしじゅう せつめい
@@ -316,10 +316,10 @@ much later,
 # JP | だったのに・・・<00>
 By then,
 Tamura had
-vanished...
+vanished…
 {PAGE}
-Damn it...
-So close...<00>
+Damn it…
+So close…<00>
 
 --- S20.M035 ---
 # JP | つまり あんたは
@@ -347,7 +347,7 @@ used it!
 # JP | なにするか わかんねーな
 Killing even
 Taeko, who
-knew it...
+knew it…
 {PAGE}
 Meek guys
 like you can
@@ -363,7 +363,7 @@ Mr. Tamura!!
 # JP | クックック・・・
 # JP | そこまで わかるとは
 # JP | こぞう なにもんだ？
-Heh heh...
+Heh heh…
 Clever. Who
 are you?
 
@@ -382,7 +382,7 @@ A detective!
 # JP | おまえらが ぬけみちを
 # JP | みつけた ときには
 # JP | さすがに あせったよ
-Hmph... took
+Hmph… took
 you for kids
 and relaxed.
 {PAGE}
@@ -400,7 +400,7 @@ rattled me.
 # JP | しめてたのさ
 Sorry, but I
 never meant
-to kill...
+to kill…
 {PAGE}
 But before I
 knew it, I'd
@@ -430,9 +430,9 @@ reveal it.
 # JP | あとは おまえらが
 # JP | きえて くれれば
 # JP | いい だけだ！
-Oh well...
+Oh well…
 What's done
-is done...
+is done…
 {PAGE}
 Now I just
 need you
@@ -469,6 +469,6 @@ there!!
 # JP | じゃ・・・ じゃあ
 # JP | やっぱり
 # JP | しんで・・・！？<00>
-T-then...
+T-then…
 they really
-died...!?<00>
+died…!?<00>

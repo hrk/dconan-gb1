@@ -10,9 +10,9 @@
 # JP | とにかく こちらでも
 # JP | ゆくえ ふめいに なった
 # JP | ひとを さがして みよう
-Hmm... the
+Hmm… the
 body we saw
-vanished...
+vanished…
 {PAGE}
 Anyway, we
 search for
@@ -32,7 +32,7 @@ on the case,
 {PAGE}
 but learned
 nothing. It
-went cold...<00>
+went cold…<00>
 
 --- S31.M002 ---
 # JP | ・・・たむらは
@@ -56,7 +56,7 @@ later.
 # JP | なく・・・
 Tamura isn't
 expected to
-recover...
+recover…
 
 --- S31.M004 ---
 # JP | もうりくん こまるよ
@@ -70,7 +70,7 @@ Mouri, don't
 blame people
 w/o proof!
 {PAGE}
-...Some are
+…Some are
 missing, so
 we'll go on.
 
@@ -80,7 +80,7 @@ we'll go on.
 # JP | たすけられたが・・・
 Later the
 police saved
-us, but...
+us, but…
 
 --- S31.M006 ---
 # JP | わたしは キミたちを
@@ -90,29 +90,29 @@ us, but...
 # JP | したもんだ
 # JP | かわいそうに・・・
 I misjudged
-you kids...
+you kids…
 {R:0C}
 How cruel,
 what you did
-How sad...
+How sad…
 
 --- S31.M007 ---
 # JP | あら・・・ めずらしく
 # JP | すなお なのね
 # JP | ねつでも あるのかしら？
-Oh... how
+Oh… how
 honest! Have
 a fever?
 
 --- S31.M008 ---
 # JP | （オイ オイ・・・）
-(Oh boy...)
+(Oh boy…)
 
 --- S31.M009 ---
 # JP | もう・・・
 # JP | どうして そういうこと
 # JP | いうの？
-Honestly...
+Honestly…
 Why say such
 a thing?
 
@@ -128,7 +128,7 @@ hunting?
 # JP | （うーん・・・
 # JP |  なんて いおう・・・）
 # JP | じつは ユーレイがね
-(Hmm... what
+(Hmm… what
  do I say?)
 Well, ghosts
 
@@ -168,7 +168,7 @@ possess you!
 # JP | もらった おかしが・・・
 Sis Ran gave
 me candy in
-my pocket...
+my pocket…
 
 --- S31.M017 ---
 # JP | サンキュー！！
@@ -183,7 +183,7 @@ a good guy!!
 # JP | いって ねーのに・・・
 # JP | あーあ くっちまった
 I never said
-you could...
+you could…
 He ate it.
 
 --- S31.M019 ---
@@ -192,13 +192,13 @@ He ate it.
 # JP | おこってるんだ・・・
 A very risky
 case is on
-right now...
+right now…
 
 --- S31.M020 ---
 # JP | そうですか・・・
 # JP | あぶない ことは
 # JP | オトナに まかせましょう
-I see...
+I see…
 Leave danger
 to adults.
 
@@ -232,7 +232,7 @@ hunting too?
 # JP | まあ いいや
 # JP | ボクも いっしょに
 # JP | いって あげますよ
-Oh well...
+Oh well…
 I'll come
 along.
 
@@ -296,7 +296,7 @@ let's go!!
 --- S31.M031 ---
 # JP | ・・・ったく なら
 # JP | じゃま するなよな
-...Tch, then
+…Tch, then
 stay out of
 the way.
 
@@ -305,14 +305,14 @@ the way.
 # JP | なんだ この はこ・・・
 Hm?
 What's with
-this box...
+this box…
 
 --- S31.M033 ---
 # JP | ずいぶん おおきな
 # JP | にもつ だね
 # JP | なにが はいってるのかな
 What a big
-package...
+package…
 What's in?
 
 --- S31.M034 ---
@@ -320,7 +320,7 @@ What's in?
 # JP | ありますよ
 # JP | えーっと・・・
 It's written
-here. Um...
+here. Um…
 
 --- S31.M035 ---
 # JP | でぐちに あたらしく
@@ -371,7 +371,7 @@ No corners!
 --- S31.M040 ---
 # JP | あーん・・・
 # JP | もう うごかせないよ
-Aww...
+Aww…
 It won't
 budge now.
 
@@ -381,7 +381,7 @@ budge now.
 # JP | だれだよ まったく・・・
 I said no
 corners! Who
-did that...?
+did that…?
 
 --- S31.M042 ---
 # JP | ボ ボクじゃ
@@ -392,7 +392,7 @@ N-not me!
 # JP | チッ まいったな・・・
 # JP | いいよ もう
 # JP | ここから でようぜ
-Tch... fine,
+Tch… fine,
 let's just
 get out.
 
@@ -444,7 +444,7 @@ it our all!
 # JP | そうか・・・
 # JP | わざわざ ありがとな
 # JP | ごくろうさん
-I see...
+I see…
 Thanks for
 the trouble.
 
@@ -452,6 +452,6 @@ the trouble.
 # JP | ん・・・？ あの
 # JP | そそくさと した たいど
 # JP | なんか へんだな・・・
-Hm...? That
+Hm…? That
 hurried way
-seems odd...
+seems odd…

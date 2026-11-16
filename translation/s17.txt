@@ -6,7 +6,7 @@
 # JP | ・・・じょせい どうしの
 # JP | わの なかに なんて
 # JP | はいれないよ・・・
-...I can't
+…I can't
 break into a
 women's chat
 
@@ -60,7 +60,7 @@ act together
 # JP | （なに かんがえてんだ
 # JP |  おめーら・・・）
 (What's with
-them...?)
+them…?)
 
 --- S17.M006 ---
 # JP | みずほさんと
@@ -94,18 +94,18 @@ Wanna hear?
 # JP | ・・・なことが あって
 You see,
 they started
-dating...
+dating…
 {PAGE}
-...so then
-...it was...
-...and stuff
+…so then
+…it was…
+…and stuff
 
 --- S17.M008 ---
 # JP | も・・・ もう いいよ
 # JP | あゆみちゃん・・・
 # JP | （わ わからねえ・・・）
-E-enough...
-Ayumi...
+E-enough…
+Ayumi…
 (I-I'm lost)
 
 --- S17.M009 ---
@@ -121,14 +121,14 @@ telling you!
 # JP | そんなに いいものじゃ
 # JP | ないのよ もう・・・
 Oh, stop,
-I'm shy...
+I'm shy…
 It's nothing
 
 --- S17.M011 ---
 # JP | え・・・？
 # JP | ・・・なにが？
-Huh...?
-...What?
+Huh…?
+…What?
 
 --- S17.M012 ---
 # JP | え？ あ・・・
@@ -144,7 +144,7 @@ Need me?
 # JP | あるんだけど・・・
 Miss, I'd
 like to ask
-something...
+something…
 
 --- S17.M014 ---
 # JP | あら なにかしら？
@@ -169,7 +169,7 @@ the maze?
 # JP | えーっと・・・
 # JP | そうね オーナーだわ
 Who knows it
-well? Um...
+well? Um…
 The owner.
 
 --- S17.M017 ---
@@ -221,10 +221,10 @@ knows most.
 # JP | りゆうは・・・？
 Maze experts
 Taeko and
-the owner...<0D>
+the owner…<0D>
 Why were
 those two
-killed...?
+killed…?
 
 --- S17.M021 ---
 # JP | それに めいろに
@@ -235,17 +235,17 @@ killed...?
 # JP | ものは いったい・・・？
 And the tie
 pin found in
-the maze...
+the maze…
 {PAGE}
 What could
 all this
-mean...?
+mean…?
 
 --- S17.M022 ---
 # JP | もうすこし なんだ・・・
 # JP | おちついて かんがえて
 # JP | みれば わかるかも・・・
-So close...
+So close…
 Think calmly
 and I'll see
 
@@ -253,7 +253,7 @@ and I'll see
 # JP | えっ！？ や やだ・・・
 # JP | コドモが きにする
 # JP | ことじゃ ないのよ
-Huh!? Oh...
+Huh!? Oh…
 Kids needn't
 worry!
 
@@ -300,7 +300,7 @@ is a shock,
 {PAGE}
 I want her
 to forget
-for now...
+for now…
 
 --- S17.M028 ---
 # JP | きみたちの おかげだよ
@@ -321,7 +321,7 @@ I'm so happy
 to meet you
 all today.
 {PAGE}
-Oh, right...
+Oh, right…
 Ayumi showed
 me before:
 
@@ -335,22 +335,22 @@ me before:
 # JP | おぼえてるんだけど・・・
 That tie pin
 I've seen it
-somewhere...
+somewhere…
 {PAGE}
-...It isn't
+…It isn't
 Daddy's, I
-know that...
+know that…
 
 --- S17.M031 ---
 # JP | みどりさんが みた
 # JP | ことが ある・・・？
 Midori has
-seen it...?
+seen it…?
 
 --- S17.M032 ---
 # JP | ・・・！！
 # JP | そういう ことか！！
-...!!
+…!!
 That's it!!
 
 --- S17.M033 ---
@@ -359,13 +359,13 @@ That's it!!
 # JP | あのね・・・
 Everyone!!
 Listen up!
-You see...
+You see…
 
 --- S17.M034 ---
 # JP | あゆみちゃん・・・
 # JP | それよりも はなしが
 # JP | あるんだ・・・
-Ayumi...
+Ayumi…
 I need to
 talk to you
 
@@ -374,7 +374,7 @@ talk to you
 # JP |  たのしい？
 # JP |  ネクタイピンは？<0A>
 # JP | {R:00}
-...W-what?
+…W-what?
  Fun?
  Tie pin?<0A>
 {R:00}
@@ -384,7 +384,7 @@ talk to you
 # JP | ・・・はなしって
 # JP | それだけ？
 Yeah, it's
-fun! ...Is
+fun! …Is
 that all?
 
 --- S17.M037 ---
@@ -398,7 +398,7 @@ it safe!
 --- S17.M038 ---
 # JP | ・・・それ ちょっと
 # JP | かして くれる？
-...Can I
+…Can I
 borrow it?
 
 --- S17.M039 ---
@@ -424,7 +424,7 @@ it out?
 # JP | ああ・・・
 # JP | わかったんだ この
 # JP | じけんの なぞが・・・
-Yeah...
+Yeah…
 I've solved
 the mystery
 
@@ -432,4 +432,4 @@ the mystery
 # JP | たえこさんは
 # JP | しんでいる・・・
 Taeko is
-dead...
+dead…

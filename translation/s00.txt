@@ -466,7 +466,7 @@ ahead.
 # JP | も もうしわけ
 # JP | ありません・・・
 I-I'm so
-sorry...
+sorry…
 
 --- S00.M034 ---
 # JP | なんだったんだ？
@@ -480,7 +480,7 @@ Oh well.
 # JP | なんだ・・・
 # JP | あそばせて くれるんじゃ
 # JP | なかったんですね
-Huh...
+Huh…
 I thought we
 could play.
 
@@ -495,7 +495,7 @@ so boring!
 # JP | してたのに・・・
 # JP | ざんねんだね コナンくん
 I'd been so
-excited...
+excited…
 {PAGE}
 Too bad,
 Conan!
@@ -504,7 +504,7 @@ Conan!
 # JP | はは・・・ そうだね
 # JP | （おめーらと いっしょに
 # JP |  してほしく ねーよ）
-Heh... yeah.
+Heh… yeah.
 (Don't count
 me in, guys)
 
@@ -545,7 +545,7 @@ in a mirror!
 # JP | {R:13}
 # JP | {R:00}
 {C:00}
-Heh...
+Heh…
 Not bad!
 How's this?
 {PAGE}

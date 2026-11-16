@@ -11,7 +11,7 @@ It's over!!
 --- S21.M001 ---
 # JP | クックック・・・
 # JP | こんどこそ おわりだな
-Heh heh...
+Heh heh…
 This is the
 end for you
 
@@ -27,9 +27,9 @@ soccer ball…
 # JP | よーし・・・ シューズの
 # JP | しゅつりょくを
 # JP | あげて・・・
-OK... boost
+OK… boost
 the shoes'
-power...
+power…
 
 --- S21.M004 ---
 # JP | てめーの こんじょう
@@ -52,8 +52,8 @@ Guaah!!
 --- S21.M006 ---
 # JP | ふう・・・
 # JP | あぶなかったぜ・・・<00>
-Phew...
-Close one...<00>
+Phew…
+Close one…<00>
 
 --- S21.M007 ---
 # JP | やったー！！
@@ -73,7 +73,7 @@ You jerk!!
 # JP | いけませんよ・・・
 Genta!!
 No violence,
-please...
+please…
 
 --- S21.M010 ---
 # JP | ・・・こうして
@@ -83,9 +83,9 @@ please...
 # JP | のこった ものは
 # JP | ぜんいん ぶじに
 # JP | かえることが できた
-...And so we
+…And so we
 beat Tamura,
-and...
+and…
 {PAGE}
 All who were
 left made it
@@ -110,14 +110,14 @@ Boys!'<00>
 --- S21.M012 ---
 # JP | あわわわ・・・
 # JP | こ ころさないで・・・
-Eeep...
+Eeep…
 D-don't kill
-me...
+me…
 
 --- S21.M013 ---
 # JP | クックック・・・
 # JP | こんどこそ おわりだな
-Heh heh...
+Heh heh…
 This is the
 end for you
 
@@ -145,13 +145,13 @@ Awesome!!
 
 --- S21.M018 ---
 # JP | つ・・・ つえー・・・
-So strong...
+So strong…
 
 --- S21.M019 ---
 # JP | か・・・
 # JP | かっこいー・・・
 S-so
-cool...
+cool…
 
 --- S21.M020 ---
 # JP | みんな！！
@@ -166,7 +166,7 @@ Are you OK!?
 # JP | {PAGE}
 # JP | ぜんいん ぶじ
 # JP | けいさつに たすけられた
-...Thanks to
+…Thanks to
 Ran, all of
 us were safe
 {PAGE}
@@ -184,9 +184,9 @@ rescue.
 # JP | ホントに たすかったぜ<00>
 Ran blushed
 at all the
-praise...
+praise…
 {PAGE}
-Ran... you
+Ran… you
 really saved
 us all.<00>
 
@@ -244,13 +244,13 @@ the police.
 # JP | はやく もとの
 # JP | からだに
 # JP | もどりたいぜ・・・<00>
-Honestly...
+Honestly…
 Being a kid
 is so hard.
 {PAGE}
 I want my
 real body
-back soon...<00>
+back soon…<00>
 
 --- S21.M031 ---
 # JP | ホールは だめだ！！
@@ -278,16 +278,16 @@ him!!
 --- S21.M033 ---
 # JP | クックック・・・
 # JP | あきらめるんだな
-Heh heh...
+Heh heh…
 Give up.
 
 --- S21.M034 ---
 # JP | ・・・そ そうだ！！
 # JP | あがさ はかせが
 # JP | いってたっけ・・・
-...A-ha!!
+…A-ha!!
 Dr. Agasa
-once said...
+once said…
 
 --- S21.M035 ---
 # JP | これは しんしゅく
@@ -307,9 +307,9 @@ shrinks it!
 # JP | よーし・・・
 # JP | こいつは つかえるかも
 # JP | ・・・
-OK...
+OK…
 This might
-work...
+work…
 
 --- S21.M038 ---
 # JP | ん・・・？ その
@@ -319,11 +319,11 @@ work...
 # JP | クックック・・・
 # JP | ムダだ ムダだ！！
 # JP | それっ！！
-Hm...?
+Hm…?
 You'd tie me
 with these?
 {PAGE}
-Heh heh...
+Heh heh…
 Useless!
 Take that!!
 
@@ -331,14 +331,14 @@ Take that!!
 # JP | ああっ！！
 # JP | こいつ・・・！！
 Aaah!!
-You...!!
+You…!!
 
 --- S21.M040 ---
 # JP | ど・・・ どうしよう
 # JP | とられちゃったよ・・・
 What do we
 do? He took
-it away...
+it away…
 
 --- S21.M041 ---
 # JP | ほう・・・
@@ -348,11 +348,11 @@ it away...
 # JP | ・・・しかし
 # JP | つかえなければ タダの
 # JP | ガラクタだなあ！！
-Hoh...
+Hoh…
 A device in
-here too...
+here too…
 {PAGE}
-...But if I
+…But if I
 can't use it
 it's scrap!!
 
@@ -389,6 +389,6 @@ daughter!!
 # JP | え？ いや・・・
 # JP | そんな・・・
 # JP | それほどでも・・・
-Huh? Oh...
-No... it was
-nothing...
+Huh? Oh…
+No… it was
+nothing…
