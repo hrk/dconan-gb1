@@ -34,8 +34,7 @@ my forte!
 # JP | また とれなかった
 # JP | ・・・
 Awww…
-Lost again
-…
+Lost again…
 
 --- S04.M005 ---
 # JP | でもね このゲーム
@@ -77,26 +76,29 @@ I see.
 # JP | わたしは
 The owner
 disappeared
-as you left
+around the
 {PAGE}
-He followed
-you, and I
+time you
+were out of
+sight. He
+{PAGE}
+went after
+you, and I…
 
 --- S04.M009 ---
 # JP | すこし たってから
 # JP | オーナーを おいかけて
 # JP | いったのですが・・・
+A bit later
 I went after
-him a bit
-later, but…
+him, but…
 
 --- S04.M010 ---
 # JP | パパ・・・
 # JP | だいじょうぶ かしら
 # JP | ・・・
-Daddy…
-Is he okay?
-…
+Daddy… Is he
+okay?…
 
 --- S04.M011 ---
 # JP | だいじょうぶだよ みどり
@@ -114,11 +116,15 @@ will turn up
 # JP | いなくなって くれれば
 # JP | オレは たすかるけどな
 Where'd the
+hell did the
 owner go…?
 {PAGE}
 Well, if he
-stayed gone,
-I'd be safe.
+stays miss-
+ing, that'd
+{PAGE}
+suit me just
+fine.
 
 --- S04.M013 ---
 # JP | なにしろ ひどい
@@ -128,9 +134,9 @@ I'd be safe.
 # JP | おっと！ オレが
 # JP | こんなこと いったなんて
 # JP | もうりさんには いうなよ
-He's pushing
-a blind date
-with a hag…
+He's setting
+me up with
+real uglies…
 {PAGE}
 Oops! Don't
 tell Mouri I
@@ -139,8 +145,8 @@ said that!
 --- S04.M014 ---
 # JP | ・・・ここは
 # JP | かんけい なさそうだ
-…Nothing
-of note here
+… Nothing of
+note here.
 
 --- S04.M015 ---
 # JP | オレと おおくぼは
@@ -149,24 +155,27 @@ of note here
 # JP | いっしょに もちばで
 # JP | てんけん していたんだよ
 # JP | でも そんなことより
-Okubo and I
-were on our
-rounds when
+When the
+owner disap-
+peared, I
 {PAGE}
-the owner
-vanished.
-But anyway,
+was checking
+an area with
+Okubo… but…
 
 --- S04.M016 ---
 # JP | ほかを てんけんしていた
 # JP | たえこさんと みずほが
 # JP | みあたらないんだ
-Taeko and
+… Taeko and
 Mizuho were
-elsewhere,
+checking
 {PAGE}
-and neither
-is anywhere.
+another area
+and they're
+nowhere to
+{PAGE}
+be found!
 
 --- S04.M017 ---
 # JP | きゃあああっ！！
@@ -185,7 +194,7 @@ What is it!?
 # JP | くびが ない・・・
 The owner's
 head is
-gone…
+missing…
 
 --- S04.M020 ---
 # JP | とうさん・・・
@@ -207,11 +216,14 @@ Huh!?
 # JP | や やっぱり これは
 # JP | ぼちを つぶした
 # JP | のろい なんだ・・・！！
-I knew it!
+J-just as I
+thought!
 It's a curse
-for razing
 {PAGE}
-the graves!!
+for destroy-
+ing the
+graveyard!
+
 
 --- S04.M024 ---
 # JP | たむらさん
@@ -223,11 +235,11 @@ the graves!!
 # JP | さつがい したのです
 Mr. Tamura,
 calm down.
-It's a case.
+This is a
 {PAGE}
-Someone has
-murdered Mr.
-Nobuhara.
+case: some-
+one murdered
+the owner.
 
 --- S04.M025 ---
 # JP | もうりさん！
@@ -244,21 +256,20 @@ Actually…
 # JP | ウーム・・・
 # JP | まさか とは おもうが
 # JP | ・・・
-What!?
-Two women
-are gone!?
+What!? Two
+women have
+disappeared?
 {PAGE}
 {T:02,00}
-Hmm…
-I hope not,
-but…
+Hmm… I hope
+not, but…
 
 --- S04.M027 ---
 # JP | なんだよ その
 # JP | まさかってのは・・・
 What do you
-mean by 'I
-hope not'?
+mean by "I
+hope not"?
 
 --- S04.M028 ---
 # JP | ころされて いるか
@@ -271,9 +282,13 @@ or maybe…
 # JP | まさか たえこさんや
 # JP | みずほが はんにんだと
 # JP | いうのか！？
-So Taeko or
-Mizuho is
-the killer!?
+You aren't
+meaning to
+say that one
+{PAGE}
+of them has
+to be the
+culprit!?
 
 --- S04.M030 ---
 # JP | あるいは と
@@ -283,13 +298,13 @@ the killer!?
 # JP | みんなで てわけして
 # JP | いなくなった ひとたちを
 # JP | さがしましょう
-I just said
-'or', that's
+I only said
+"or", that's
 all. Anyway,
 {PAGE}
 Let's split
-up and find
-the missing.
+up and look
+for them.
 
 --- S04.M031 ---
 # JP | おっちゃんの いうように
@@ -299,13 +314,13 @@ the missing.
 # JP | だとすると はんにんは
 # JP | どうやって あんなに
 # JP | たんじかんで
-He's right:
-no curse,
-it's murder.
+He's right,
+this is no
+curse; it's
 {PAGE}
-Then how did
-the culprit,
-so quickly
+murder! How
+was the cul-
+prit able to
 
 --- S04.M032 ---
 # JP | オーナーの くびを
@@ -317,7 +332,8 @@ so quickly
 # JP | かんがえてみる
 # JP | ひつようが あるな
 behead the
-owner?
+owner so
+quickly?
 {PAGE}
 {R:0F}
 {R:02}
@@ -341,8 +357,9 @@ on!?
 --- S04.M035 ---
 # JP | ・・・ここは
 # JP | かんけい なさそうだ
-…Nothing
-of note here
+… This place
+doesn't seem
+related.
 
 --- S04.M036 ---
 # JP | と とうさん・・・
@@ -362,7 +379,7 @@ How awful…
 
 --- S04.M039 ---
 # JP | ・・・オーナー
-…Owner
+… Owner
 
 --- S04.M040 ---
 # JP | だ・・・
@@ -373,7 +390,7 @@ M-Master…
 # JP | まったく・・・
 # JP | せわの やける
 # JP | おんなども だぜ
-Honestly…
+Good grief…
 Women are
 such a pain!
 
@@ -398,7 +415,7 @@ well made…
 
 --- S04.M045 ---
 # JP | ・・・とうさん・・・
-…Father…
+… Father…
 
 --- S04.M046 ---
 # JP | ・・・やっぱり
@@ -407,13 +424,13 @@ well made…
 # JP | おまけに かいがいから
 # JP | ゆにゅうした あの
 # JP | ゾンビの にんぎょう
-…It's the
-graveyard
-curse…
+… It's the
+graveyard's
+curse… and…
 {PAGE}
-Worse, that
-zombie doll
-from abroad
+… that zom-
+bie doll we
+imported…
 
 --- S04.M047 ---
 # JP | ・・・それに あのはこ
@@ -423,13 +440,13 @@ from abroad
 # JP | わたしが あれほど
 # JP | はんたい したのに
 # JP | ・・・・・・・・・・
-…That box,
-old well…
-guillotine
+… and that
+box… the old
+well… the
 {PAGE}
-I argued so
-hard against
-it, yet…
+guillotine…
+I objected
+so strongly…
 
 --- S04.M048 ---
 # JP | ん？
@@ -450,7 +467,7 @@ it, yet…
 # JP | だれか きてくれ！！
 Hm? This
 doll looks
-kind of odd
+kinda weird…
 {PAGE}
 {T:00,01}
 {R:0F}
@@ -461,7 +478,7 @@ Ah! This is
 a real
 corpse…!?
 {PAGE}
-T-terrible!
+O-oh no!
 Somebody!
 Come quick!!
 
@@ -469,15 +486,15 @@ Come quick!!
 # JP | これは・・・
 # JP | いなくなった じょせいの
 # JP | うちの ひとりか？
-This is…
-one of the
-missing two?
+Is this… one
+of the miss-
+ing women?
 
 --- S04.M050 ---
 # JP | た たえこ・・・！？
 # JP | この ようふくは
 # JP | たえこの ものだ！！
-T-Taeko…!?
+Ta-Taeko…!?
 That outfit
 is Taeko's!!
 
@@ -493,12 +510,12 @@ Then…
 # JP | みずほも・・・！！
 If Taeko was
 killed, then
-Mizuho…!!
+Mizuho too…!
 
 --- S04.M053 ---
 # JP | いかん！！
 # JP | いそいで みずほさんを
 # JP | さがそう！！
-Damn!!
-We must find
-Mizuho now!!
+Damn!! We
+have to find
+Mizuho!!

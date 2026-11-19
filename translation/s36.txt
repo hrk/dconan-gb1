@@ -7,58 +7,62 @@
 # JP | この おばけの かんばん
 # JP | かわいーじゃん
 Horror House
-The ghost
-sign is cute
+The ghost is
+very cute.
 
 --- S36.M001 ---
 # JP | ジェットコースター か
 # JP | この かんばん
 # JP | こってるよな・・・
-Coaster Ride
-This sign is
-fancy…
+Coaster
+Quite a
+fancy sign…
 
 --- S36.M002 ---
 # JP | きょだい めいろ か
 # JP | ・・・けっこう ムチャな
 # JP | かんばん だよな これ
 Giant Maze
-…Bold sign
-this one is.
+That's quite
+a claim…
 
 --- S36.M003 ---
 # JP | ゲームセンター か
 # JP | わかりやすい
 # JP | かんばん だよな
-An arcade
-This sign is
-easy to read
+An arcade.
+Can't miss
+that sign.
 
 --- S36.M004 ---
 # JP | きっさしつ か
 # JP | レストランにも なる
 # JP | みたいだな・・・
-A cafe. It
-doubles as
-a restaurant
+A cafe. May
+double as a
+restaurant…
 
 --- S36.M005 ---
 # JP | しかけの あとだ・・・
 # JP | こまかい しくみは
 # JP | けいさつが しらべるよな
-Trap traces.
-Police check
-the workings
+The remains
+of a trap…
+I'll let the
+{PAGE}
+police fig-
+ure out the
+mechanism.
 
 --- S36.M006 ---
 # JP | ・・・いまは
 # JP | さわらないで おこう
-…Best not
-touch it now
+…Best not to
+touch it yet
 
 --- S36.M007 ---
 # JP | まずは みんなに
 # JP | はなしを きこう
-First, let's
-ask everyone
-about it.
+Let's first
+listen to
+everyone.

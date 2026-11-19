@@ -67,7 +67,7 @@ return.
 {PAGE}
 Work it well
 to win the
-prize…huh?
+prize… huh?
 
 --- S11.M005 ---
 # JP | それじゃ やってみるか
@@ -158,13 +158,18 @@ Failed that.
 # JP | {T:00,00}
 # JP | {R:00}
 {T:00,01}
-Th-this…!!
-Nile's Tear,
-priceless!?
+I-is… this
+the Tear of
+the Nile,
+{PAGE}
+worth sever-
+al hundred
+million yen?
 {PAGE}
 {T:00,02}
-…As if!
-Not here.
+…There's no
+way it could
+be here…
 {PAGE}
 {T:00,00}
 {R:00}
@@ -176,7 +181,7 @@ Not here.
 {T:00,00}
 A soccer
 ball might
-be useful.
+be useful…
 
 --- S11.M012 ---
 # JP | もう おわりか
@@ -185,12 +190,13 @@ be useful.
 # JP | {R:02}
 # JP | {R:07}
 # JP | 0てん・・・
-Is it over?
-Result:
+Is it over
+already? Got
 {R:09}
 {R:02}
 {R:07}
 0 points…
+
 
 --- S11.M013 ---
 # JP | {T:00,02}
@@ -321,15 +327,15 @@ you. Try it.<03>
 # JP | ふっふっふ・・・
 # JP | {R:0D}
 {T:01,01}
-Give that
-to me!
+Give me!
 {R:0C}
 {T:00,01}
-Sis Ran!?
-Where from!?
+Sis Ran!? 
+Wh-where did
+you co…!?
 {PAGE}
 {T:01,02}
-Heh heh…
+Heh heh heh…
 {R:0D}
 
 --- S11.M025 ---
@@ -344,12 +350,12 @@ Heh heh…
 # JP | {T:00,00}
 # JP | {R:00}
 {T:00,00}
-…What are
+… What are
 you doing
 with that?
 {PAGE}
 {T:01,02}
-Heh heh…
+Heh heh heh…
 Se-cret!
 {PAGE}
 {T:00,00}
@@ -465,13 +471,17 @@ Now then…
 # JP | Aボタンで ボールを
 # JP | はじいて リフティングだ
 # JP | どのくらい つづくかな
-Um… D-pad
-turns and
-moves me,
+Um… D-pad to
+turn and
+move me,
 {PAGE}
-A hits the
-ball: juggle
-how long?
+A to kick
+the ball:
+how long can
+{PAGE}
+I keep jug-
+gling it in
+the air?
 
 --- S11.M034 ---
 # JP | {R:00}
