@@ -111,6 +111,8 @@ def main():
         done = [m for m in got if (s_, m) in revised]
         tot += len(ids); hit += len(got); rev += len(done)
         bar = "#" * round(20 * len(got) / len(ids)) if ids else ""
+        if len(ids) == len(got): # colorize for visibility
+            bar = "\033[32m" + bar + "\033[0m"
         print("S%02d     %4d/%-4d  %-20s %4d/%-4d %5d" % (s_, len(got), len(ids), bar,
                                                       len(done), len(got), len(got) - len(done)))
         if a.missing and len(got) != len(ids):
