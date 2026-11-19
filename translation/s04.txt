@@ -145,7 +145,7 @@ said that!
 --- S04.M014 ---
 # JP | ・・・ここは
 # JP | かんけい なさそうだ
-… Nothing of
+…Nothing of
 note here.
 
 --- S04.M015 ---
@@ -167,7 +167,7 @@ Okubo… but…
 # JP | ほかを てんけんしていた
 # JP | たえこさんと みずほが
 # JP | みあたらないんだ
-… Taeko and
+…Taeko and
 Mizuho were
 checking
 {PAGE}
@@ -357,7 +357,7 @@ on!?
 --- S04.M035 ---
 # JP | ・・・ここは
 # JP | かんけい なさそうだ
-… This place
+…This place
 doesn't seem
 related.
 
@@ -379,7 +379,7 @@ How awful…
 
 --- S04.M039 ---
 # JP | ・・・オーナー
-… Owner
+…Owner
 
 --- S04.M040 ---
 # JP | だ・・・
@@ -415,7 +415,7 @@ well made…
 
 --- S04.M045 ---
 # JP | ・・・とうさん・・・
-… Father…
+…Father…
 
 --- S04.M046 ---
 # JP | ・・・やっぱり
@@ -424,11 +424,11 @@ well made…
 # JP | おまけに かいがいから
 # JP | ゆにゅうした あの
 # JP | ゾンビの にんぎょう
-… It's the
+…It's the
 graveyard's
 curse… and…
 {PAGE}
-… that zom-
+…that zom-
 bie doll we
 imported…
 
@@ -440,7 +440,7 @@ imported…
 # JP | わたしが あれほど
 # JP | はんたい したのに
 # JP | ・・・・・・・・・・
-… and that
+…and that
 box… the old
 well… the
 {PAGE}

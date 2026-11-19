@@ -350,7 +350,7 @@ Heh heh heh…
 # JP | {T:00,00}
 # JP | {R:00}
 {T:00,00}
-… What are
+…What are
 you doing
 with that?
 {PAGE}

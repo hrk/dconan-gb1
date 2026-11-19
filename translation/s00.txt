@@ -226,7 +226,7 @@ all today.
 # JP | {PAGE}
 # JP | せいびしの
 # JP | ほりぐち けんです
-… Nice to
+…Nice to
 meet you.
 {PAGE}
 I'm Ken
