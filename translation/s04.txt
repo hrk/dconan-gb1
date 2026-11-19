@@ -115,7 +115,7 @@ will turn up
 # JP | まあ このまま
 # JP | いなくなって くれれば
 # JP | オレは たすかるけどな
-Where'd the
+Where the
 hell did the
 owner go…?
 {PAGE}
@@ -200,7 +200,7 @@ missing…
 # JP | とうさん・・・
 # JP | だれが こんなことを
 # JP | ・・・
-Daddy…
+Father…
 Who would do
 this…?
 

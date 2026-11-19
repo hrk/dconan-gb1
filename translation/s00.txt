@@ -26,7 +26,7 @@ ment park.
 # JP | つきましては ぜひ
 # JP | あなたがたを
 # JP | しょうたい したいのです
-I always
+"I always
 follow your
 cases in the
 {PAGE}
@@ -48,7 +48,7 @@ you here.
 # JP | しょうたいじょう だった
 Please come
 along with
-everyone.
+everyone."
 {PAGE}
 {T:00,00}
 That's what
