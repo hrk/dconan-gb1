@@ -60,9 +60,9 @@ CARDS = [
  # Horror House
  (9, 'HO', L1_ROW, _start(6)), (10, 'RR', L1_ROW, _start(6) + 2), (11, 'OR', L1_ROW, _start(6) + 4),
  (12, 'HO', L2_ROW, _start(5)), (13, 'US', L2_ROW, _start(5) + 2), (14, 'E', L2_ROW, _start(5) + 4),
- # shared third line "MURDER CASE", needs a +1 to detach from left archway
- (15, 'MUR', L3_ROW, _start(11) + 1), (16, 'DER', L3_ROW, _start(11) + 3 + 1),
- (17, ' CA', L3_ROW, _start(11) + 6 + 1), (18, 'SE', L3_ROW, _start(11) + 9 + 1),
+ # shared third line "MURDER CASE"
+ (15, 'MUR', L3_ROW, (_start(11) + 1)), (16, 'DER', L3_ROW, (_start(11) + 1) + 3),
+ (17, ' CA', L3_ROW, (_start(11) + 1) + 6), (18, 'SE', L3_ROW, (_start(11) + 1) + 9),
  # Giant Maze
  (19, 'GIA', L1_ROW, _start(5)), (20, 'NT', L1_ROW, _start(5) + 3),
  (21, 'MA', L2_ROW, _start(4)), (22, 'ZE', L2_ROW, _start(4) + 2),

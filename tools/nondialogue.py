@@ -73,6 +73,8 @@ TILE_PATCHES = [
  ('password page: dakuten tile',      0x2EE30, 'ffff0000000000000000050505050000', PLAIN_PAGE),
  ('code label: handakuten tile',     0x2CF20, 'ffffff000000ff000207050502070000', 'ffffff000000ff000000000000000000'),
  ('code label: dakuten tile',         0x2CF30, 'ffffff000000ff000000050505050000', 'ffffff000000ff000000000000000000'),
+ ('mark glyph: dakuten (font 0x0B)',   0x3F5D9, '00000000000000000000050505050000', '00' * 16),
+ ('mark glyph: handakuten (font 0x0A)', 0x3F5C9, '00000000000000000207050502070000', '00' * 16),
  ('config box: handakuten tile',      0x3F5E9, 'ffffff00ffff00000207050502070000', PLAIN_FRAME),
  ('config box: dakuten tile',         0x3F5F9, 'ffffff00ffff00000000050505050000', PLAIN_FRAME),
 ]
