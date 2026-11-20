@@ -61,6 +61,8 @@ def main(tdir='translation', out_rom='conan_en.gb', out_ips='conan_en.ips'):
     apply_font(R)
     import nondialogue
     nd = nondialogue.apply(R)
+    import screens
+    nd += screens.apply(R, os.environ.get('CONAN_CARD_FONT'), verbose=True)
     for e in nd: print('  ERROR non-dialogue:', e); errors.append(e)
     print('non-dialogue strings patched: %d' % len(nondialogue.PATCHES), '+ %d names' % len(nondialogue.NAMES))
     fix_header(R)

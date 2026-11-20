@@ -390,6 +390,38 @@ It prints `translated N / 1565 messages`, every validation error, every non-dial
 
 ---
 
+### 7.6 Redrawing graphics: the title screen (`import_title.py`)
+
+Same idea as the dakuten fix, for a whole picture. Findings for this game: the title is drawn from background tiles
+(BG map `0x9800`, *signed* tile addressing because LCDC bit 4 is 0: ids >= 0x80 live at `0x8800`). The tile data is
+one uncompressed block in bank 15, tile id N at file `0x3E839 + 16*N` (it ends where the font begins). The BG map is
+not stored as a map: it is expanded from 2x2 metatiles (table in bank 8 at `0x20038`, expander at bank 0 `0x0A21`);
+we found this by logging which routine writes the VRAM map cell (`sm83.py` write log) and then the WRAM buffer
+behind it.
+
+Workflow: (1) capture the exact 160x144 screen in the 4 DMG greys; (2) edit it in an image editor (indexed colour,
+no scaling/anti-aliasing); (3) `python3 import_title.py edited.png conan.gb` cuts it into 8x8 cells, maps each to its
+tile id and writes `title_tiles_data.py`; (4) the build applies it with verification of the original bytes.
+If one tile id is shared by cells that now differ (here: tile 0x8D, used twice), the tool repoints that cell's
+metatile-table byte to an existing tile with identical pixels (here the blank tile 0). It must not grab a "free"
+id: ids 0x92-0x98 look unused in a screenshot but are the letters of the *blinking* PUSH START text, so check
+every animation phase before treating a tile as free (our first version overwrote the P). After the build, render the title in the emulator and compare it with
+the edited image pixel by pixel (it must differ in 0 pixels).
+
+### 7.7 Screens drawn from a tile block plus a placement list (`screens.py`)
+
+The three case title cards and the password screen are not text: they are pre-rendered tiles that a small
+scripting layer places on the background. Method used to find out (reusable): load a save state in PyBoy, dump the
+BG map and VRAM, find each VRAM tile in the ROM (tile data turned out to be uncompressed, one block per screen),
+then convert the state to the tracing emulator (`st2sm.py`: copies VRAM/WRAM/OAM/HRAM/registers into `sm83.GB`)
+and log which code writes the BG map and where its operands come from. Result: numbered 7-byte records
+`[bank][h][w][BG address][source ptr]` drawn one every 17 frames (typewriter effect), source = row-major tile-id
+arrays; the password screen uses a list `[address][count][ids...] FF`. English text only needs new tile graphics,
+new ids and rewritten records; nothing in the game code changes.
+
+The 8x16 glyphs for the cards are read from an external font file (`fonts/*.txt`, one letter per line, 32 bytes,
+top tile first; path in `$CONAN_CARD_FONT`), so alternative fonts can be tried without touching the sources.
+
 ## 9. Phase 8: testing, coverage and the playtest loop
 
 ### 9.1 Automated checks
@@ -438,6 +470,9 @@ report becomes an item; each fix is a rebuild + new patch.
 | `chartab.py` | Character table: code -> Japanese glyph (for decoding and comments). |
 | `translate_tool.py` | Editable text format <-> message bytes; `check_message()` validation; round-trip self-test. |
 | `fonttool.py` | English glyph art, code assignment (`CODES`), `encode()`, `apply_font()`, `render_text()`. |
+| `import_title.py` | Edited title screenshot -> tile patches (`title_tiles_data.py`, generated) for the title graphics. |
+| `screens.py` | Case title cards + password screen: tile block, placement records, external 8x16 font. |
+| `st2sm.py`, `shot_state.py`, `hh_dump.py`, `hh_run.py`, `check_screens.py`, `mock_cards.py` | Save-state tools: load a state in PyBoy / the tracer, dump maps, render previews. |
 | `nondialogue.py` | Menus, command window, names, ranks: in-place string patches, tile patches (dakuten), rank layouts, name table. |
 
 ### Translation sources
@@ -524,7 +559,7 @@ report becomes an item; each fix is a rebuild + new patch.
 
 * The credits (bank 2) are still Japanese.
 * Poster cipher puzzle (P1/P1b): the answer in the Japanese version has to be confirmed.
-* **Graphics with baked-in Japanese**: title logo, map room labels, attraction signs. They are bitmaps; translating them
+* **Graphics with baked-in Japanese**: the title banner/subtitle are done (7.6); still open: the Japanese logo, map room labels, attraction signs. They are bitmaps; translating them
   means redrawing tiles (and, where space is short, repacking tile sets). Procedure: find the tiles as in section 7.3,
   redraw them in the same 4-colour palette, patch with verified replacements.
 * Results screen: rewritten layouts need a check on screen (open point M7).
