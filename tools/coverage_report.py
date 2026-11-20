@@ -111,10 +111,21 @@ def main():
         done = [m for m in got if (s_, m) in revised]
         tot += len(ids); hit += len(got); rev += len(done)
         bar = "#" * round(20 * len(got) / len(ids)) if ids else ""
-        if len(ids) == len(got): # colorize for visibility
+        # add colorization for visibility
+        if len(ids) == len(got):
             bar = "\033[32m" + bar + "\033[0m"
-        print("S%02d     %4d/%-4d  %-20s %4d/%-4d %5d" % (s_, len(got), len(ids), bar,
-                                                      len(done), len(got), len(got) - len(done)))
+        revisedPfx = ""
+        revisedSfx = ""
+        if len(done) > 0 and len(done) == len(ids):
+            # revised the whole content
+            revisedPfx = "\033[32m"
+            revisedSfx = "\033[0m"
+        elif len(done) > 0 and len(done) == len(got):
+            revisedPfx = "\033[92m"
+            revisedSfx = "\033[0m"
+
+        print("S%02d     %4d/%-4d  %-20s %s%4d/%-4d%s %5d" % (s_, len(got), len(ids), bar,
+                                                      revisedPfx, len(done), len(got), revisedSfx, len(got) - len(done)))
         if a.missing and len(got) != len(ids):
             print("        not seen: " + ranges([m for m in ids if (s_, m) not in seen]))
         if a.pending and len(got) != len(done):
