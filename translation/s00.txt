@@ -406,13 +406,17 @@ the exit.
 # JP | わだいづくりの ため
 # JP | わざわざ ホラーハウスに
 # JP | したんですよ
-A graveyard
-once stood
-here.
+There was a
+graveyard
+here once.
 {PAGE}
-We made it a
-Horror House
-for the buzz
+We deliber-
+ately turned
+it into a
+{PAGE}
+horror house
+to attract
+publicity.
 
 --- S00.M028 ---
 # JP | なにを してるんです？
