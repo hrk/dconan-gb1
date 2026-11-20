@@ -174,3 +174,6 @@ S36M004
 #S36M005: dubbioso, non l'ho ancora visto
 #S36M006: potrbbe andare
 #S36M007: dovebbe andare
+S02M013
+S02M005
+S06M007

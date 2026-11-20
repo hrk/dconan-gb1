@@ -79,7 +79,8 @@ T-this is!!<03>
 --- S06.M007 ---
 # JP | オーナー！ たえこ！
 # JP | みずほも・・・
-Owner! Taeko
+Owner!
+Taeko!
 Mizuho…
 
 --- S06.M008 ---
