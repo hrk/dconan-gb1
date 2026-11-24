@@ -19,16 +19,16 @@ Me too!
 # JP | チッ うるせーな
 # JP | こいつら・・・
 Tch, these
-kids are
-noisy…
+kids are so
+damn noisy…
 
 --- S35.M003 ---
 # JP | みんな！
 # JP | あんまり はしゃいじゃ
 # JP | だめよ！
-Everyone!
-Don't get
-too excited!
+Guys! Don't
+get too car-
+ried away!
 
 --- S35.M004 ---
 # JP | （らんの やつ
@@ -43,8 +43,8 @@ guardian…)
 # JP | いりぐちが
 # JP | みえて きましたよ
 Oh… I can
-see the
-entrance now
+see the en-
+trance now.
 
 --- S35.M006 ---
 # JP | はやく はやく！
@@ -90,10 +90,10 @@ Which one?
 # JP | するときに つかいます
 A button:
 next message
-or talk.
+or talk,
 {PAGE}
-inspects and
-confirms.
+examine and
+confirm.
 
 --- S35.M010 ---
 # JP | Bボタンは おもに
@@ -104,8 +104,8 @@ confirms.
 # JP | マップを いどう すると
 # JP | ダッシュ できます
 B is mostly
-for cancel,
-but
+used to
+cancel, but
 {PAGE}
 hold B while
 moving to
@@ -149,33 +149,39 @@ Read more?
 # JP | ゴミばこに ビニールが
 # JP | かぶせて ある・・・
 # JP | まだ きれい だよな
-Plastic over
-the bin.
+Plastic bag
+in the bin.
 Still clean.
 
 --- S35.M015 ---
 # JP | けんばいき だ・・・
 # JP | はつばい ちゅうし か
 # JP | オープンまえ だもんな
-A vending
-machine. Off
-pre-opening.
+A vendine
+machine… out
+of order?
+{PAGE}
+The park is
+not open yet
+after all…
 
 --- S35.M016 ---
 # JP | たからばこ・・・？
 # JP | ・・・なんだ かざりの
 # JP | オモチャだ あかないのか
 A chest…?
-Just a toy;
+…Just a dec-
+oration, it
+{PAGE}
 won't open.
 
 --- S35.M017 ---
 # JP | なんで わざとらしく
 # JP | こんなもの
 # JP | おいたんでしょうね
-Why put such
-a fake thing
-here, anyway
+Why put this
+here so ob-
+viously?
 
 --- S35.M018 ---
 # JP | どうせ おくなら
@@ -183,14 +189,14 @@ here, anyway
 # JP | おいといて ほしいよな
 Put a real
 treasure out
-instead.
+instead!
 
 --- S35.M019 ---
 # JP | でも こういうのが
 # JP | おいてある なんて
 # JP | おもしろいよね
 But it's fun
-they set
+they put
 these out.
 
 --- S35.M020 ---
@@ -208,6 +214,6 @@ Check it?
 --- S35.M021 ---
 # JP | ・・・よこから だと
 # JP | みえないじゃ ないか
-…You can't
-see from the
-side, right?
+…I can't see
+it from this
+side.
