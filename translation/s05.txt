@@ -91,8 +91,8 @@ feels wrong…<00>
 # JP | よーし いつもどおり
 # JP | おっちゃんを ねむらせて
 # JP | ・・・
-Time to put
-Uncle to
+Ok! Time to
+put Uncle to
 sleep…
 
 --- S05.M010 ---
@@ -241,21 +241,24 @@ Say what!?<00>
 # JP | {PAGE}
 # JP | くびだけの すがたで
 # JP | あらわれた ときですが
-As the owner
-disappeared
-before us,
+First the
+owner disap-
+peared and
 {PAGE}
-and then
-appeared as
-just a head,
+reappeared
+as just a
+head.
+
 
 --- S05.M029 ---
 # JP | そのあと からだだけ
 # JP | そとに ほうりだして
 # JP | のろいのえんしゅつをした
-The body was
-tossed out
-for a curse.
+His body was
+later thrown
+out to stage
+{PAGE}
+a curse.
 
 --- S05.M030 ---
 # JP | このとき くびは
@@ -264,13 +267,13 @@ for a curse.
 # JP | ていでんに なったのは
 # JP | そのことを さとられない
 # JP | ように するためです
-The head was
-still joined
-at the time.
+At that time
+the head was
+still on!
 {PAGE}
 The blackout
-was to hide
-that fact.
+was meant to
+conceal it.
 
 --- S05.M031 ---
 # JP | このとき くびは
@@ -284,7 +287,7 @@ The head was
 a well-made
 fake.
 {PAGE}
-He hid the
+They hid the
 body, then
 beheaded it.
 
@@ -295,12 +298,13 @@ beheaded it.
 # JP | そのあとに 3つの
 # JP | くびを はっけんした
 # JP | ときですが
-About Taeko:
-just a body
-was found.
+When we dis-
+covered
+Taeko's body
 {PAGE}
-Later we saw
-three heads.
+and later
+found the
+three heads…
 
 --- S05.M033 ---
 # JP | このとき はんにんは
@@ -313,13 +317,19 @@ three heads.
 # JP | {PAGE}
 # JP | きょうちょう して
 # JP | みせたかったんです
-At that time
-the culprit
-hid the body
+The culprit
+had hidden
+the headless
 {PAGE}
-to make this
+body some-
+where, then
+{PAGE}
+wanted to
+emphasize
+that the
+{PAGE}
 Horror House
-seem cursed.
+was cursed.
 
 --- S05.M034 ---
 # JP | このとき はんにんは
@@ -339,8 +349,11 @@ own murder.
 # JP | あのとき みた からだは
 # JP | たえこさん ではなく
 # JP | みずほさん だったんです
-The body was
-Mizuho's,
+The body we
+saw at that
+time was…
+{PAGE}
+…Mizuho's,
 not Taeko's.
 
 --- S05.M036 ---
@@ -353,14 +366,17 @@ not Taeko's.
 # JP | わたしは このことから
 # JP | はんこうの どうきが
 # JP | みえて きたんです
-Okubo's body
+The matter
+of Okubo's
+body…
 {PAGE}
 Oddly, there
 was no head.
+I began to
 {PAGE}
-That reveals
-the motive
-of the crime
+see the mo-
+tive behind
+the murders.
 
 --- S05.M037 ---
 # JP | そんな！！
