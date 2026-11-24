@@ -233,7 +233,7 @@ graveyard!
 # JP | なにものかが
 # JP | のぶはら オーナーを
 # JP | さつがい したのです
-Mr. Tamura,
+Mr Tamura,
 calm down.
 This is a
 {PAGE}
@@ -244,7 +244,7 @@ the owner.
 --- S04.M025 ---
 # JP | もうりさん！
 # JP | じつは・・・
-Mr. Mouri!
+Mr Mouri!
 Actually…
 
 --- S04.M026 ---
