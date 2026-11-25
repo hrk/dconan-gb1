@@ -113,20 +113,24 @@ Be careful.
 # JP | じけんの ないようを
 # JP | きちんと かんがえて
 # JP | おく ことだ
-Key point:
-name exactly
-who did it
+…What's im-
+portant is
+correctly
 {PAGE}
-Think over
-the details
-of the case.
+identifying
+the culprit
+and thinking
+{PAGE}
+through the
+details of
+the case.
 
 --- S34.M009 ---
 # JP | もういちど いままでの
 # JP | ことを おさらい すると
 Let's review
-all of it
-so far.
+all of it so
+far.
 
 --- S34.M010 ---
 # JP | ころされた ひとは
@@ -136,13 +140,13 @@ so far.
 # JP | ・・・はんにんが
 # JP | くびと からだを
 # JP | きりはなして おくのは
-Victims were
-beheaded by
-guillotine,
+The victims
+were guil-
+lotined.
 {PAGE}
-…Splitting
-heads and
-bodies…
+…Heads and
+bodies were
+kept apart.
 
 --- S34.M011 ---
 # JP | そうさに こんらんを
@@ -151,12 +155,13 @@ bodies…
 # JP | {PAGE}
 # JP | それから どうきに
 # JP | ついて だけど・・・
-may be meant
-to confuse
-the search
+…Possibly to
+confuse the
+investiga-
 {PAGE}
-Now, about
-motive…
+tion.
+Now, as for
+the motive…
 
 --- S34.M012 ---
 # JP | この りょうきてきな
@@ -168,10 +173,10 @@ motive…
 # JP | ふだん・・・
 Such a gory
 method means
-the killer
+the culprit
 {PAGE}
-a ruthless
-person, or
+is either
+ruthless or
 someone who
 
 --- S34.M013 ---
@@ -182,21 +187,24 @@ someone who
 # JP | こういう ひとは
 # JP | おもいつめると なにを
 # JP | するか わからないからな
-someone who
 hides their
-feelings,
-{PAGE}
+feelings.
 Such people
-are scary if
-cornered.
+{PAGE}
+are unpre-
+dictable if
+desperate.
 
 --- S34.M014 ---
 # JP | ・・・とにかく
 # JP | あきらめずに じけんを
 # JP | かいけつして みせようぜ<00>
 …Anyway,
-never quit,
-solve it!<00>
+don't give
+up!
+{PAGE}
+Let's solve
+this case!<00>
 
 --- S34.M015 ---
 # JP | この じけんは すべて
