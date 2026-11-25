@@ -6,9 +6,9 @@
 # JP | ねえ その にもつ
 # JP | どうして むこうに
 # JP | もって いくの？
-Why move the
-package over
-there?
+Why are you
+moving the
+package?
 
 --- S32.M001 ---
 # JP | ぎくうっ！！
@@ -34,8 +34,8 @@ curious…
 # JP |  まあ いいや<0A>
 # JP | {R:00}
 Come on…
-Tell me
-Forget it<0A>
+ Tell me
+ Forget it<0A>
 {R:00}
 
 --- S32.M005 ---
@@ -47,11 +47,12 @@ Forget it<0A>
 # JP | ほかの コドモには
 # JP | ないしょ だぞ・・・
 Fine…
-Conan, yes?
+You're Conan
+right?
 {PAGE}
-Okay? Keep
-it from the
-other kids
+Don't tell
+the other
+kids, ok…?
 
 --- S32.M006 ---
 # JP | ・・・ゴクリ・・・
@@ -67,11 +68,14 @@ other kids
 # JP | ところに おいといたんだ
 Actually,
 this is a
-return item
+return item…
 {PAGE}
-It's going
-back, so I
-put it here.
+It's being
+sent back,
+so I left it
+{PAGE}
+by the
+entrance.
 
 --- S32.M008 ---
 # JP | だがな・・・
@@ -86,8 +90,11 @@ worked so
 hard…
 {PAGE}
 How could I
-say so? Keep
-it secret!
+tell you
+that?
+{PAGE}
+So keep it a
+secret.
 
 --- S32.M009 ---
 # JP | いいか わかったな？
@@ -97,41 +104,40 @@ Got it? OK?
 # JP | あー いいこと した
 # JP | あとって
 # JP | キモチ イイね！
-Ahh, a good
-deed done!
+Ahh, done a
+good deed!
 Feels great!
 
 --- S32.M011 ---
 # JP | よろこんで もらえた
 # JP | みたいで
 # JP | よかった ですね
-He seems
-pleased.
-Glad we did.
+I'm glad he
+liked it!
 
 --- S32.M012 ---
 # JP | な！？
 # JP | やって よかった
 # JP | だろ！？
-Right!? Glad
-you did it,
+See!? Glad
+we did it,
 right!?
 
 --- S32.M013 ---
 # JP | （や・・・ やっぱり
 # JP |  ないしょに して
 # JP |  おこう・・・）
-(S-sure…
-Better keep
-it secret)
+(I-I'd
+better keep
+it secret…)
 
 --- S32.M014 ---
 # JP | ウム・・・
 # JP | コドモは すなおな
 # JP | ほうが いいぞ
-Hmm… Kids
-do best when
-obedient.
+Hm… Good
+kids don't
+pry.
 
 --- S32.M015 ---
 # JP | オーナーの くびが
@@ -150,9 +156,11 @@ say that…)
 # JP | （こうでも いわなきゃ
 # JP |  ここから だして
 # JP |  もらえない もんな）
-(Say that or
-he won't let
-us out…)
+(Had to say
+that or she
+wouldn't let
+{PAGE}
+me out.)
 
 --- S32.M018 ---
 # JP | シナリオの オールクリア
