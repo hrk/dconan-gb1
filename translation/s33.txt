@@ -40,7 +40,7 @@ Leg injured<00>
 # JP |  ちょうしが よさそう<00>
 Eiji Okubo
 Designer
-Seems glib<00>
+Seems upbeat<00>
 
 --- S33.M005 ---
 # JP | ふじもと たえこ
@@ -71,8 +71,8 @@ Seems gentle<00>
 # JP | リアルで
 # JP | きみが わるいな・・・
 A zombie in
-a grave…
-So real. Eek
+a graveyard…
+It's creepy…
 
 --- S33.M009 ---
 # JP | カボチャの おばけか
@@ -80,58 +80,60 @@ So real. Eek
 # JP | かわいーじゃん・・・
 A pumpkin
 ghost? It's
-kind of cute
+kinda cute…
 
 --- S33.M010 ---
 # JP | ・・・！？
 # JP | い・・・ いま
 # JP | うごいた ような・・・
-…!? It
-just moved?
+…!?
+D-did it
+just move…?
 
 --- S33.M011 ---
 # JP | は・・・ はは・・・
 # JP | き・・・
 # JP | きの せい だよな・・・
-Ha… ha…
-It's just
-my mind…
+H-ha… haha…
+It's just my
+imagination…
 
 --- S33.M012 ---
 # JP | ほんものの したい
 # JP | みたいだ・・・
 # JP | リアル だよな・・・
 Looks like a
-real body…
-Too real…
+real corpse…
+…Too real…
 
 --- S33.M013 ---
 # JP | ・・・なにか
 # JP | でて くるかな・・・
-…Will
-something
-come out?
+…Will some-
+thing come
+out?
 
 --- S33.M014 ---
 # JP | おーい！
 # JP | ・・・なんて
 # JP | よんで みたりして・・・
 Hey!
-Maybe I'll
-call out…
+…thought I'd
+try calling…
 
 --- S33.M015 ---
 # JP | ・・・やっぱり
 # JP | なにも でないか・・・
-…Guess
-nothing
-comes out…
+…Nothing's
+coming out
+after all…
 
 --- S33.M016 ---
 # JP | なんだよー
 # JP | なんか ようかー？
-What is it?
-Need me?
+What is it?!
+What'd you
+want?!
 
 --- S33.M017 ---
 # JP | うわっ！！
@@ -145,16 +147,16 @@ the well!?
 # JP | ・・・まったくー
 # JP | ようも ないのに
 # JP | よぶなよー
-Geez, don't
+…Jeez, don't
 call me for
-no reason.
+nothing!
 
 --- S33.M019 ---
 # JP | こんな かいぶつが
 # JP | ホントに いたら
 # JP | イヤ だろうな・・・
 If monsters
-like these
+like this
 were real…
 
 --- S33.M020 ---
@@ -176,9 +178,9 @@ smiled…
 # JP | は・・・ はは・・・
 # JP | き・・・
 # JP | きの せい だよな・・・
-Ha… ha…
-It's just
-my mind…
+H-ha… haha…
+It's just my
+imagination…
 
 --- S33.M023 ---
 # JP | ということは オレたちが
@@ -187,8 +189,8 @@ my mind…
 # JP | {PAGE}
 # JP | あれは いったい・・・？
 # JP | {R:0D}
-So when we
-saw only the
+So, when we
+saw just the
 owner's head
 {PAGE}
 What was it?
@@ -196,7 +198,7 @@ What was it?
 
 --- S33.M024 ---
 # JP | ということは・・・
-Meaning…
+Which means…
 
 --- S33.M025 ---
 # JP | ・・・でも なんで
@@ -306,6 +308,6 @@ Taeko never
 showed her
 feelings…
 {PAGE}
-Though she
+…Though she
 was a bit
-hysterical.
+hysterical…
