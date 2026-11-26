@@ -40,7 +40,7 @@ Leg injured<00>
 # JP |  ちょうしが よさそう<00>
 Eiji Okubo
 Designer
-Seems upbeat<00>
+Seems glib<00>
 
 --- S33.M005 ---
 # JP | ふじもと たえこ

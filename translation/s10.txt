@@ -32,13 +32,13 @@ goat.
 # JP | こんどは じぶんが
 # JP | しんだふりを するための
 # JP | トリックに つかった
-The box used
-to hide the
-owner's body
+The stand
+used to hide
+the owner's
 {PAGE}
-was reused
-for her own
-fake death.
+body was re-
+used for her
+faked death.
 
 --- S10.M002 ---
 # JP | その どうきは・・・
@@ -49,7 +49,7 @@ was…
 # JP | もう いいわよ
 # JP | めいたんてい さん
 # JP | ・・・
-Enough, Mr.
+Enough, Mr
 Detective…
 
 --- S10.M004 ---
