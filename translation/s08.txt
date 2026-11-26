@@ -10,18 +10,23 @@ What!?
 # JP | なぞの おおい
 # JP | じけんだが あなたいがい
 # JP | かんがえられないんだ
-Many puzzles
-remain, but
-it's you.
+It's a case
+full of mys-
+teries, but…
+{PAGE}
+I think it
+can't be any
+one but you.
 
 --- S08.M002 ---
 # JP | さあ せつめいして
 # JP | もらいましょうか
 # JP | {R:08}
 # JP | ！
-Now explain,
+Now let's
+hear your
 {R:08}
-!
+explanation!
 
 --- S08.M003 ---
 # JP | う・・・ うあ・・・
@@ -41,47 +46,59 @@ W-what!?
 # JP | そのうち けいびいんが
 # JP | みっしつに きづいて
 # JP | けいさつを よんでくれた
-…We then
-pinned down
-wild Tamura.
+…We all held
+down Tamura
+as he fought
 {PAGE}
-A guard soon
-noticed us &
-got police.
+Eventually,
+the guards
+noticed the
+{PAGE}
+locked doors
+and called
+the police.
 
 --- S08.M006 ---
 # JP | オレたちは けいさつに
 # JP | いろいろと きかれ
 # JP | たむらは たいほされたが
-Police asked
+The police
+questioned
 us a lot and
 {PAGE}
 arrested
-Tamura, but
+Tamura, but…
 
 --- S08.M007 ---
 # JP | けっきょく なにも
 # JP | わからず この じけんは
 # JP | めいきゅういりと なった<00>
-No answers
-were found:
-cold case…<00>
+In the end,
+no answers
+were found
+{PAGE}
+and the case
+remained
+unsolved.<00>
 
 --- S08.M008 ---
 # JP | みそこないましたよ
 # JP | もうり たんてい・・・
 I misjudged
-you, Mouri…
+you, Detec-
+tive Mouri…
 
 --- S08.M009 ---
 # JP | めいたんてい だなんて
 # JP | ウソだったのね・・・
 # JP | ひどいわ！！
-A famous
-detective?
-All lies…
+So much for
+the great
+detective…
 {PAGE}
-How awful!!
+You were a
+fraud! How
+awful!!
 
 --- S08.M010 ---
 # JP | まったく・・・
@@ -182,9 +199,13 @@ know soon.
 # JP | そのうち けいびいんが
 # JP | みっしつに きづいて
 # JP | けいさつを よんでくれた
-A guard soon
-noticed us &
-got police.
+Eventually,
+the guards
+noticed the
+{PAGE}
+locked doors
+and called
+the police.
 
 --- S08.M019 ---
 # JP | もうり こごろうの
@@ -194,13 +215,13 @@ got police.
 # JP | いったんは たいほ
 # JP | されたが すぐに
 # JP | しゃくほうと なった
-As Kogoro
-deduced,
+Per Kogoro's
+deduction,
 Horiguchi
 {PAGE}
 was arrested
-briefly, but
-soon freed.
+but soon re-
+leased.
 
 --- S08.M020 ---
 # JP | ・・・けいぶ たちは
@@ -212,11 +233,15 @@ soon freed.
 # JP | めいきゅういりと なった<00>
 The police
 worked hard
-on the case,
+on the case.
 {PAGE}
-but learned
-nothing. It
-went cold…<00>
+In the end,
+no answers
+were found
+{PAGE}
+and the case
+remained
+unsolved.<00>
 
 --- S08.M021 ---
 # JP | さあ かんねんして・・・
@@ -269,7 +294,7 @@ dead!
 # JP | あやしかったんだ
 Playing deaf
 is useless,
-Mr. Tamura.
+Mr Tamura.
 {PAGE}
 You were the
 top suspect
@@ -278,8 +303,8 @@ all along.
 --- S08.M027 ---
 # JP | さあ かんねんして
 # JP | もらいましょうか！
-Now, time to
-confess!
+Now, give
+yourself up!
 
 --- S08.M028 ---
 # JP | ！
