@@ -5,8 +5,8 @@
 --- S06.M000 ---
 # JP | パパ・・・ ほんとに
 # JP | のろわれてたのかな・・・
-Daddy…
-Was it truly
+Daddy… Were
+you really
 cursed…?
 
 --- S06.M001 ---
@@ -18,16 +18,17 @@ cursed…?
 # JP | いいよ・・・
 …Conan,
 was it?
+It's danger-
 {PAGE}
-It's risky,
-You'd better
-go up too…
+ous, you'd
+better go up
+too…
 
 --- S06.M002 ---
 # JP | うん
 # JP | おにいさんたちも ね
-Yeah,
-you all too.
+Yeah, you
+guys too.
 
 --- S06.M003 ---
 # JP | ・・・ありがと
@@ -38,9 +39,9 @@ you all too.
 …Thanks,
 Conan…
 {PAGE}
-Come on,
-Midori,
-let's go up.
+Now, Midori,
+let's go
+upstairs.
 
 --- S06.M004 ---
 # JP | ・・・ブツ ブツ ブツ
@@ -51,7 +52,8 @@ let's go up.
 --- S06.M005 ---
 # JP | ・・・だいじょうぶか？
 # JP | このひと・・・
-…Is he OK?
+…Is he all
+right?
 That man…
 
 --- S06.M006 ---
@@ -102,15 +104,16 @@ Mizuho!!
 # JP | ここは いったん
 # JP | ぜんいんで いっかしょに
 # JP | ひなん しよう！
-How awful…
-All three…!
+Oh no…
+All three of
+them…!
 {PAGE}
-Anyway, the
+A-anyway…the
 culprit may
 be nearby!
 {PAGE}
-Let's all
-regroup in
+Let's take
+shelter in
 one place!
 
 --- S06.M010 ---
@@ -121,9 +124,9 @@ one place!
 # JP | コナン！
 # JP | なにを している！？
 # JP | おまえも くるんだ！！
-Conan!
-What are you
-doing? Come!
+Conan! What
+are you do-
+ing!? Come!!
 
 --- S06.M012 ---
 # JP | どうしたの？ おとうさん
@@ -137,9 +140,12 @@ everyone…?
 # JP | ・・・いなくなった
 # JP | ひとたちが くびだけに
 # JP | されて いたんだ・・・
-The missing
-were reduced
-to heads…
+…The missing
+people were
+reduced to
+{PAGE}
+just their
+heads…
 
 --- S06.M014 ---
 # JP | ええっ！？
@@ -153,11 +159,11 @@ What!?
 # JP | きけん だから
 # JP | ぜったいに ひとりでは
 # JP | うごかないで・・・
-The killer
+The culprit
 may still be
-lurking…
+lurking…It's
 {PAGE}
-It's risky,
+dangerous,
 so don't go
 off alone…
 
@@ -165,14 +171,14 @@ off alone…
 # JP | ふざけるな！
 # JP | こんな ところで
 # JP | じっとして いられるか！
-Forget it!
+Like hell!
 I can't just
 sit here!
 
 --- S06.M017 ---
 # JP | おおくぼさん！
 # JP | おちついて・・・
-Mr. Okubo!
+Mr Okubo!
 Calm down…
 
 --- S06.M018 ---
@@ -194,9 +200,9 @@ Taeko!
 # JP | ま まて！！
 # JP | ひとりで うごいたら
 # JP | きけんだ！！
-W-wait!!
-Going alone
-is risky!!
+W-wait! It's
+dangerous to
+go alone!
 
 --- S06.M020 ---
 # JP | おおくぼ！！
@@ -216,14 +222,14 @@ Wait!!
 # JP | あいては たんじかんで
 # JP | ひとの くびを
 # JP | ぶったぎる やつだぞ
-Hey!!
-You too!!
-Don't go off
+Hey!! You
+too!! Don't
+go off li-…
 {PAGE}
 {T:02,00}
 Honestly,
-every one of
-you…
+every last
+one of them…
 {PAGE}
 This guy can
 behead a man
@@ -239,13 +245,15 @@ in no time!
 # JP | したよりは あんぜんだ！
 No idea how
 he'll attack
-us, but…
+next, but…
 {PAGE}
 Fine… Ran,
-stay here!
+I'm counting
+on you here!
 {PAGE}
 It's safer
-than below!
+than down-
+stairs!
 
 --- S06.M023 ---
 # JP | はい！
@@ -259,20 +267,24 @@ Yes!
 # JP | のんきに あそんでいた
 # JP | くらいだからな・・・
 Safer than
-below, huh?
-…True.
+downstairs…
+That's true.
 {PAGE}
-Genta's gang
-just played
-till now…
+Genta and
+the others
+were playing
+{PAGE}
+without a
+care until
+now…
 
 --- S06.M025 ---
 # JP | ブツ ブツ ブツ・・・
 # JP | やっぱり のろいだ・・・
 # JP | のろい なんだよお・・・
-Mumble…
-A curse…
-Cursed…
+Mutter…
+A curse… It
+really is…
 
 --- S06.M026 ---
 # JP | おっちゃんに いわれて
@@ -282,9 +294,9 @@ Cursed…
 # JP | やっぱり あの くび
 # JP | よく しらべるべき
 # JP | だったよな・・・
-I came up
-since Uncle
-said so, but
+Uncle made
+me come up
+here, but…
 {PAGE}
 I should've
 checked that
@@ -298,13 +310,17 @@ head more…
 # JP | もうひとつの からだは
 # JP | みていない・・・
 # JP | なんか ひっかかるな
-The owner's
+And we saw
+the owner's
 and Taeko's
-bodies, but
 {PAGE}
-I never saw
-the third.
-Feels off.
+bodies, but
+not the
+third one.
+{PAGE}
+Something's
+bothering
+me.
 
 --- S06.M028 ---
 # JP | ・・・おちついて
@@ -430,14 +446,17 @@ Oh, I see.
 # JP | ああいう せいかくだから
 # JP | わるく いわれてたけど
 Not just Dad
-but others
+…others were
 murdered too
 {PAGE}
 {R:0F}
 {R:03}
-Sure, Father
-was prickly,
-and disliked
+Sure, people
+spoke ill of
+him due to
+{PAGE}
+his person-
+ality.
 
 --- S06.M037 ---
 # JP | ころされて しまうほど
@@ -449,10 +468,17 @@ and disliked
 I doubt he
 was hated so
 much to die.
+
+I can't be-
+lieve he was
+resented
 {PAGE}
-…Maybe we
-really are
-cursed?
+enough to be
+murdered.
+{PAGE}
+…Could it
+really be a
+curse?
 
 --- S06.M038 ---
 # JP | わたしの あしは
@@ -462,7 +488,7 @@ cursed?
 # JP | けがを したあと
 # JP | パパは すごく
 # JP | わたしを しんぱいして
-My leg was
+My legs were
 hurt in a
 car crash.
 {PAGE}
@@ -482,32 +508,32 @@ Daddy let me
 have my way
 so often…
 {PAGE}
-…Yet that
-is why Daddy
-met this end
+…But that's
+why he ended
+up like that
 
 --- S06.M040 ---
 # JP | きっと わがままばかり
 # JP | いった ばちが
 # JP | あたったんだわ・・・
-I must be
-paying for
-my whims…
+I'm paying
+for being so
+selfish…
 
 --- S06.M041 ---
 # JP | コナンくん！
 # JP | そとに でたら
 # JP | だめだってば！
-Conan! You
-can't go out
-there!
+Conan! I
+told you not
+to go out!
 
 --- S06.M042 ---
 # JP | だいじょうぶ だよ
 # JP |  トイレに いく
 # JP |  オレが じけんを とく<0A>
 # JP | {R:00}
-I'm fine,
+It's okay.
  Restroom
  Solve case<0A>
 {R:00}
@@ -516,7 +542,7 @@ I'm fine,
 # JP | なんだ・・・
 # JP | でも はやく
 # JP | もどって いらっしゃいね
-Oh… Come
+Oh… but come
 back soon,
 okay?
 
@@ -524,12 +550,11 @@ okay?
 # JP | ・・・きっさしつに
 # JP | はいったら もう
 # JP | らんが だしてくれないな
-…Once I go
-in the cafe,
-Ran won't
+…If I go in
+there, Ran
+won't let me
 {PAGE}
-let me out
-again.
+out again.
 
 --- S06.M045 ---
 # JP | あれ？
@@ -548,12 +573,15 @@ are gone…
 # JP | ところに もどれ
 # JP | ここは あぶねーんだ
 Hm? Hey,
-Conan, why
-are you here
+Conan, whar
+are you do-
 {PAGE}
+ing here?
 Get back to
-Ran, quick.
-It's unsafe!
+Ran, quick!
+{PAGE}
+It's danger-
+ous here!
 
 --- S06.M047 ---
 # JP | 3つの くびが
@@ -566,8 +594,8 @@ gone…
 # JP | それにしても・・・
 # JP | おおくぼの やつ
 # JP | どこへ きえたんだ？
-Even so…
-Where did
+Still… Where
+the hell did
 Okubo go?
 
 --- S06.M049 ---
