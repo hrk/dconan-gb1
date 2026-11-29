@@ -36,7 +36,7 @@ TURBO_FRAMES = 8                  # emulated frames per UI update while turbo is
 # Tk keysym -> PyBoy button name
 KEY_TO_BUTTON = {
     "Up": "up", "Down": "down", "Left": "left", "Right": "right",
-    "z": "a", "x": "b", "Return": "start", "KP_Enter": "start", "BackSpace": "select",
+    "a": "a", "s": "b", "Return": "start", "KP_Enter": "start", "BackSpace": "select",
 }
 
 
@@ -77,12 +77,13 @@ class Coverage:
 
     def record(self, stream, msg):
         sid = "S%02dM%03d" % (stream, msg)
+        is_revised = sid in self.revised
         if sid in self.seen:
-            return (None, sid in self.revised)
+            return (None, is_revised)
         self.seen.add(sid)
         self.new.add(sid)
         self._fh.write(sid + "\n")
-        return (sid, False)
+        return (sid, is_revised)
 
     def close(self):
         if not self._fh.closed:
@@ -288,9 +289,9 @@ class DualRunner:
 
 # ---------------------------------------------------------------------------------------------
 class App:
-    HELP = ("Arrows = D-pad, Z = A, X = B, Enter = Start, Backspace = Select\n"
+    HELP = ("Arrows = D-pad, A = A, S = B, Enter = Start, Backspace = Select\n"
             "[M] audio: muted/left/right   [1] left input   [2] right input   [T] turbo\n"
-            "[S] save states   [L] load states   (yellow = audio, green = input attached, red = detached)")
+            "[Z] save states   [L] load states   (yellow = audio, green = input attached, red = detached)")
 
     def __init__(self, runner, scale=3):
         import tkinter as tk
@@ -365,7 +366,7 @@ class App:
         elif key == "t":
             self.turbo = not self.turbo
             r.audio and r.audio.clear()
-        elif key == "s":
+        elif key == "z":
             self.with_dialog(self.save_states)
         elif key == "l":
             self.with_dialog(self.load_states)
