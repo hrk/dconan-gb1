@@ -239,13 +239,13 @@ What!?
 # JP | だんとうだいや ほかの
 # JP | ことについても いちばん
 # JP | くわしいからだ
-Because you,
-of all those
-present,
-{PAGE}
+You, out of
+everyone,
 know best
+{PAGE}
 about the
-guillotine.
+execution
+platform.
 
 --- S09.M028 ---
 # JP | そこが ぎゃくに
@@ -264,23 +264,28 @@ suspicious.
 # JP | あんた だよ
 # JP | {PAGE}
 # JP | それでも いいのか？
-…A great
-sleuth needs
-no proof?
+…The great
+detective
+suspects
 {PAGE}
-Go on, but
-you'll end
-up ashamed.
+without any
+proof? You
+will look
 {PAGE}
-Is that OK?
+foolish. Are
+you sure you
+want that?
 
 --- S09.M030 ---
 # JP | はじなど かきませんよ
 # JP | しらべれば わかる
 # JP | こと ですからね・・・
-No shame.
-A check will
-prove it…
+I won't look
+foolish. We
+will find
+{PAGE}
+out once we
+investigate.
 
 --- S09.M031 ---
 # JP | よーし いつもどおり
@@ -339,8 +344,8 @@ That's that.
 # JP | おっちゃんの こえは
 # JP | 59ばん・・・
 All set…
-Uncle's tone
-is no. 59…
+Uncle's is
+number 59…
 
 --- S09.M039 ---
 # JP | カチ・・・
@@ -358,13 +363,13 @@ Ah… ah…
 # JP | はんにんは・・・
 # JP | あなただ！
 # JP | たえこさん！！
-I know the
-mystery and
-culprit too…
+I've figured
+it all out:
+the mystery…
 {PAGE}
-The culprit
-is… you!
-Taeko!!
+and the cul-
+prit. It is…
+you! Taeko!!
 
 --- S09.M041 ---
 # JP | た たえこさん！？

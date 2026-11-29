@@ -569,7 +569,7 @@ are gone…
 # JP | ところに もどれ
 # JP | ここは あぶねーんだ
 Hm? Hey,
-Conan, whar
+Conan, what
 are you do-
 {PAGE}
 ing here?
