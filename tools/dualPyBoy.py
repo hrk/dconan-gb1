@@ -49,10 +49,11 @@ def norm_key(keysym):
 class Coverage:
     """Append-only log of message ids. Ids already in the file are never written twice."""
 
-    def __init__(self, path):
+    def __init__(self, path, revised_path):
         self.path = path
         self.seen = set()
         self.new = set()                       # ids first seen during this run
+        self.revised = set()                   # ids already revised
         needs_newline = False
         if os.path.exists(path):
             with open(path, "rb") as f:
@@ -65,15 +66,23 @@ class Coverage:
         self._fh = open(path, "a", buffering=1, encoding="utf-8")   # line buffered: survives a crash
         if needs_newline:
             self._fh.write("\n")
+        # revised
+        if os.path.exists(revised_path):
+            with open(revised_path, "rb") as f:
+                raw = f.read()
+            for line in raw.decode("utf-8", "replace").splitlines():
+                line = line.strip()
+                if line and not line.startswith("#"):
+                    self.revised.add(line)
 
     def record(self, stream, msg):
         sid = "S%02dM%03d" % (stream, msg)
         if sid in self.seen:
-            return None
+            return (None, sid in self.revised)
         self.seen.add(sid)
         self.new.add(sid)
         self._fh.write(sid + "\n")
-        return sid
+        return (sid, False)
 
     def close(self):
         if not self._fh.closed:
@@ -104,9 +113,9 @@ class Emu:
         stream, msg = self.pb.memory[VAR_STREAM], self.pb.memory[VAR_MSG]
         if stream >= N_STREAMS:                # not a script message: ignore garbage
             return
-        sid = self.coverage.record(stream, msg)
+        sid, is_revised = self.coverage.record(stream, msg)
         if self.on_message:
-            self.on_message(self.name, "S%02dM%03d" % (stream, msg), sid is not None)
+            self.on_message(self.name, "S%02dM%03d" % (stream, msg), sid is not None, is_revised)
 
     def stop(self):
         self.pb.stop()
@@ -152,7 +161,7 @@ class AudioOut:
 class DualRunner:
     """Everything except the GUI: two emulators, shared input, audio selection, coverage."""
 
-    def __init__(self, left_rom, right_rom, coverage_path, coverage_from="right",
+    def __init__(self, left_rom, right_rom, coverage_path, revised_path, coverage_from="right",
                  audio=True, volume=100):
         self.emus = []
         try:
@@ -163,7 +172,7 @@ class DualRunner:
             raise
         self.held = set()                      # buttons the user is holding right now
         self.last_message = None               # (emulator name, id)
-        self.coverage = Coverage(coverage_path)
+        self.coverage = Coverage(coverage_path, revised_path)
         for emu in self.emus:
             if coverage_from in (emu.name, "both"):
                 emu.attach_coverage(self.coverage, self._on_message)
@@ -177,10 +186,12 @@ class DualRunner:
         self._apply_audio_state()
 
     # -- coverage -------------------------------------------------------------------------
-    def _on_message(self, who, sid, is_new):
+    def _on_message(self, who, sid, is_new, is_revised=False):
         self.last_message = (who, sid)
         if is_new:
             print("[COVERAGE] new %s (%s ROM) -> %d total" % (sid, who, len(self.coverage.seen)))
+        if not is_revised:
+            print("[COVERAGE] revise %s (%s ROM)" % (sid, who))
 
     # -- audio ----------------------------------------------------------------------------
     def _apply_audio_state(self):
@@ -446,13 +457,15 @@ def main():
     ap.add_argument("right_rom", help="translated ROM")
     ap.add_argument("--coverage", default="translation-coverage.txt",
                     help="file the SnnMnnn ids are appended to (default: %(default)s)")
+    ap.add_argument("--revised", default="translation-revised.txt",
+                    help="file the revised SnnMnnn ids are read from (default: %(default)s)")
     ap.add_argument("--coverage-from", choices=("right", "left", "both"), default="right",
                     help="which ROM's message requests are logged (default: right = translated)")
     ap.add_argument("--scale", type=int, default=3, help="window zoom factor (default 3)")
     ap.add_argument("--no-audio", action="store_true", help="do not open an audio device")
     ap.add_argument("--volume", type=int, default=100, help="audio volume 0-100")
     args = ap.parse_args()
-    runner = DualRunner(args.left_rom, args.right_rom, args.coverage, args.coverage_from,
+    runner = DualRunner(args.left_rom, args.right_rom, args.coverage, args.revised, args.coverage_from,
                         audio=not args.no_audio, volume=args.volume)
     try:
         App(runner, max(1, args.scale)).run()
