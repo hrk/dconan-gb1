@@ -407,11 +407,11 @@ it went…
 # JP | つづけて いたんだ
 Taeko only
 pretended to
-vanish.
+be missing…
 {PAGE}
-And she kept
-on with the
-murders.
+…and contin-
+ued with her
+crimes.
 
 --- S09.M047 ---
 # JP | だが まだ
@@ -421,12 +421,13 @@ murders.
 # JP | それを せつめいして
 # JP | もらいましょうか！
 # JP | たえこさん！！
-Still, a few
-things are
+A few things
+are still
 unclear.
 {PAGE}
-Explain them
-now, Taeko!!
+Why don't
+you explain
+'em, Taeko!!
 
 --- S09.M048 ---
 # JP | フ・・・
@@ -435,8 +436,9 @@ now, Taeko!!
 # JP | なぜ わたしが わざわざ
 # JP | せつめい しなければ
 # JP | ならないの！？
-Heh…
-Explain?!
+Hmph…
+An explana-
+tion?!
 {PAGE}
 Why should I
 bother to
@@ -453,12 +455,12 @@ explain?!
 # JP | グサッ！！
 I owe you no
 explanation.
-Besides…
+And besides…
 {PAGE}
 {T:0B,00}
-At last…
+Now, at last
 …………………………
-Stab!!
+<Stab>!!
 
 --- S09.M050 ---
 # JP | あっ！？
@@ -472,9 +474,9 @@ Huh!?
 # JP | なぜ かのじょが
 # JP | ひとを 3にんも
 # JP | ころしたのか・・・
-Taeko died
-with a knife
-in her chest
+She stabbed
+herself and
+died…
 {PAGE}
 Why did she
 kill three
@@ -484,14 +486,17 @@ people…?
 # JP | どんな りゆうが
 # JP | あったのかは
 # JP | けっきょく わからず
-What reason
-she had was
-never known,
+We never
+figured out
+her motive,
 
 --- S09.M053 ---
 # JP | じけんは たえこさんが
 # JP | はんにんと いうことしか
 # JP | わからなかった・・・<00>
-We only knew
-Taeko was
-the killer…<00>
+All we ever
+found out
+was that she
+{PAGE}
+was the cul-
+prit…<00>
