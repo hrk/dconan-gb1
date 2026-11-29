@@ -6,7 +6,7 @@
 # JP | ホラーハウス か
 # JP | この おばけの かんばん
 # JP | かわいーじゃん
-Horror House
+HORROR HOUSE
 The ghost is
 very cute.
 
@@ -14,7 +14,7 @@ very cute.
 # JP | ジェットコースター か
 # JP | この かんばん
 # JP | こってるよな・・・
-Coaster
+JET COASTER
 Quite a
 fancy sign…
 
@@ -22,7 +22,7 @@ fancy sign…
 # JP | きょだい めいろ か
 # JP | ・・・けっこう ムチャな
 # JP | かんばん だよな これ
-Giant Maze
+GIANT MAZE
 That's quite
 a claim…
 
