@@ -10,30 +10,35 @@
 # JP | ひねりながら すごい
 # JP | はやさで はしるんですよ
 This is our
-star ride!
+main attrac-
+tion! It
 {PAGE}
-It twists
+twists and
+turns as it
+races
+{PAGE}
 through the
-dark, fast!
+darkness!
 
 --- S22.M001 ---
 # JP | なにを してるんです？
 # JP | さあ いきましょう
 What are you
-doing? Come
-along!
+doing? Let's
+go!
 
 --- S22.M002 ---
 # JP | さあ さあ
 # JP | どうぞ のって ください
-Come, come,
-please board
+Come! Come!
+Please step
+aboard!
 
 --- S22.M003 ---
 # JP | ・・・よし
 # JP | いいぞ たむら
-All right,
-go ahead,
+…Good.
+Go ahead,
 Tamura.
 
 --- S22.M004 ---
@@ -46,24 +51,24 @@ Yes…
 # JP | ほお・・・
 # JP | リモコンで そうさ
 # JP | されるんですか
-Oh… it's
-operated by
-remote?
+Oh… so it's
+remote con-
+trolled?
 
 --- S22.M006 ---
 # JP | ええ わたし せんように
 # JP | とくべつに つくって
 # JP | もらったんです
-Yes, it was
-made special
-just for me.
+Yes, I had
+it made just
+for me.
 
 --- S22.M007 ---
 # JP | ・・・それより もう
 # JP | スタート しますよ
 …Anyway,
-we start
-now!
+we're about
+to start!
 
 --- S22.M008 ---
 # JP | わーい！！
@@ -76,15 +81,15 @@ W-whoa!!
 --- S22.M010 ---
 # JP | け けっこー
 # JP | すげーじゃ ねーか！！
-It's pretty
-impressive!!
+W-wow! This
+is awesome!!
 
 --- S22.M011 ---
 # JP | ヒャッホー！！
 # JP | ・・・そういや らんは？
 Yahoo!!
-…Where's
-Ran, though?
+Hey… where's
+Ran?
 
 --- S22.M012 ---
 # JP | ・・・・・・・・・・
@@ -94,8 +99,8 @@ Ran, though?
 # JP | こえも でない
 # JP | じょうたい か・・・
 # JP | ・・・ん？
-Too scared
-to scream…
+Can't even
+scream, huh?
 …Hm?
 
 --- S22.M014 ---
@@ -107,33 +112,36 @@ Waaaah!!
 # JP | さけばなくても
 # JP | いいのに・・・
 No need to
-scream that
-loud…
+scream like
+that…
 
 --- S22.M016 ---
 # JP | ・・・でも いま
 # JP | みょうな おとが
 # JP | したな・・・
-…Odd sound
-just now…
+…But… I just
+heard an odd
+sound…
 
 --- S22.M017 ---
 # JP | ふう・・・
 # JP | やっと ついたか
-Phew… we
-made it.
+Phew… we fi-
+nally made
+it.
 
 --- S22.M018 ---
 # JP | ・・・もう おわり？
 # JP | はやいんだね
-…Over now?
-So fast!
+…Over al-
+ready? That
+was fast!
 
 --- S22.M019 ---
 # JP | やれ やれ・・・
 # JP | おりると するか
-Oh well…
-Time to get
+Good grief…
+Let's get
 off.
 
 --- S22.M020 ---
@@ -156,13 +164,13 @@ is…
 # JP | た たいへんだ！！
 # JP | オーナーが どこかに
 # JP | ふっとばされた！！
-!? Safety
-guard is
+!? The safe-
+ty bar is
 broken!?
 {PAGE}
-T-terrible!!
-The owner
-flew away!!
+O-oh no! The
+owner was
+thrown off!!
 
 --- S22.M023 ---
 # JP | ええっ！？
@@ -180,15 +188,15 @@ Ran!! Quick,
 gather the
 others!!
 {PAGE}
-Call police,
-and an
+Call the po-
+lice and an
 ambulance!!
 
 --- S22.M025 ---
 # JP | とにかく おちついて
 # JP | これから わたしが
 # JP | げんばに いってきます
-Stay calm,
+Stay calm.
 I'll go to
 the scene.
 
@@ -203,9 +211,13 @@ I'll check
 the owner's
 condition.
 {PAGE}
-Anyone who
-knows rides,
-come along.
+Anyone with
+knowledge of
+the coaster,
+{PAGE}
+come with
+me.
+
 
 --- S22.M027 ---
 # JP | ・・・みんな
@@ -215,13 +227,13 @@ come along.
 # JP | めの とどかない
 # JP | ところに いっちゃ
 # JP | ダメよ いいわね？
-Everyone,
-a bad thing
-happened…
+Everyone, a
+terrible
+thing hap-
 {PAGE}
-Stay where I
-can see you,
-got it?
+pened… Stay
+where I can
+see you, ok?
 
 --- S22.M028 ---
 # JP | なるべく ここに いてね
@@ -410,4 +422,5 @@ lots to ask.
 # JP | みなさん じゅんびは
 # JP | よろしい ですね？
 Everyone,
-all ready?
+are you
+ready?
