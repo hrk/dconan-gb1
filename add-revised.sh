@@ -13,6 +13,6 @@ for m in $(seq "$START" "$END"); do
 	if grep -q -- "$msg" translation-revised.txt 2>/dev/null; then
 		echo "${msg} already revised";
 	else
-		echo "${msg}" # >> translation-revised.txt
+		echo "${msg}" >> translation-revised.txt
 	fi;
 done;
