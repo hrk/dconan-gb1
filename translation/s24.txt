@@ -82,22 +82,32 @@ that ride.
 {PAGE}
 I shouldn't
 say it, but
-it's slick.
+the mecha-
+{PAGE}
+nism is re-
+ally well
+designed!
 
 --- S24.M008 ---
 # JP | たむらも なかなか
 # JP | やるじゃん な？
-Tamura did
-well too,
-didn't he?
+Tamura's
+quite some-
+thing too,
+{PAGE}
+right?
 
 --- S24.M009 ---
 # JP | な？ ・・・って
 # JP | いわれてもなあ・・・
 # JP | なんなんだ？ このひと
 'Right?'…
-Like I know.
-Who is this?
+What am I
+supposed to
+{PAGE}
+say… What is
+it with this
+guy?
 
 --- S24.M010 ---
 # JP | みずほちゃんて
@@ -108,28 +118,35 @@ Who is this?
 # JP | ひとって ああいうのが
 # JP | すきなのかしら・・・
 Mizuho's a
-good kid but
-I tease her
+good girl…
+but I just
 {PAGE}
-…Do men
-really like
-that type?
+feel like
+teasing her.
+{PAGE}
+…Do men re-
+ally like
+that type…
 
 --- S24.M011 ---
 # JP | ああいう こが せいびし
 # JP | なんて してるんだから
 # JP | よのなかって ふしぎだわ
-She's a
+Such a girl
+working as a
 mechanic…
-What a world
+{PAGE}
+The world is
+strange, is
+it not?
 
 --- S24.M012 ---
 # JP | ・・・しかし
 # JP | たむらさんが じさつ
 # JP | するとは・・・
-…Still,
-Tamura took
-his life…
+…That Tamura
+would commit
+suicide…
 
 --- S24.M013 ---
 # JP | ちょっと いがい
@@ -137,13 +154,12 @@ his life…
 # JP | {PAGE}
 # JP | そういう タイプには
 # JP | みえなかったがな・・・
-That was a
-bit of a
-shock…
+It was a bit
+unexpected…
 {PAGE}
 He didn't
-seem the
-type…
+seem like
+that type…
 
 --- S24.M014 ---
 # JP | たむらさんが じさつ
@@ -159,7 +175,10 @@ suicidal…
 {PAGE}
 Surely there
 were other
-ways to pay.
+ways for him
+{PAGE}
+to atone for
+his crimes…
 
 --- S24.M015 ---
 # JP | ・・・なんか ここも
@@ -169,13 +188,16 @@ ways to pay.
 # JP | とちが どーのって
 # JP | はなしを してた
 # JP | みたい だけど・・・
-…This park
-has lots of
-issues too.
+…Looks like
+this park
+has its own
 {PAGE}
-Talk of land
-or something
-I hear…
+issues. I
+think they
+were talking
+{PAGE}
+about the
+land…
 
 --- S24.M016 ---
 # JP | コナンくんには まだ
@@ -189,8 +211,10 @@ yet, right?
 # JP | コドモだから・・・
 # JP | （・・・ナメられてんな）
 Ha ha… I'm
-just a kid
-(Patronized)
+just a kid…
+{PAGE}
+(…I'm being
+looked down)
 
 --- S24.M018 ---
 # JP | ゲームも
@@ -201,8 +225,9 @@ just a kid
 # JP | のりたいなあ・・・
 I'm tired of
 the games…
+I wish I
 {PAGE}
-I wanna ride
+could ride
 the coaster
 again…
 
@@ -223,11 +248,11 @@ of boring…
 # JP | ねーんだってよ チェッ
 I hoped for
 some food,
-but…
+but… there's
 {PAGE}
-Pre-opening,
-so no food.
-Tch!
+nothing here
+before open-
+ing! Tch!
 
 --- S24.M021 ---
 # JP | ・・・わたし
@@ -237,21 +262,25 @@ Tch!
 # JP | ひどいわよね
 # JP | パパに あれだけ せわに
 # JP | なって おいて・・・
-…I never
-liked Tamura
-much…
+…I never re-
+ally liked
+Tamura… It's
 {PAGE}
-That's awful
-after all
-Daddy did…
+awful, after
+all Dad did
+for him…
 
 --- S24.M022 ---
 # JP | はなしは きいたよ
 # JP | まさか たむらさんが
 # JP | そんな ことを・・・
-I heard…
-Tamura did
-such a thing
+I heard what
+happened… I
+can't be-
+{PAGE}
+lieve Tamura
+would do
+that…
 
 --- S24.M023 ---
 # JP | たむらさんの のこした
@@ -283,8 +312,8 @@ Remember?
 # JP | それが へんだなって
 # JP | おもってさ・・・
 Tamura wrote
-'Makoto' at
-the end…
+'Mr Makoto'
+at the end…
 {PAGE}
 That seemed
 odd to me…
@@ -307,7 +336,7 @@ like a child
 {R:02}
 He never
 called me
-'Mr. Makoto'
+'Mr Makoto'…
 
 --- S24.M026 ---
 # JP | ・・・まあ
@@ -320,9 +349,12 @@ big deal…
 --- S24.M027 ---
 # JP | よびかたが いしょでは
 # JP | かわって いた・・・？
-He named me
-differently
-in the will?
+The way he
+addressed
+him was dif-
+{PAGE}
+ferent in
+the will…?
 
 --- S24.M028 ---
 # JP | そんなことが あるのか？
@@ -331,12 +363,12 @@ in the will?
 # JP | この じけんには
 # JP | ふかかいな ことが
 # JP | たくさん ある・・・
-Can that be?
-…Anyway,
+Could that
+really be?…
+Anyway, this
 {PAGE}
-This case is
-full of odd
-points…
+case is full
+of oddities…
 
 --- S24.M029 ---
 # JP | オーナーの
@@ -347,8 +379,8 @@ points…
 # JP | じさつした こと・・・
 # JP | いしょの ないよう・・・
 The owner's
-safety guard
-blade marks,
+safety belt
+knife marks,
 {PAGE}
 Tamura's
 suicide…
@@ -362,13 +394,13 @@ the note…
 # JP | おちついて かんがえて
 # JP | みる ひつようが
 # JP | あるな・・・
-Strangest is
-the trick on
-the coaster.
+The trick of
+the coaster
+is the most
 {PAGE}
-I need to
-think this
-over calmly.
+strange. I
+must think
+it through…
 
 --- S24.M031 ---
 # JP | そう・・・

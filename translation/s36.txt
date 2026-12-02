@@ -47,7 +47,7 @@ restaurant…
 # JP | こまかい しくみは
 # JP | けいさつが しらべるよな
 The remains
-of a trap…
+of the trap…
 I'll let the
 {PAGE}
 police fig-
@@ -57,12 +57,13 @@ mechanism.
 --- S36.M006 ---
 # JP | ・・・いまは
 # JP | さわらないで おこう
-…Best not to
-touch it yet
+…I'll leave
+it alone for
+now.
 
 --- S36.M007 ---
 # JP | まずは みんなに
 # JP | はなしを きこう
 Let's first
-listen to
-everyone.
+talk to ev-
+eryone.

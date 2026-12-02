@@ -145,8 +145,9 @@ said that!
 --- S04.M014 ---
 # JP | ・・・ここは
 # JP | かんけい なさそうだ
-…Nothing of
-note here.
+…This place
+doesn't seem
+related.
 
 --- S04.M015 ---
 # JP | オレと おおくぼは
@@ -346,7 +347,7 @@ and think.
 # JP | あたらしい コマンドを
 # JP | つかってみよう
 Press START
-and try the
+to try the
 new command!
 
 --- S04.M034 ---

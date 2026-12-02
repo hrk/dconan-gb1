@@ -359,18 +359,17 @@ for crime?<00>
 # JP | わかったぞ！
 # JP | はんにんは・・・
 # JP | {R:00}
-I got it!
-The culprit
-is…
+Got it! The
+culprit is…
 {R:00}
 
 --- S18.M025 ---
 # JP | そうだよな
 # JP | まだ わからないこと
 # JP | だらけだ<00>
-Right…
-Still a lot
-unknown…<00>
+Yeah… still
+so much we
+don't know…<00>
 
 --- S18.M026 ---
 # JP | ちょっと まてよ・・・

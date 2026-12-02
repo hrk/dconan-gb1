@@ -14,18 +14,17 @@ Can't be<00>
 # JP | わかったぞ！
 # JP | はんにんは・・・
 # JP | {R:00}
-I got it!
-The culprit
-is…
+Got it! The
+culprit is…
 {R:00}
 
 --- S26.M002 ---
 # JP | そうだよな
 # JP | まだ わからないこと
 # JP | だらけだ<00>
-Right…
-Still a lot
-unknown…<00>
+Yeah… still
+so much we
+don't know…<00>
 
 --- S26.M003 ---
 # JP | ・・・たむらが じさつ
@@ -77,13 +76,14 @@ Owner's seat<00>
 # JP | {R:01}
 # JP | たむらの じさつに ついて<00>
 {R:01}
-Tamura died<00>
+Tam. suicide<00>
 
 --- S26.M010 ---
 # JP | {R:01}
 # JP | コースターの トリック<00>
 {R:01}
-Coaster trap<00>
+Coast. trick<00>
+
 
 --- S26.M011 ---
 # JP | {R:02}
@@ -134,12 +134,12 @@ Who is it?
 {R:0F}
 {R:05}
 I see! Even
-if rigged in
-advance…
+if prepared
+in advance…
 {PAGE}
 Someone had
 to sit next
-to guide him
+and lure him
 
 --- S26.M014 ---
 # JP | ・・・と いうことは
@@ -175,13 +175,13 @@ employee.
 # JP | ・・・もしかして
 # JP | じこを おこす ことが
 # JP | ねらい だったのか？
-…The owner
-may not sit
-there…
+…But the
+owner could
+sit else-
 {PAGE}
-…Maybe the
-aim was an
-accident?
+where… Maybe
+the aim was
+an accident?
 
 --- S26.M017 ---
 # JP | そうか！
@@ -222,20 +222,23 @@ is…
 # JP | ほかにも ほうほうは
 # JP | あるはず・・・
 {R:02}
-Tamura died
-and the case
-looks over
+His suicide
+makes the
+case appear
 {PAGE}
-To atone,
+solved… but
 there are
-other ways.
+other ways
+{PAGE}
+to atone for
+his crimes…
 
 --- S26.M024 ---
 # JP | どういう ことだ？
 # JP |  じつは ころされた
 # JP |  オーナーに うらみ<0A>
 # JP | {R:00}
-What's this?
+What's it?
  Was killed
  Had grudge<0A>
 {R:00}
@@ -251,7 +254,9 @@ What's this?
 # JP | ・・・と すると この
 # JP | じけんの うらには
 Was Tamura
+actually
 killed by
+{PAGE}
 someone?
 {PAGE}
 {R:0F}
@@ -268,21 +273,27 @@ case…
 # JP | そいつが たむらも
 # JP | ころしたって ことに
 # JP | なるんだけど・・・
-Someone made
-Tamura kill
-the owner?
+Did someone
+manipulate
+Tamura into
 {PAGE}
-That person
-killed him
-as well…
+killing the
+owner? That
+would mean
+{PAGE}
+he killed
+Tamura as
+well…
 
 --- S26.M027 ---
 # JP | ・・・だれ なんだ？
 # JP | いしょも そいつが
 # JP | かいたんだろうか？
-…Who? Did
-they write
-the note too
+…Who was it?
+Did they al-
+so write the
+{PAGE}
+note?
 
 --- S26.M028 ---
 # JP | ひょっとして たむらは
@@ -292,12 +303,13 @@ the note too
 # JP | オーナーに うらみを
 # JP | もって いたんじゃ
 # JP | ないのか？
-Maybe Tamura
-besides the
-note's text,
+Did he have
+a grudge
+against the
 {PAGE}
-he hated the
-owner, no?
+owner beyond
+what was in
+the note?
 
 --- S26.M029 ---
 # JP | {R:0F}
@@ -312,12 +324,15 @@ owner, no?
 {R:0F}
 {R:05}
 I see! He
-loathed
-himself…
+couldn't
+forgive him-
 {PAGE}
-So he killed
-the owner,
-and himself!
+self… so he
+killed the
+owner, then
+{PAGE}
+committed
+suicide!
 
 --- S26.M030 ---
 # JP | だけど・・・ まだ
@@ -337,13 +352,19 @@ don't fit…
 # JP | しても あんな しかけを
 # JP | つくるなんて・・・
 {R:02}
-…A trick
-that big for
-suicide?
+…Such a trap
+for a sui-
+cide makes
 {PAGE}
-If another
-did it, why
-build that?
+no sense.
+Even if he
+was killed
+{PAGE}
+by someone
+else, why
+build such a
+{PAGE}
+contraption?
 
 --- S26.M032 ---
 # JP | ！？ もしかして・・・
@@ -352,7 +373,7 @@ build that?
 # JP | {R:00}
 !? Maybe…
  Ride grudge
- Skill pride<0A>
+ Skill boast<0A>
 {R:00}
 
 --- S26.M033 ---
@@ -371,9 +392,9 @@ coaster?
 {PAGE}
 {R:0F}
 {R:05}
-I see! Over
-the coaster,
-the culprit
+I see! The
+culprit may
+have resent-
 
 --- S26.M034 ---
 # JP | ふかい うらみが
@@ -383,13 +404,13 @@ the culprit
 # JP | しごと じょうの
 # JP | トラブルか？
 # JP | ありえる ことだな
-hated the
-owner and
-Tamura…
+ed Tamura or
+the owner
+for it.
 {PAGE}
-Job trouble?
-That could
-be it.
+Maybe it's a
+work-related
+dispute?
 
 --- S26.M035 ---
 # JP | はんにんは そうとう
@@ -401,15 +422,15 @@ be it.
 # JP | そうか！ だと すると
 # JP | ジェットコースターで
 # JP | しかけを つくる ことも
-The culprit
-knows this
-technology?
+Is the cul-
+prit expert
+in coaster
 {PAGE}
+technology?
 {R:0F}
 {R:05}
 I see! Then
-a trap on a
-coaster…
+building a
 
 --- S26.M036 ---
 # JP | はんにんに とっては
@@ -419,18 +440,18 @@ coaster…
 # JP | そんな ふうに
 # JP | じぶんの ぎじゅつを
 # JP | ひけらかす ような・・・
-For them it
-was easy…
-But
+trap would
+be easy for
+them… But…
 {PAGE}
 Showing off
-their skill
+their skills
 like that…
 
 --- S26.M037 ---
 # JP | はんにんは そういう
 # JP | タイプの
 # JP | にんげん なのか？
-Would the
-culprit be
-that type?
+Is the cul-
+prit such a
+person?

@@ -242,13 +242,13 @@ see you, ok?
 # JP | めを はなすと
 # JP | すぐに どこかへ
 # JP | いっちゃうんだから・・・
-Stay put,
-please. And
-Conan, you!
+Stay here…
+Especially
+you, Conan!
 {PAGE}
-You vanish
-the moment
-I look away!
+The moment I
+look away,
+you're gone…
 
 --- S22.M029 ---
 # JP | せっかく あそべると
@@ -269,9 +269,9 @@ the coaster…
 --- S22.M031 ---
 # JP | たいへんな ことに
 # JP | なって しまいましたね
-What a mess
-this has
-become…
+What a ter-
+rible situa-
+tion…
 
 --- S22.M032 ---
 # JP | と・・・ とうさんが
@@ -352,9 +352,9 @@ him to me.
 # JP | あのひとと おなじく
 # JP | コースターの せいびを
 # JP | してたんだから・・・
-And your guy
+And your man
 is in the
-same spot.
+same boat.
 {PAGE}
 Like him, he
 maintained
@@ -377,8 +377,9 @@ Taeko…
 --- S22.M045 ---
 # JP | ・・・ここは
 # JP | かんけい なさそうだ
-…Seems
-unrelated.
+…This place
+doesn't seem
+related.
 
 --- S22.M046 ---
 # JP | あ！ おじさん！
@@ -399,8 +400,8 @@ dead already
 # JP | おまえ こんなところまで
 # JP | なにしに きた！？
 …Conan!
-Why come all
-this way!?
+What are you
+doing here!?
 
 --- S22.M049 ---
 # JP | まあ いい・・・
@@ -410,13 +411,16 @@ this way!?
 # JP | となりに すわっていた
 # JP | たむらさんには やまほど
 # JP | きくことが あるからな
-Oh well…
-Now I'll ask
-Tamura…
+Oh well…I'll
+now question
+Tamura: he
 {PAGE}
-Tamura sat
-beside him;
-lots to ask.
+sat beside
+him. I have
+a ton of
+{PAGE}
+questions
+for him.
 
 --- S22.M050 ---
 # JP | みなさん じゅんびは

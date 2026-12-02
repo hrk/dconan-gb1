@@ -291,8 +291,8 @@ investigate.
 # JP | よーし いつもどおり
 # JP | おっちゃんを ねむらせて
 # JP | ・・・
-Time to put
-Uncle to
+Ok! Time to
+put Uncle to
 sleep…
 
 --- S09.M032 ---

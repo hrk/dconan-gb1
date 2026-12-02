@@ -322,8 +322,9 @@ dad's side!
 --- S01.M035 ---
 # JP | ・・・ここは
 # JP | かんけい なさそうだ
-…Nothing of
-note here.
+…This place
+doesn't seem
+related.
 
 --- S01.M036 ---
 # JP | ・・・でぐち か
@@ -339,7 +340,7 @@ the entrance
 # JP | いないんだった・・・
 …Oh, right,
 the entrance
-was locked…
+is locked…
 
 --- S01.M038 ---
 # JP | おい コナン！
