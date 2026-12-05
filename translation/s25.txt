@@ -10,9 +10,9 @@
 # JP | なぞなぞ みたいな
 # JP | ものだと
 # JP | おもったんだけどね
-…Tamura
-told me this
-once…
+…Tamura once
+told me
+about this…
 {PAGE}
 I thought it
 was a riddle
@@ -22,9 +22,9 @@ of sorts.
 # JP | ！マークは もうひとつの
 # JP | ぶんに いどうするって
 # JP | いみだ・・・ って
-'! means to
-jump to the
-other line.'
+"The ! moves
+to another
+sentence…"
 
 --- S25.M002 ---
 # JP | あら？ でも このメモ
@@ -34,13 +34,19 @@ other line.'
 # JP | それに ポスターを
 # JP | みよ・・・？ ポスター
 # JP | なんて あったかしら？
-Oh? It's all
-numbers…
-Related?
+Oh? But this
+note is only
+numbers… Are
 {PAGE}
-And 'See the
-poster'? Was
-there one?
+they're even
+related…?
+{PAGE}
+Besides…
+"Look at the
+poster"… was
+{PAGE}
+there even a
+poster?
 
 --- S25.M003 ---
 # JP | ・・・ん？
@@ -54,15 +60,16 @@ picked up
 a note?
 {PAGE}
 It's full of
-numbers…
-What is it?
+numbers…What
+could it be?
 
 --- S25.M004 ---
 # JP | わるい・・・
 # JP | オレ こういうの
 # JP | ニガテ なんだ・・・
 Sorry… I'm
-bad at this.
+not good
+with this…
 
 --- S25.M005 ---
 # JP | あら どうしたの？
@@ -75,17 +82,20 @@ A note?
 # JP | ・・・わたし ダメなの
 # JP | こういうの・・・
 # JP | ごめんね
-I'm hopeless
-at these,
-sorry.
+…I'm hope-
+less at
+these…sorry.
 
 --- S25.M007 ---
 # JP | ケンちゃんも しごとは
 # JP | こまかい くせに
 # JP | パズルとか ニガテなのよ
-Ken's picky
-at work, bad
-at puzzles.
+Ken's very
+meticulous
+at work, yet
+{PAGE}
+he's no good
+at puzzles…
 
 --- S25.M008 ---
 # JP | え？ メモを ひろった？
@@ -93,13 +103,13 @@ at puzzles.
 # JP | あんごうかも しれない？
 # JP | フーン そうなんだ・・・
 # JP | ・・・ねえ コナンくん
-Huh? You
-picked up a
+Hm? You
+found a
 note?
 {PAGE}
-Might be a
-code? Hmm…
-Say, Conan
+It might be
+a code?…Hmm…
+Hey, Conan…
 
 --- S25.M009 ---
 # JP | わたしにも やらせてよ
@@ -122,16 +132,16 @@ Let's see…
 # JP | ・・・ホラ なんか
 # JP | イタズラがきっぽいしー
 Forget it…
-Looks like
-a prank.
+It must be a
+prank…
 
 --- S25.M012 ---
 # JP | （できない なら
 # JP |  そう いえば
 # JP |  いいのに・・・）
 (Just admit
- you can't
- do it…)
+you can't
+do it…)
 
 --- S25.M013 ---
 # JP | なんでよー！？
@@ -151,13 +161,12 @@ can't!?
 # JP |  うつさせて あげる
 # JP |  いやだ<0A>
 # JP | {R:00}
-Oh? A code
-memo you
-picked up?
+You found a
+coded note?
 {PAGE}
 {R:0F}
 {R:02}
-Me too!
+Let me too!
  Copy it
  No way<0A>
 {R:00}
@@ -165,32 +174,34 @@ Me too!
 --- S25.M015 ---
 # JP | よーし！
 # JP | わたしに まかせなさい！
-Okay!
-Leave it
-to me!
+Okay! Leave
+it to me!
 
 --- S25.M016 ---
 # JP | でも はなしかけられると
 # JP | わかんなく なるから
 # JP | はなし かけないでね
-Don't talk
-to me, or
-I'll be lost
+But I can't
+focus if
+people talk
+{PAGE}
+to me, so
+don't do it
+okay?
 
 --- S25.M017 ---
 # JP | ひどーい！
 # JP | コナンくんの ケチ！
-How mean!
-Conan, you
-cheapskate!
+That's mean,
+Conan!
 
 --- S25.M018 ---
 # JP | うーん うーん・・・
 # JP | コナンくん
 # JP | はなし かけないで・・・
-Hmm… hmm
+Hmm… hmm…
 Conan, don't
-talk to me
+talk to me…
 
 --- S25.M019 ---
 # JP | え！？ あんごうの
@@ -203,8 +214,9 @@ talk to me
 # JP |  うつさせて あげる
 # JP |  いやだ<0A>
 # JP | {R:00}
-A code memo?
-Love those!
+Huh? A coded
+note? I love
+them!
 {PAGE}
 {R:0F}
 {R:02}
@@ -219,23 +231,26 @@ Let me try!
 # JP | まかせて ください！
 Science is
 on my side!
-Leave it!
+Leave it to
 
 --- S25.M021 ---
 # JP | ・・・でも はなし
 # JP | かけないで くださいよ
 # JP | きが ちるから・・・
-…But no
-talking, it
-breaks focus
+me!…But no
+talking or I
+lose focus…
 
 --- S25.M022 ---
 # JP | ・・・また ひとりで
 # JP | といて あゆみちゃんの
 # JP | きを ひく つもりですね
-Going solo
-to win Ayumi
-over, right?
+…You want to
+solve it
+alone to im-
+{PAGE}
+press Ayumi,
+aren't you?
 
 --- S25.M023 ---
 # JP | ・・・・・・・・・・
@@ -243,7 +258,7 @@ over, right?
 # JP | くださいって いったのに
 …………………………
 I said don't
-talk to me.
+talk to me!
 
 --- S25.M024 ---
 # JP | なに！？ あんごうの
@@ -256,8 +271,9 @@ talk to me.
 # JP |  うつさせて あげる
 # JP |  いやだ<0A>
 # JP | {R:00}
-What!? Code
-memo? Cool!!
+What!? A
+coded memo?
+Cool!!
 {PAGE}
 {R:0F}
 {R:02}
@@ -269,22 +285,22 @@ Me too!
 --- S25.M025 ---
 # JP | チッ うつすのか・・・
 # JP | めんどーだが まあいいや
-Tch… copy?
-Annoying but
-fine.
+Tch…Copying?
+What a pain…
+Whatever…
 
 --- S25.M026 ---
 # JP | てっ てめー！！
 # JP | このオレに イヤだと
 # JP | ぬかしやがったな！？
-H-hey you!!
-You said no
-to ME!?
+Y-you…!! You
+dare tell ME
+no!?
 
 --- S25.M027 ---
 # JP | ・・・おい コナン
 # JP | ヒント くれよ・・・
-Hey Conan,
+…Hey Conan,
 gimme a hint
 …
 

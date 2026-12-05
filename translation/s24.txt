@@ -409,8 +409,8 @@ Right…
 --- S24.M032 ---
 # JP | ・・・ん？
 # JP | なんだ これ・・・
-…Hm?
-What is this
+…Hm? What is
+this…?
 
 --- S24.M033 ---
 # JP | すうじが いっぱい
@@ -421,7 +421,8 @@ What is this
 # JP | 1226 1211
 # JP | {PAGE}
 # JP | ・・・ポスターを みよ
-Numbers all
+There are
+numbers all
 over it…
 {PAGE}
 1726 2228 23
@@ -429,7 +430,7 @@ over it…
 1226 1211
 {PAGE}
 …Look at
-the poster
+the poster…
 
 --- S24.M034 ---
 # JP | も もしかして これは
@@ -446,13 +447,19 @@ code!?
 # JP | とにかく ポスターか
 # JP | ・・・たしか コースター
 # JP | のりばで みたな・・・
-Very likely,
+It's pretty
+likely… And
 it dropped
-by Tamura.
 {PAGE}
-A poster…
-I saw one at
-the coaster
+right under
+Tamura.
+{PAGE}
+A poster… I
+think I saw
+one by the
+{PAGE}
+boarding
+area…
 
 --- S24.M036 ---
 # JP | ぼくらの
@@ -499,10 +506,11 @@ are here!'
 # JP | フン・・・
 # JP | イタズラじゃ ないのか？
 Hm?
-A cipher?
+A code?
 {PAGE}
-Hmph…
-A prank?
+Hmph… Could
+it be just a
+prank?
 
 --- S24.M041 ---
 # JP | さっき コースター
@@ -512,19 +520,19 @@ A prank?
 # JP | はって あるんだ
 Just now at
 the coaster
-ride…
+entrance…
 {PAGE}
-A strange
-poster is
-posted there
+There was an
+odd poster.
+Who put such
 
 --- S24.M042 ---
 # JP | だれだ？ あんな
 # JP | センスの ない ポスター
 # JP | ・・・オーナー かな
-Who put that
-tacky poster
-up? Owner?
+a tasteless
+poster up?
+The owner…?
 
 --- S24.M043 ---
 # JP | あら？ その メモ・・・
