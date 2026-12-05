@@ -54,6 +54,7 @@ class Coverage:
         self.seen = set()
         self.new = set()                       # ids first seen during this run
         self.revised = set()                   # ids already revised
+        self.revised_notified = set()          # similar to .new set.
         needs_newline = False
         if os.path.exists(path):
             with open(path, "rb") as f:
@@ -77,11 +78,12 @@ class Coverage:
 
     def record(self, stream, msg):
         sid = "S%02dM%03d" % (stream, msg)
-        is_revised = sid in self.revised
+        is_revised = sid in self.revised or sid in self.revised_notified
         if sid in self.seen:
             return (None, is_revised)
         self.seen.add(sid)
         self.new.add(sid)
+        self.revised_notified.add(sid)
         self._fh.write(sid + "\n")
         return (sid, is_revised)
 
