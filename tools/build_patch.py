@@ -64,6 +64,8 @@ def main(tdir='translation', out_rom='conan_en.gb', out_ips='conan_en.ips', spee
     nd = nondialogue.apply(R)
     import screens
     nd += screens.apply(R, os.environ.get('CONAN_CARD_FONT'), verbose=True)
+    import maps
+    nd += maps.apply(R, verbose=True)
     for e in nd: print('  ERROR non-dialogue:', e); errors.append(e)
     print('non-dialogue strings patched: %d' % len(nondialogue.PATCHES), '+ %d names' % len(nondialogue.NAMES))
     if speedhack:

@@ -436,6 +436,21 @@ new ids and rewritten records; nothing in the game code changes.
 The 8x16 glyphs for the cards are read from an external font file (`fonts/*.txt`, one letter per line, 32 bytes,
 top tile first; path in `$CONAN_CARD_FONT`), so alternative fonts can be tried without touching the sources.
 
+### 7.8 Map screens: labels in the shared map tile block (`maps.py`)
+
+Found with two save states (one A press from the map screen) and the tracer.
+1. The labels (B2F "ho-ru", B1F "kairou") are plain BG tiles, not text: `map_shot.py` / `map_dump.py` show the BG map
+   (`0x9800`) and VRAM; tile ids 0x26-0x28 and 0x44-0x4B hold the kana pixels.
+2. Find the tile bytes in the ROM (`bytes.find`): one uncompressed 77-tile block, id N at `0x32CF0 + 16*N`
+   (bank 12; a tile-load record `[count][bank][src][dest]` at `0x1C048`, dest `0x9100`). `map_trace.py` shows the VRAM copy,
+   `map_trace2.py` / `map_trace3.py` show who writes the map ids and where the map/metatile pointers are.
+3. The maps are 10x9 metatile indices (bank 8: B2F `0x209CA`, B1F `0x20A24`, B3F `0x20A7E`; descriptors at `0x1C210`;
+   metatile table `0x204E8`, 4 tile ids each; expander bank0 `0x0A21`). Expanding the three maps shows which tile ids each floor
+   uses, and a third floor (B3F) with two more labels: vertical "nukemichi" (4 cells of 2 tiles) and "souko" (3 tiles).
+4. `maps.py` clears only the old text zone of each tile region (walls are kept), writes the new pixel art (text variables
+   `HALL`, `GALLERY`, ...: `#` black, `.` white, 7 rows) and checks the original bytes first. `check_maps.py` renders the three
+   floors from the patched ROM (B3F is drawn by writing its expanded map into the BG map, it cannot be reached from the states).
+
 ## 9. Phase 8: testing, coverage and the playtest loop
 
 ### 9.1 Automated checks
@@ -488,6 +503,7 @@ report becomes an item; each fix is a rebuild + new patch.
 | `import_title.py` | Edited title screenshot -> tile patches (`title_tiles_data.py`, generated) for the title graphics. |
 | `screens.py` | Case title cards + password screen: tile block, placement records, external 8x16 font. |
 | `st2sm.py`, `shot_state.py`, `hh_dump.py`, `hh_run.py`, `check_screens.py`, `mock_cards.py` | Save-state tools: load a state in PyBoy / the tracer, dump maps, render previews. |
+| `maps.py`, `check_maps.py` | Map-screen room labels (B2F/B1F/B3F) as tile patches; render check. `map_shot.py`, `map_dump.py`, `map_tiles.py`, `map_trace*.py` = the tracing tools used to find them. |
 | `nondialogue.py` | Menus, command window, names, ranks: in-place string patches, tile patches (dakuten), rank layouts, name table. |
 
 ### Translation sources
