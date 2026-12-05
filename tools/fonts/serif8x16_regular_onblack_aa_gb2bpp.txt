@@ -1,0 +1,27 @@
+; Game Boy 2bpp, 8x16 = two 8x8 tiles (32 bytes), shade 0=white 1=153 2=85 3=black (background = 3, black)
+A: $FF, $FF, $FF, $FF, $EF, $EF, $C7, $EF, $D7, $D7, $D7, $D7, $93, $D7, $93, $BB, $BB, $BB, $83, $83, $BB, $BB, $BB, $BB, $BB, $11, $11, $11, $FF, $FF, $FF, $FF
+B: $FF, $FF, $FF, $FF, $03, $07, $B1, $1B, $B9, $BD, $B9, $BD, $B1, $BB, $87, $87, $B1, $BB, $B9, $BD, $BD, $BD, $B9, $BD, $B1, $1B, $03, $07, $FF, $FF, $FF, $FF
+C: $FF, $FF, $FF, $FF, $85, $C5, $11, $B9, $3D, $7D, $7F, $7F, $7F, $7F, $7F, $7F, $7F, $7F, $7F, $7F, $7F, $7F, $39, $7D, $11, $BB, $83, $C7, $FF, $FF, $FF, $FF
+D: $FF, $FF, $FF, $FF, $03, $07, $B1, $1B, $B9, $BD, $BD, $BD, $BD, $BD, $BD, $BD, $BD, $BD, $BD, $BD, $BD, $BD, $B9, $BD, $B1, $1B, $03, $07, $FF, $FF, $FF, $FF
+E: $FF, $FF, $FF, $FF, $01, $01, $BD, $19, $BF, $BF, $BF, $BF, $B7, $B7, $87, $87, $B7, $B7, $BF, $BF, $BF, $BF, $BF, $BF, $BD, $19, $01, $01, $FF, $FF, $FF, $FF
+F: $FF, $FF, $FF, $FF, $01, $01, $BD, $19, $BF, $BF, $BF, $BF, $B7, $B7, $87, $87, $B7, $B7, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $1F, $1F, $1F, $FF, $FF, $FF, $FF
+G: $FF, $FF, $FF, $FF, $85, $C5, $11, $B9, $3D, $7D, $7F, $7F, $7F, $7F, $7F, $7F, $71, $71, $7D, $7D, $7D, $7D, $3D, $7D, $11, $B9, $85, $C5, $FF, $FF, $FF, $FF
+H: $FF, $FF, $FF, $FF, $11, $11, $BB, $11, $BB, $BB, $BB, $BB, $BB, $BB, $83, $83, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $11, $11, $11, $FF, $FF, $FF, $FF
+I: $FF, $FF, $FF, $FF, $C7, $C7, $EF, $C7, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $C7, $C7, $C7, $FF, $FF, $FF, $FF
+J: $FF, $FF, $FF, $FF, $E1, $E1, $FB, $F1, $FB, $FB, $FB, $FB, $FB, $FB, $FB, $FB, $FB, $FB, $FB, $FB, $7B, $7B, $33, $7B, $03, $B7, $87, $CF, $FF, $FF, $FF, $FF
+K: $FF, $FF, $FF, $FF, $11, $11, $BB, $19, $A3, $B7, $A7, $AF, $9F, $9F, $A7, $AF, $A7, $B7, $B3, $B7, $B3, $BB, $B9, $BB, $BD, $1D, $19, $19, $FF, $FF, $FF, $FF
+L: $FF, $FF, $FF, $FF, $1F, $1F, $BF, $1F, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $BD, $19, $01, $01, $FF, $FF, $FF, $FF
+M: $FF, $FF, $FF, $FF, $39, $39, $93, $11, $93, $93, $AB, $AB, $AB, $AB, $AB, $AB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $11, $11, $11, $FF, $FF, $FF, $FF
+N: $FF, $FF, $FF, $FF, $31, $31, $BB, $31, $9B, $9B, $8B, $9B, $AB, $AB, $AB, $AB, $AB, $AB, $A3, $B3, $B3, $B3, $BB, $BB, $BB, $1B, $1B, $1B, $FF, $FF, $FF, $FF
+O: $FF, $FF, $FF, $FF, $83, $C7, $11, $BB, $39, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $39, $7D, $11, $BB, $83, $C7, $FF, $FF, $FF, $FF
+P: $FF, $FF, $FF, $FF, $03, $07, $B1, $1B, $B9, $BD, $BD, $BD, $B9, $BD, $B1, $BB, $83, $87, $BF, $BF, $BF, $BF, $BF, $BF, $BF, $1F, $1F, $1F, $FF, $FF, $FF, $FF
+Q: $FF, $FF, $FF, $FF, $83, $C7, $11, $BB, $39, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $7D, $21, $6D, $11, $B3, $83, $C3, $F9, $F9, $FF, $FF
+R: $FF, $FF, $FF, $FF, $03, $07, $B1, $1B, $B9, $BD, $B9, $BD, $B1, $BB, $83, $87, $B3, $B7, $B3, $BB, $B9, $BB, $B9, $BD, $BD, $19, $19, $19, $FF, $FF, $FF, $FF
+S: $FF, $FF, $FF, $FF, $85, $C5, $11, $B9, $3D, $7D, $3F, $7F, $1F, $BF, $87, $CF, $E1, $F3, $F9, $FD, $FD, $FD, $79, $7D, $11, $3B, $43, $47, $FF, $FF, $FF, $FF
+T: $FF, $FF, $FF, $FF, $01, $01, $6D, $01, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $C7, $C7, $C7, $FF, $FF, $FF, $FF
+U: $FF, $FF, $FF, $FF, $11, $11, $BB, $11, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $BB, $93, $BB, $83, $C7, $FF, $FF, $FF, $FF
+V: $FF, $FF, $FF, $FF, $11, $11, $BB, $11, $BB, $BB, $BB, $BB, $93, $BB, $93, $D7, $D7, $D7, $D7, $D7, $D7, $D7, $C7, $EF, $EF, $EF, $EF, $EF, $FF, $FF, $FF, $FF
+W: $FF, $FF, $FF, $FF, $11, $11, $BB, $11, $BB, $BB, $BB, $BB, $BB, $BB, $AB, $AB, $AB, $AB, $AB, $AB, $93, $93, $93, $93, $BB, $BB, $BB, $BB, $FF, $FF, $FF, $FF
+X: $FF, $FF, $FF, $FF, $11, $11, $BB, $11, $93, $BB, $93, $D7, $D7, $D7, $C7, $EF, $C7, $EF, $D7, $D7, $93, $D7, $93, $BB, $BB, $11, $11, $11, $FF, $FF, $FF, $FF
+Y: $FF, $FF, $FF, $FF, $11, $11, $BB, $11, $93, $BB, $93, $D7, $D7, $D7, $C7, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $EF, $C7, $C7, $C7, $FF, $FF, $FF, $FF
+Z: $FF, $FF, $FF, $FF, $01, $01, $7B, $31, $F3, $FB, $F3, $F7, $E7, $F7, $E7, $EF, $CF, $EF, $CF, $DF, $9F, $DF, $9F, $BF, $BD, $19, $01, $01, $FF, $FF, $FF, $FF
