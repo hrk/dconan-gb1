@@ -374,11 +374,25 @@ What `build_patch.py` does, in order:
    master table;
 4. `fonttool.apply_font()`: write the English glyphs;
 5. `nondialogue.apply()`: menu/rank strings, tile patches, rank layouts, name table;
-6. `romtool.fix_header()`: header + global checksum;
-7. write the ROM and a **IPS** patch (diff of original vs. new, with small gaps merged).
+6. optional (`--speedhack`): `speedhack.apply()`, see 8.2;
+7. `romtool.fix_header()`: header + global checksum;
+8. write the ROM and a **IPS** patch (diff of original vs. new, with small gaps merged).
 
 It prints `translated N / 1565 messages`, every validation error, every non-dialogue problem, and the banks and sizes used.
 **A build with any `ERROR` line is not releasable.**
+
+### 8.2 Optional text speed-up: `--speedhack`
+
+```
+python3 build_patch.py --speedhack          # writes conan_en_speedhack.gb / .ips, the plain files stay untouched
+```
+
+`speedhack.py` is based on the [third-party]/https://www.romhacking.net/hacks/6405/) `dcgb1_speedhack.ips` (4 byte-level patches, each checked against the expected
+original bytes). The text engine waits `$C2BB` frames per character: original HI/MID/LOW = 2/3/4 (default 3), with the hack
+0/1/2 (default 1). The original IPS forgot the CONFIG-menu cursor placement (bank 0 `0x3020` compares the value with 2 and 3),
+so the cursor would sit on the wrong option; `speedhack.py` also changes those two compares to 0 and 1. The header checksum
+byte of the original IPS is not copied (`fix_header` recomputes it). Compatible with everything else: it touches no text,
+font or graphics bytes. The `speedhack` variant is a separate patch; distribute it next to the normal one.
 
 ### 8.1 The IPS patch
 
@@ -463,7 +477,8 @@ report becomes an item; each fix is a rebuild + new patch.
 
 | File | Purpose |
 |---|---|
-| `build_patch.py` | **Main entry point.** Translation files -> validated, relocated, patched ROM + IPS. |
+| `build_patch.py` | **Main entry point.** Translation files -> validated, relocated, patched ROM + IPS (`--speedhack` for the faster-text variant). |
+| `speedhack.py` | Optional faster-text patches (see 8.2). |
 | `romtool.py` | LZSS encoder, stream packer, ROM expansion + repointing, header/global checksum. |
 | `lzss.py` | LZSS decoder identical to the game's routine. |
 | `script_io.py` | Reads the master stream table, decodes streams, lossless message tokenizer. |

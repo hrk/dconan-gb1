@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the English ROM + IPS patch from translation/*.txt
-usage: python3 build_patch.py [translation_dir] [out_rom] [out_ips]
+usage: python3 build_patch.py [--speedhack] [translation_dir] [out_rom] [out_ips]
+  --speedhack  also apply speedhack.py (faster text); default output names then get a _speedhack suffix
 Untranslated messages (containing TODO) keep the original Japanese bytes (will look garbled with the new font)."""
 import os, sys, glob, re
 from romtool import *
@@ -34,7 +35,7 @@ def ips_make(orig, new):
     out += b'EOF'
     return bytes(out)
 
-def main(tdir='translation', out_rom='conan_en.gb', out_ips='conan_en.ips'):
+def main(tdir='translation', out_rom='conan_en.gb', out_ips='conan_en.ips', speedhack=False):
     orig = bytes(rom)
     streams = [load_stream(b, a)['msgs'] for b, a in stream_entries()]
     done = todo = 0; errors = []
@@ -65,6 +66,10 @@ def main(tdir='translation', out_rom='conan_en.gb', out_ips='conan_en.ips'):
     nd += screens.apply(R, os.environ.get('CONAN_CARD_FONT'), verbose=True)
     for e in nd: print('  ERROR non-dialogue:', e); errors.append(e)
     print('non-dialogue strings patched: %d' % len(nondialogue.PATCHES), '+ %d names' % len(nondialogue.NAMES))
+    if speedhack:
+        import speedhack as sh
+        for e in sh.apply(R): print('  ERROR speedhack:', e); errors.append(e)
+        print('speedhack applied (%d patches)' % len(sh.SPEED_PATCHES))
     fix_header(R)
     open(out_rom, 'wb').write(R)
     open(out_ips, 'wb').write(ips_make(orig, R))
@@ -74,4 +79,9 @@ def main(tdir='translation', out_rom='conan_en.gb', out_ips='conan_en.ips'):
 
 if __name__ == '__main__':
     a = sys.argv[1:]
-    main(*(a + [None] * 0))
+    sp = '--speedhack' in a
+    a = [x for x in a if x != '--speedhack']
+    if sp:                                   # keep the plain build's files untouched
+        a = a + [None] * (3 - len(a))
+        a[1] = a[1] or 'conan_en_speedhack.gb'; a[2] = a[2] or 'conan_en_speedhack.ips'; a[0] = a[0] or 'translation'
+    main(*a, speedhack=sp)
