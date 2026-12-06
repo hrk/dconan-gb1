@@ -272,7 +272,7 @@ talk to me!
 # JP |  いやだ<0A>
 # JP | {R:00}
 What!? A
-coded memo?
+coded note?
 Cool!!
 {PAGE}
 {R:0F}
@@ -308,17 +308,17 @@ gimme a hint
 # JP | ・・・え？ あんごうの
 # JP | メモ？ ・・・わたし
 # JP | そういうの ニガテだわ
-…Huh? A
-code memo?
-Not my thing
+Huh? A code?
+…That's not
+my thing…
 
 --- S25.M029 ---
 # JP | でもね にいさまが
 # JP | そういうの とくいよ
 # JP | きいて みたら？
 My brother's
-good at it.
-Ask him?
+good at them
+ask him…
 
 --- S25.M030 ---
 # JP | え？ あんごうの メモを
@@ -332,8 +332,8 @@ Ask him?
 # JP |  いやだ<0A>
 # JP | {R:00}
 Oh? You got
-a code memo?
-Wow…
+a code?
+Hmm…
 {PAGE}
 {R:0F}
 {R:02}
@@ -353,14 +353,15 @@ May I see?
 # JP | くみあわせで 1つの
 # JP | もじに なるんだよ
 Let's see…
-…Ah, this
-type works
+…Ah, with
+this type…
 {PAGE}
 {R:0F}
 {R:02}
-Two digits
-make one
-character.
+Each pair of
+digits makes
+one letter.
+
 
 --- S25.M032 ---
 # JP | 1726 2228・・・
@@ -373,14 +374,17 @@ character.
 # JP | ぶんが なりたって
 # JP | いるんじゃ ないかな
 1726 2228…
-It's like
-that, so…
+Being like
+that…
 {PAGE}
 {R:0F}
 {R:02}
-A sentence
-from two
-rows of text
+I think the
+message is
+made of two
+{PAGE}
+lines of
+characters.
 
 --- S25.M033 ---
 # JP | ホラ 17とか 26とか
@@ -390,44 +394,46 @@ rows of text
 # JP | ポスターを みよ って
 # JP | あるし ポスターから
 # JP | もじを ひろうんだね
-The leading
-digits are 1
-or 2, right?
+See? 17, 26…
+They start
+with either
 {PAGE}
-It says see
-the poster -
-pick letters
+1 or 2. So
+we pick let-
+ters from
+{PAGE}
+the poster.
 
 --- S25.M034 ---
 # JP | ・・・でも
 # JP | ポスター なんて
 # JP | どこに あったかな・・・
 …But where
-was a poster
-around…?
+was there a
+poster…?
 
 --- S25.M035 ---
 # JP | ざんねん だな・・・
 # JP | ボクは そういうの
 # JP | とくい なんだけど・・・
-Too bad…
-I'm good at
-these things
+Too bad… I'm
+good at this
+kinda stuff…
 
 --- S25.M036 ---
 # JP | ぼくらの
 # JP | ワンダーランド！
 # JP | ・・・か
-'Our
-Wonderland!'
+Our
+Wonderland!
 …huh
 
 --- S25.M037 ---
 # JP | おおきなゆめは
 # JP | ここにある！
 # JP | ・・・か
-'Big dreams
-are here!'
+Big dreams
+are here!
 …huh
 
 --- S25.M038 ---
@@ -442,15 +448,15 @@ are…
 # JP | この すうじの
 # JP | あんごうと てらし
 # JP | あわせて みると・・・
-Compare this
-number code
+If I compare
+the code
 with them…
 
 --- S25.M040 ---
 # JP | そ そうか！！
 # JP | わかったぞ！！
-I see!!
-Got it!!
+I-I see!!
+I've got it!
 
 --- S25.M041 ---
 # JP | コナンくん
@@ -458,7 +464,7 @@ Got it!!
 # JP | しないでね
 Conan, don't
 wander off
-too much.
+too much…
 
 --- S25.M042 ---
 # JP | オレが チョチョイの
