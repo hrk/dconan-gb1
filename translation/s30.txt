@@ -185,10 +185,12 @@ cause…<00>
 # JP | この メモは
 # JP | たむらさんの ましたに
 # JP | おちていた ものです
-Look at this
+Take a look
+at this note
+that was
 {PAGE}
-This memo
-lay under
+found right
+beneath
 Tamura.
 
 --- S30.M016 ---
@@ -202,7 +204,8 @@ He probably
 readied this
 just in case
 {PAGE}
-so you'd not
+making sure
+you wouldn't
 notice it.
 
 --- S30.M017 ---
@@ -213,13 +216,20 @@ notice it.
 # JP | これは ポスターと
 # JP | メモを くみあわせた
 # JP | あんごう なのです
-Many digits
-and 'See the
-poster' too.
+There are
+all these
+numbers and
 {PAGE}
-It combines
-memo and
+it says to
+look at the
 poster.
+{PAGE}
+It's a code
+that com-
+bines the
+{PAGE}
+poster and
+the note.
 
 --- S30.M018 ---
 # JP | それから たえこさんに
@@ -229,19 +239,23 @@ poster.
 # JP | あんごうの ときかたを
 # JP | しめす カギ
 # JP | だったんですよ
-And the '!'
-riddle Taeko
-knew of…
+And the mys-
+tery of the
+"!" that
 {PAGE}
-was the key
+Taeko knew
+about was
+also the key
+{PAGE}
 to solve the
-cipher.
+code.
 
 --- S30.M019 ---
 # JP | いまから これを
 # JP | かいどくして みましょう
-Let's decode
-it now.
+Let's try to
+decode it
+now.
 
 --- S30.M020 ---
 # JP | さてと・・・
@@ -298,9 +312,10 @@ everything.
 # JP | せんたく する
 To type, use
 the D-pad to
-move cursor,
+move the
 {PAGE}
-A selects a
+cursor, A to
+select a
 letter.
 
 --- S30.M026 ---
@@ -311,13 +326,13 @@ letter.
 # JP | ・・・だから 14かい
 # JP | もじの にゅうりょくを
 # JP | すると おわってしまう
-28 digits;
-2 digits per
-letter…
+With 28 num-
+bers and 2
+numbers per
 {PAGE}
-…After 14
-inputs it
-ends.
+letter, it
+ends after
+14 inputs.
 
 --- S30.M027 ---
 # JP | ここで おわりだと
@@ -331,9 +346,12 @@ If you think
 you're done,
 choose ED 18
 {PAGE}
-…It's the
-key proof,
-so go slow.
+…This will
+be the key
+evidence, so
+{PAGE}
+let's be
+careful.
 
 --- S30.M028 ---
 # JP | フン・・・ あんた いま

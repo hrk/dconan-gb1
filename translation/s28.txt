@@ -20,24 +20,28 @@ You two are
 accomplices,
 aren't you?
 {PAGE}
-Come on,
-confess now!
+Come on, why
+don't you
+confess!?
 
 --- S28.M003 ---
 # JP | ちょっと もうりさん
 # JP | それは ないんじゃ
 # JP | ない？
 Wait, Mouri,
-that's not
-fair, is it?
+that's going
+too far…!
 
 --- S28.M004 ---
 # JP | そうですよ このコたち
 # JP | きょう はじめて
 # JP | ここに きたんですよ
 Yes! These
-kids only
-came today!
+kids got
+here today
+{PAGE}
+for the
+first time!
 
 --- S28.M005 ---
 # JP | ・・・ったく
@@ -70,7 +74,8 @@ What!?
 # JP | けいかく
 # JP | だったんです
 It was all
-your plan.
+part of your
+plan.
 
 --- S28.M010 ---
 # JP | まだ すいそくに
@@ -80,18 +85,19 @@ your plan.
 # JP | あなたが いちばん
 # JP | あやしいんだ！
 It's a guess
-but by the
-odds,
+but going by
+the odds,
 {PAGE}
 you're the
-top suspect!
+most likely
+suspect!
 
 --- S28.M011 ---
 # JP | つまり こういう
 # JP | こと ですよ
-In short,
-it's like
-this.
+So, here's
+what hap-
+pened.
 
 --- S28.M012 ---
 # JP | だまって きいてりゃ
@@ -101,21 +107,29 @@ this.
 # JP | あんた いままでの
 # JP | じけんも すいそくで
 # JP | といて きたのか！？
-Letting you
-run your
-mouth…
+Just 'cause
+I've lis-
+tened quiet-
 {PAGE}
-You solve
-cases just
+ly, do you
+think you
+can run your
+{PAGE}
+mouth like
+that? Do you
+solve cases
+{PAGE}
 by guessing?
 
 --- S28.M013 ---
 # JP | オレが はんにん だって
 # JP | いうんなら それなりの
 # JP | しょうこを みせてみろ！
-If I'm the
-culprit,
-show proof!
+If you think
+I'm the cul-
+prit, then
+{PAGE}
+prove it!
 
 --- S28.M014 ---
 # JP | ・・・・・・・・・・
@@ -125,9 +139,11 @@ show proof!
 # JP | ・・・それ みろ！
 # JP | しょうこも ないのに
 # JP | ひとを うたがうなよな！
-See!? Don't
-accuse folks
-w/o proof!
+See!? You
+can't accuse
+people with-
+{PAGE}
+out proof!
 
 --- S28.M016 ---
 # JP | ・・・このあと オレは
@@ -137,13 +153,17 @@ w/o proof!
 # JP | そのうち けいびいんが
 # JP | みっしつに きづき
 # JP | けいさつを よび
-…Then I
-hunted for
-proof…
+…So I looked
+for evidence
+everywhere…
 {PAGE}
-A guard soon
-noticed us &
-got police.
+Before long,
+a guard no-
+ticed the
+{PAGE}
+locked doors
+and called
+the police.
 
 --- S28.M017 ---
 # JP | ぜんいん たすけられたが
@@ -155,11 +175,14 @@ got police.
 # JP | かいけつ した・・・<00>
 We were all
 saved, but
-no proof…
+no proof was
 {PAGE}
-Tamura took
-the blame,
-case closed<00>
+found… the
+case was
+closed with
+{PAGE}
+Tamura held
+responsible.<00>
 
 --- S28.M018 ---
 # JP | ・・・でも あくまでも
@@ -168,20 +191,21 @@ case closed<00>
 # JP | そんなんじゃ しょうこ
 # JP | ふじゅうぶんって ことに
 # JP | なるんじゃ ないのかい？
-…Yet it's
-just a guess
+…But this is
+just specu-
+lation, no?
 {PAGE}
 Isn't that
-insufficient
-as proof?
+insuffient
+as evidence?
 
 --- S28.M019 ---
 # JP | それは あとで
 # JP | しらべれば わかる
 # JP | こと ですよ
-Investigate
-and you'll
-know soon.
+That's some-
+thing we can
+check later.
 
 --- S28.M020 ---
 # JP | フウン・・・
@@ -196,13 +220,16 @@ Is that so?
 # JP | {PAGE}
 # JP | けいさつを よび
 # JP | オレたちは たすけられた
-A guard soon
-noticed the
-secret room,
+…After that,
+a guard no-
+ticed the
 {PAGE}
+locked park,
 called the
-police, and
-saved us.
+police and
+{PAGE}
+we were
+rescued.
 
 --- S28.M022 ---
 # JP | もうり こごろうの
@@ -212,19 +239,20 @@ saved us.
 # JP | とりあえず たいほ
 # JP | されたが ヤツの
 # JP | いう とおり
-As Kogoro
-deduced,
+Per Kogoro's
+deduction,
 Okubo was
 {PAGE}
-arrested,
-but as he
-said,
+arrested.
+But just as
+he said…
 
 --- S28.M023 ---
 # JP | すぐに しゃくほう
 # JP | された・・・
-he was freed
-soon after.
+he was re-
+leased soon
+after…
 
 --- S28.M024 ---
 # JP | しょうこ ふじゅうぶんと
@@ -233,12 +261,17 @@ soon after.
 # JP | もうりくんの すいりだし
 # JP | しばらく ヤツを
 # JP | およがせて みるさ
-Evidence was
-too thin…
+There's not
+enough evi-
+dence, but
 {PAGE}
-Mouri's idea
-is fine; we
+since it's
+your deduc-
+tion, we'll
+{PAGE}
 let him run
+free for a
+while.
 
 --- S28.M025 ---
 # JP | しばらくして さいど
@@ -248,13 +281,13 @@ let him run
 # JP | そのころ ヤツは
 # JP | とっくに ゆくえを
 # JP | くらましたと いう・・・<00>
-Later, Okubo
-was to be
-questioned
+When they
+decided to
+question him
 {PAGE}
-again, but
-he had long
-since fled<00>
+again… he'd
+long since
+disappeared…<00>
 
 --- S28.M026 ---
 # JP | しつれいね！
@@ -263,13 +296,17 @@ since fled<00>
 # JP | {PAGE}
 # JP | ようするに しょうこが
 # JP | ないって ことでしょう？
-How rude!
-Don't decide
-by guessing!
+How insult-
+ing! Don't
+decide who's
 {PAGE}
-In short
+guilty based
+on guess-
+work!
+{PAGE}
+In short,
 you have no
-proof.
+evidence.
 
 --- S28.M027 ---
 # JP | し しかし・・・
@@ -279,17 +316,19 @@ B-but…
 # JP | しかしも なにも
 # JP | ないでしょ！？ なにが
 # JP | めいたんていよ！！
-No buts!
-Some great
-detective!!
+No "buts"!
+Are you re-
+ally a great
+{PAGE}
+detective!?
 
 --- S28.M029 ---
 # JP | まあ まあ たえこさん
 # JP | そんなに どならなくても
 # JP | ・・・
 Now, now,
-Taeko, don't
-shout so…
+Taeko, there
+is no need…
 
 --- S28.M030 ---
 # JP | みずほちゃん・・・
@@ -298,10 +337,11 @@ shout so…
 # JP | {PAGE}
 # JP | これが おこらずに
 # JP | いられると おもう！？
-Mizuho…
-I'm about to
-be blamed!?
+Mizuho… I'm
+about to be
+made the
 {PAGE}
+culprit!?
 How could I
 stay calm!?
 
@@ -314,8 +354,8 @@ stay calm!?
 # JP | する ひとじゃ
 # JP | ないんですよ・・・
 True…
-Mr. Mouri,
-think again
+Mr Mouri,
+think again…
 {PAGE}
 Taeko isn't
 the type to
@@ -327,13 +367,14 @@ do that…
 # JP | なおして みましょう
 …R-right.
 Let me think
-again.
+again…
 
 --- S28.M033 ---
 # JP | ふざけるな！！
 # JP | すいそく だと！？
 Quit it!!
-Guesswork!?
+Still trying
+to guess!?
 
 --- S28.M034 ---
 # JP | なにか しょうこでも

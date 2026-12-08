@@ -309,7 +309,7 @@ everything.
 # JP |  うん ありがとう
 # JP |  それよりも・・・<0A>
 # JP | {R:00}
-But Brother
+My brother
 is good at
 that stuff.
 {PAGE}

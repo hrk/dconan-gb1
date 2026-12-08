@@ -9,12 +9,13 @@
 # JP | セーフティ ガードに
 # JP | はものの あとが
 # JP | ありました
-As for the
-owner's seat
+About where
+the owner
+was sitting…
 {PAGE}
 there were
-blade marks
-on the rail.
+knife marks
+on the belt.
 
 --- S27.M001 ---
 # JP | これを じっこうし
@@ -24,13 +25,16 @@ on the rail.
 # JP | となりに すわっていた
 # JP | たむらさん しか
 # JP | いません
-To do this
-and lure the
-owner to it,
+The only one
+who could do
+it and lead
 {PAGE}
-only Tamura,
-who sat next
-to him.
+the owner to
+that seat
+was Tamura,
+{PAGE}
+who sat be-
+side him.
 
 --- S27.M002 ---
 # JP | そんなことが できるのは
@@ -46,7 +50,10 @@ manage that.
 # JP | ように みえますが
 Tamura's
 suicide made
-it seem over
+it seem like
+{PAGE}
+the case was
+solved.
 
 --- S27.M004 ---
 # JP | じつは たむらさんは
@@ -56,7 +63,7 @@ Actually,
 Tamura was
 murdered…
 {PAGE}
-by the true
+…by the true
 culprit.
 
 --- S27.M005 ---
@@ -66,13 +73,17 @@ culprit.
 # JP | オーナーに たいしての
 # JP | うらみが あったんです
 # JP | ・・・たぶん あなたにも
-Besides the
-note, Tamura
-had a grudge
+In addition
+to what he
+wrote in the
 {PAGE}
+will, Tamura
+had a grudge
 against the
+{PAGE}
 owner… and
-maybe you.
+against you
+too.
 
 --- S27.M006 ---
 # JP | コースターの トリックに
@@ -83,12 +94,16 @@ maybe you.
 # JP | あんなに こった
 # JP | しかけを つくる なんて
 The coaster
-trick, even
-for suicide
+trick… even
+if he was
 {PAGE}
-no one would
-build a trap
-so elaborate
+set on com-
+mitting sui-
+cide… why
+{PAGE}
+build such
+an elaborate
+trap?
 
 --- S27.M007 ---
 # JP | おかしいとは
@@ -103,8 +118,8 @@ W-what…!
 --- S27.M009 ---
 # JP | やっぱり
 # JP | あんた だったのか・・・
-It was you
-after all…
+So it really
+was you…
 
 --- S27.M010 ---
 # JP | そう・・・
@@ -430,6 +445,6 @@ the coaster!
 # JP | ・・・これは あなたが
 # JP | たむらさんに しじ した
 # JP | ことじゃ ないんですか？
-…Did you
+…Didn't you
 order Tamura
 to do this?

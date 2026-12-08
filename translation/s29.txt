@@ -23,18 +23,20 @@ F-Father!?
 All of this
 is <08>
 's
-story.
+staged act.
 {PAGE}
-Check again:
-Body: <08>
+Check again
+<08>
+'s
 {R:01}
-you'll know.
+body to see.
 
 --- S29.M003 ---
 # JP | さあ！ しらべて
 # JP | みましょう！
-Come! Let's
-investigate!
+Come on!
+Let's take
+a look!
 
 --- S29.M004 ---
 # JP | ・・・しかし
@@ -47,11 +49,11 @@ investigate!
 …But
 {R:08}
  was
-surely dead.
+really dead.
 {PAGE}
-A guard soon
-noticed the
-secret room
+After that,
+a guard no-
+ticed the
 
 --- S29.M005 ---
 # JP | けいさつに れんらく
@@ -61,13 +63,17 @@ secret room
 # JP | じけんは たむらさんが
 # JP | はんにんと され
 # JP | かいけつ した・・・<00>
-got police,
-we were
-rescued, but
+locked doors
+and called
+the police.
 {PAGE}
-Tamura took
-the blame,
-case closed<00>
+We were res-
+cued, but
+the case was
+{PAGE}
+closed with
+Tamura held
+responsible…<00>
 
 --- S29.M006 ---
 # JP | まだ わからない ことも
@@ -76,26 +82,27 @@ case closed<00>
 # JP | なぜ こんな ことを
 # JP | したのか
 Much remains
-unclear, but
+unclear…
 {R:0C}
-why did you
-do this?
+Why did they
+do this…?
 
 --- S29.M007 ---
 # JP | あなたに せつめい
 # JP | して もらいましょうか！
 # JP | {R:08}
 # JP | ！
-Now explain,
+Will you
+explain?
 {R:08}
 !
 
 --- S29.M008 ---
 # JP | つまり こういう
 # JP | こと ですよ
-In short,
-it's like
-this.
+So, here's
+what hap-
+pened.
 
 --- S29.M009 ---
 # JP | だまってれば いいたい
@@ -105,11 +112,14 @@ this.
 # JP | いいかげんに してよ！！
 # JP | だいたい しょうこも
 # JP | なしに なんなの！？
-You say
-whatever you
-want…
+You've been
+running your
+mouth just
 {PAGE}
+because I've
+kept quiet…
 Enough!!
+{PAGE}
 Where's your
 proof!?
 
@@ -122,20 +132,24 @@ proof!?
 # JP | ふざけるのも
 # JP | いいかげんに してよ！！
 You're just
-accusing at
-random!!
+randomly ac-
+cusing some-
 {PAGE}
-Some great
-detective!
-Stop it!!
+one!
+What a great
+detective!!
+{PAGE}
+Stop this
+ridiculous
+act!!
 
 --- S29.M011 ---
 # JP | （うわ・・・ そーとー
 # JP |  おこってるな・・・
 # JP |  えんぎ なのか？）
 (Whoa… so
- mad… Is
- it acting?)
+angry… Is it
+an act?)
 
 --- S29.M012 ---
 # JP | と とにかく
@@ -308,12 +322,12 @@ Uncle…<00>
 # JP | あなただ！
 # JP | {R:08}
 # JP | ！！
-I know the
-mystery and
-culprit too…
+I've figured
+it all out:
+the mystery…
 {PAGE}
-The culprit
-is… you,
+and the cul-
+prit. It is…
 {R:08}
 !!
 
@@ -327,16 +341,16 @@ M-me!?
 # JP | ちょっと・・・
 # JP | ウ ウソでしょう！？
 Hold on…
-Y-you're
+A-are you
 joking!?
 
 --- S29.M029 ---
 # JP | ウソじゃ ありません
 # JP | つまり こういう
 # JP | カラクリ だったんですよ
-No lie.
+It's no lie.
 This is how
-it worked.
+it went…
 
 --- S29.M030 ---
 # JP | すべては <08>
@@ -380,14 +394,15 @@ Now explain,
 # JP | あの ないようの ことで
 # JP | たむらさんを おどし
 # JP | オーナーを ころさせた
-So you faked
+You forged
 Tamura's
-will,
+will while
 {PAGE}
-You used it
-to coerce
-Tamura into
+using its
+contents to
+blackmail
 {PAGE}
+him into
 killing the
 owner.
 
@@ -398,29 +413,41 @@ owner.
 # JP | ふくざつ すぎた
 # JP | コースターの トリックの
 # JP | おかげ ですよ
-I saw that
-his suicide
-was murder
+I realized
+the suicide
+was actually
 {PAGE}
-thanks to
-the overly
-fancy trick.
+murder due
+to the over-
+ly elaborate
+{PAGE}
+trick.
 
 --- S29.M035 ---
 # JP | ああいう しかけは
 # JP | よほど コースターに
 # JP | くわしく なければ・・・
-Only experts
-on coasters
-could rig it
+You'd have
+to know an
+awful lot
+{PAGE}
+about coast-
+ers to de-
+vise such a
+{PAGE}
+trick.
 
 --- S29.M036 ---
 # JP | めいたんていさん・・・
 # JP | いいがかりは よして
 # JP | くれないかな・・・
-Mr. Sleuth,
-Please drop
-the claims.
+Mr Great de-
+tective,
+please stop
+{PAGE}
+making base-
+less accusa-
+tions…
 
 --- S29.M037 ---
 # JP | どうしても オレを
@@ -428,20 +455,23 @@ the claims.
 # JP | {PAGE}
 # JP | しょうこの ひとつでも
 # JP | もって くるんだな！
-If you must
-make me the
-culprit…
+If you want
+to make me
+the culprit…
 {PAGE}
-Bring even
-one proof!
+then bring
+me at least
+one piece of
+{PAGE}
+evidence!
 
 --- S29.M038 ---
 # JP | しょうこは ありますよ
 # JP | けっていてきな
 # JP | しょうこ がね・・・
 I do have
-proof… a
-decisive one
+proof… a de-
+cisive one…
 
 --- S29.M039 ---
 # JP | な・・・ なんだと！？
@@ -451,9 +481,13 @@ W-what!?
 # JP | あんたの いっている
 # JP | ことは けっきょく
 # JP | すいそく なんだろう？
-In the end,
-what you say
-is a guess.
+After all,
+what you're
+saying is
+{PAGE}
+just specu-
+lation,
+isn't it?
 
 --- S29.M041 ---
 # JP | た たむらさんが！？

@@ -52,21 +52,24 @@ Go back?
 # JP | どうしようも ないなら
 # JP | けいびいんが きづくのを
 # JP | まつしか ないな・・・
-Somehow we
-have to get
+We must get
 out of here
+somehow…
 {PAGE}
-Otherwise we
-wait for the
-guards…
+Otherwise,
+we'll have
+to wait for
+{PAGE}
+a guard to
+notice…
 
 --- S24.M006 ---
 # JP | コナン おまえも
 # JP | らんの ところで
 # JP | おとなしく してろよ
 Conan, you
-stay by Ran
-quietly.
+stay quietly
+with Ran.
 
 --- S24.M007 ---
 # JP | あの コースターを
