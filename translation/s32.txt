@@ -398,7 +398,7 @@ person…)
 # JP | はんにんが わかりました
 # JP | {R:08}
 # JP |  です！
-I know who
-did it…
+I know who's
+the culprit…
 {R:08}
 !

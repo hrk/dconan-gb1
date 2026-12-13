@@ -250,7 +250,7 @@ solve it
 alone to im-
 {PAGE}
 press Ayumi,
-aren't you?
+don't you?
 
 --- S25.M023 ---
 # JP | ・・・・・・・・・・
@@ -373,7 +373,7 @@ one letter.
 # JP | 2ぎょうの もじれつから
 # JP | ぶんが なりたって
 # JP | いるんじゃ ないかな
-1726 2228…
+1526 2128…
 Being like
 that…
 {PAGE}
@@ -394,7 +394,7 @@ characters.
 # JP | ポスターを みよ って
 # JP | あるし ポスターから
 # JP | もじを ひろうんだね
-See? 17, 26…
+See? 15, 26…
 They start
 with either
 {PAGE}
@@ -424,16 +424,16 @@ kinda stuff…
 # JP | ぼくらの
 # JP | ワンダーランド！
 # JP | ・・・か
-Our
-Wonderland!
+BOOK
+TICKETS!
 …Huh.
 
 --- S25.M037 ---
 # JP | おおきなゆめは
 # JP | ここにある！
 # JP | ・・・か
-Big dreams
-are here!
+FUN IS
+FUNKY!
 …Huh.
 
 --- S25.M038 ---

@@ -5,7 +5,7 @@ tr={
 0:["...","H-huh!?"],
 1:["Hmph... What","kind of code","is this!",P,"It means","nothing!"],
 2:["Strange...","Where did I","go wrong!?"],
-3:["CULPRIT IS","OKUBO...","It's Okubo!!",P,"Now stop","stalling and","confess!?"],
+3:["IT IS","OKUBO...","It's Okubo!!",P,"Now stop","stalling and","confess!?"],
 4:["Heh...","That Tamura,","nice move..."],
 5:["Right, I","planned this","whole case,",P,"But they","started it:","owner/Tamura"],
 6:["The owner","offered cash","for my own",P,"design firm,","but he never","kept it."],

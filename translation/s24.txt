@@ -13,16 +13,16 @@ this here?
 # JP | ぼくらの
 # JP | ワンダーランド！
 # JP | ・・・か
-Our
-Wonderland!
+BOOK
+TICKETS!
 …Huh.
 
 --- S24.M002 ---
 # JP | おおきなゆめは
 # JP | ここにある！
 # JP | ・・・か
-Big dreams
-are here!
+FUN IS
+FUNKY!
 …Huh.
 
 --- S24.M003 ---
@@ -428,9 +428,9 @@ There are
 numbers all
 over it…
 {PAGE}
-1726 2228 23
-26 2628 1711
-1226 1211
+1526 2128 15
+16 2612 1428
+1226 1112
 {PAGE}
 …Look at
 the poster…
@@ -468,8 +468,8 @@ area…
 # JP | ぼくらの
 # JP | ワンダーランド！
 # JP | ・・・この ことばと
-'Our
-Wonderland!'
+BOOK
+TICKETS'
 …this and
 
 --- S24.M037 ---
@@ -479,9 +479,9 @@ Wonderland!'
 # JP | {PAGE}
 # JP | ・・・いったい どんな
 # JP | いみが あるんだ？
-1726 2228 23
-26 2628 1711
-1226 1211
+1526 2128 15
+16 2612 1428
+1226 1112
 {PAGE}
 …What do
 they mean?
@@ -498,8 +498,8 @@ as it is…
 # JP | おおきなゆめは
 # JP | ここにある！
 # JP | ・・・この ことばと
-'Big dreams
-are here!'
+FUN IS
+FUNKY!
 …this and
 
 --- S24.M040 ---

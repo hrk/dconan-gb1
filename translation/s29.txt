@@ -155,9 +155,11 @@ an act?)
 # JP | と とにかく
 # JP | あとは けいさつで
 # JP | はなしを・・・
-Anyway, the
-police can
-talk…
+W-we'll dis-
+cuss the
+rest with
+{PAGE}
+the police…
 
 --- S29.M013 ---
 # JP | すきに すれば！？
@@ -175,26 +177,34 @@ go anywhere!
 # JP | もういっぺん いって
 # JP | みろ・・・ だれが
 # JP | はんにん だって？
-Hmph… Some
-detective!
+Some great
+detective
+you are…
 {PAGE}
 Say that
-again… Who
-did it?
+again… who
+are you
+{PAGE}
+calling the
+culprit!?
 
 --- S29.M015 ---
 # JP | と・・・ とにかく
 # JP | けいさつへ・・・
-A-anyway,
-to police…
+A-anyway…
+the police…
 
 --- S29.M016 ---
 # JP | ・・・すきに しろ
 # JP | オレは やってない
 # JP | しらべれば わかることだ
 …Do as you
-like. Not me
-Look into it
+please. It
+wasn't me.
+{PAGE}
+You'll find
+out if you
+investigate.
 
 --- S29.M017 ---
 # JP | もうりさん・・・
@@ -203,20 +213,24 @@ Look into it
 # JP | {PAGE}
 # JP | そう
 # JP | おっしゃるんですね？
-Mr. Mouri…
-So you still
-say it's me?
+Mr Mouri… So
+you insist I
+am the cul-
 {PAGE}
-Is that your
-final word?
+prit… That's
+what you're
+saying?
 
 --- S29.M018 ---
 # JP | ええ・・・ あとは
 # JP | けいさつで はなしを
 # JP | して もらえますか？
-Yes. Explain
-the rest to
-the police.
+Yes… could
+we discuss
+the rest
+{PAGE}
+with the
+police?
 
 --- S29.M019 ---
 # JP | でも わたし・・・
@@ -226,21 +240,25 @@ the police.
 # JP | ・・・まあ いいわ
 # JP | けいさつが きちんと
 # JP | しらべて くれる ハズね
-I can only
-say I don't
-know…
+But I… All I
+can say is
+that I don't
 {PAGE}
-…Oh well,
+know any-
+thing… Well,
+fine. The
+{PAGE}
 police will
-investigate.
+investigate
+properly.
 
 --- S29.M020 ---
 # JP | ただ・・・ わたし
 # JP | もうりさんを
 # JP | みそこないました・・・
-But… I
-misread you,
-Mr. Mouri…
+But… I mis-
+judged you,
+Mr Mouri…
 
 --- S29.M021 ---
 # JP | ・・・このあと
@@ -249,13 +267,16 @@ Mr. Mouri…
 # JP | {PAGE}
 # JP | けいさつを よび
 # JP | オレたちは たすけられた
-A guard soon
-noticed the
-secret room,
+…After that,
+a guard no-
+ticed the
 {PAGE}
+locked park,
 called the
 police, and
-saved us.
+{PAGE}
+we were
+rescued.
 
 --- S29.M022 ---
 # JP | もうり こごろうの
@@ -266,14 +287,14 @@ saved us.
 # JP | とりあえず たいほ
 # JP | されたが すぐに
 # JP | しゃくほう された・・・
-As Kogoro
-deduced,
+Per Kogoro's
+deduction,
 {R:08}
  was
 {PAGE}
 arrested,
-but freed
-soon after.
+but soon
+released.
 
 --- S29.M023 ---
 # JP | もうりくん こまるよ
@@ -283,13 +304,17 @@ soon after.
 # JP | けいさつの いしんに
 # JP | かかわること なんだよ
 # JP | わかっとるのかね？
-Mouri, this
-is trouble!
-No proof…
+Mouri, you
+can't accuse
+people with-
 {PAGE}
-Police honor
-is at stake!
-Understand?
+out proof!
+The reputa-
+tion of the
+{PAGE}
+police is at
+stake! You
+understand?!
 
 --- S29.M024 ---
 # JP | オレは とんだ
@@ -299,13 +324,13 @@ Understand?
 # JP | おかげで おっちゃんに
 # JP | とんだ ハジを かかせて
 # JP | しまった・・・
-I seem to
-have totally
-misjudged…
+It seems I
+was totally
+wrong…
 {PAGE}
-Now I've
-shamed Uncle
-badly…
+And I made
+Uncle lose
+face…
 
 --- S29.M025 ---
 # JP | ごめんな
@@ -369,12 +394,12 @@ plan.
 # JP | {PAGE}
 # JP | まだ わからない
 # JP | ことも いくつか ある
-…My theory
-is only a
-guess so far
+…Yet this is
+just specu-
+lation.
 {PAGE}
-and several
-things are
+There are
+still things
 unclear.
 
 --- S29.M032 ---
@@ -382,7 +407,8 @@ unclear.
 # JP | もらいましょうか！
 # JP | {R:08}
 # JP | ！！
-Now explain,
+Will you
+explain 'em,
 {R:08}
 !!
 

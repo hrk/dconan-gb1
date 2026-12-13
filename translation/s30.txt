@@ -16,10 +16,11 @@ H-huh!?
 # JP | わからねーじゃ ねーか！
 Hmph… What
 kind of code
-is this!
+is this!?
 {PAGE}
-It means
-nothing!
+I can't make
+any sense of
+it!
 
 --- S30.M002 ---
 # JP | おっかしーなー・・・
@@ -37,21 +38,21 @@ go wrong!?
 # JP | さあ いいかげんに
 # JP | かんねん したら
 # JP | どうですか！？
-CULPRIT IS
-OKUBO…
-It's Okubo!!
+ITISOKUBO…
+The culprit
+is Okubo!!
 {PAGE}
-Now stop
-stalling and
-confess!?
+Why don't
+you give up
+already?!
 
 --- S30.M004 ---
 # JP | フッ・・・
 # JP | たむらの ヤツ
 # JP | あじな マネを・・・
-Heh…
-That Tamura,
-nice move…
+Heh… That
+Tamura…quite
+a trick…
 
 --- S30.M005 ---
 # JP | この じけんは あんたの
@@ -61,13 +62,17 @@ nice move…
 # JP | でも もとはと いえば
 # JP | オーナーや たむらが
 # JP | わるいんだぜ
-Right, I
-planned this
-whole case,
+Just as you
+said, it was
+all my plan.
 {PAGE}
-But they
-started it:
-owner/Tamura
+But the
+owner and
+Tamura were
+{PAGE}
+to blame in
+the first
+place!
 
 --- S30.M006 ---
 # JP | オーナーは オレに
@@ -78,12 +83,12 @@ owner/Tamura
 # JP | いってて いつまでも
 # JP | やくそくを まもらないし
 The owner
-offered cash
-for my own
+promised to
+fund my own
 {PAGE}
 design firm,
 but he never
-kept it.
+honoured it.
 
 --- S30.M007 ---
 # JP | たむらは オーナーの
@@ -93,13 +98,20 @@ kept it.
 # JP | オレの ことを
 # JP | わらうんだぜ・・・
 # JP | アタマに くるよな
-Tamura only
-hides behind
-the owner,
+Tamura
+couldn't do
+a thing
 {PAGE}
-yet laughed
-at me. It's
-infuriating!
+without hid-
+ing behind
+the owner…
+{PAGE}
+And yet he
+dared to
+laugh at me…
+{PAGE}
+It really
+got to me!
 
 --- S30.M008 ---
 # JP | オマケに オーナーには
@@ -109,13 +121,16 @@ infuriating!
 # JP | オレが アイツらを
 # JP | ころしたくなる りゆうが
 # JP | わかるだろ？
-Plus he made
-me meet some
-odd woman,
+Plus… the
+owner tried
+to set me up
+{PAGE}
+with some
+weird woman…
 {PAGE}
 See why I'd
-want them
-dead?
+feel like
+killing 'em?
 
 --- S30.M009 ---
 # JP | ・・・しかし しっぱい
@@ -125,12 +140,17 @@ dead?
 # JP | しかけの せっけいを
 # JP | している うちに
 # JP | おもしろく なってきてさ
-…I failed.
-The coaster
-trick was…
+…However I
+messed up…
+Designing
 {PAGE}
-Designing it
-got fun, see
+the coaster
+trick got so
+interesting
+{PAGE}
+that I got
+carried
+away.
 
 --- S30.M010 ---
 # JP | よく できてた だろ？
@@ -140,21 +160,28 @@ got fun, see
 # JP | あーあ・・・ なんか
 # JP | スッキリした・・・ さて
 # JP | けいさつでも まつか
-Slick, huh?
-I wanted to
-tell someone
+Clever, no?
+I've wanted
+to share it
 {PAGE}
-Ahh, relief.
-Time to wait
-for police.
+for so long…
+Ahh… feels
+better now.
+{PAGE}
+Well, time
+to wait for
+the police.
 
 --- S30.M011 ---
 # JP | な・・・ なんて ヤツだ
 # JP | ふてぶてしいのか
 # JP | キモが すわってるのか
-Nervy guy…
-Brazen? Or
-just calm?
+W… What a
+guy. Is he
+shameless or
+{PAGE}
+just unflap-
+pable?
 
 --- S30.M012 ---
 # JP | ・・・まさか そんな
@@ -167,17 +194,17 @@ reason…
 # JP | ・・・しかし おおくぼ
 # JP | らしいと いえば
 # JP | らしいか・・・
-…Still,
-that's very
-like Okubo.
+…But that's
+very like
+Okubo…
 
 --- S30.M014 ---
 # JP | ホントに・・・
 # JP | どうしようも ない
 # JP | ひと よね・・・<00>
-Honestly…
-He's a lost
-cause…<00>
+Honestly… he
+is hopeless
+isn't he…?<00>
 
 --- S30.M015 ---
 # JP | これを みて ください
@@ -299,7 +326,7 @@ Phew…
 # JP | ・・・まいったな
 # JP | ぜんぶ はくじょう
 # JP | して やるぜ
-I give up.
+…I give up.
 I'll confess
 everything.
 

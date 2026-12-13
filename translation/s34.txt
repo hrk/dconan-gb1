@@ -214,13 +214,17 @@ this case!<00>
 # JP | ・・・ただ はんにんの
 # JP | ごさんは あんごうが
 # JP | のこされた ことだ
-The case was
-all planned
-meticulously
+The whole
+incident was
+planned
 {PAGE}
-…One slip:
-they left
-a cipher.
+carefully…
+but the cul-
+prit made a
+{PAGE}
+mistake:
+leaving the
+code behind.
 
 --- S34.M016 ---
 # JP | だけど あんごうだけ
@@ -230,13 +234,16 @@ a cipher.
 # JP | きちんと とかないと
 # JP | じけんは かいけつ
 # JP | できないぞ
-Solving only
-the cipher
-won't do;
+Solving the
+code alone
+won't do it.
 {PAGE}
-explain the
-plan as well
-or no end.
+Figure out
+the plan as
+well or the
+{PAGE}
+case won't
+be solved.
 
 --- S34.M017 ---
 # JP | ・・・あと これは
@@ -245,20 +252,23 @@ or no end.
 # JP | はんにんは この
 # JP | けいかく はんざいに
 # JP | こだわりすぎて
-…And just
-my hunch:
+…And just a
+hunch: the
+culprit was
 {PAGE}
-the culprit
-is obsessed
-with it
+too obsessed
+with this
+elaborate
+{PAGE}
+plan.
 
 --- S34.M018 ---
 # JP | その せいで あしもとを
 # JP | すくわれる
 # JP | きが するな・・・
-and that may
-trip them up
-in the end
+I feel it'll
+be their
+undoing…
 
 --- S34.M019 ---
 # JP | この じけんには

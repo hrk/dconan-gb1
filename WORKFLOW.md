@@ -451,6 +451,27 @@ Found with two save states (one A press from the map screen) and the tracer.
    `HALL`, `GALLERY`, ...: `#` black, `.` white, 7 rows) and checks the original bytes first. `check_maps.py` renders the three
    floors from the patched ROM (B3F is drawn by writing its expanded map into the BG map, it cannot be reached from the states).
 
+### 7.9 The cipher puzzle of the final deduction (`cipher.py`)
+
+The "type the answer" screen of S30 is a grid minigame, not a text-entry screen. Findings (traced in the original ROM):
+
+1. Two posters, each a 2-row grid. Cell 8 of row 1 is `ED` (confirm); the `!` cell swaps the poster. Each A press appends the cell to a
+   position record (`$C475`, 14 bytes) and, except for `!`/`ED`, its character code to a typed-text record (`$C48C`, shown in the message box).
+2. Position byte = `0x80 if the poster shown AFTER the press is poster 1` | `row<<4` | `col` (0-based). After 14 presses (or on `ED`) the game
+   compares the records with the tables at file 0x94AE (14 bytes) and 0x94BC (9 bytes). Immediates `14`/`9` stay unchanged.
+3. Cell character codes: poster 1 at 0x949E, poster 2 at 0x948E (row 1 then row 2; `FF`=ED, `FE`=`!`, `00`=blank). The clue shown on screen
+   is two digit tables (0x9275/0x9286, one byte per digit, 0 = space).
+4. The grid is a map (bank 9, metatile table 0x253F9, 4 bytes per metatile). A cell is a metatile whose glyph tile (ROM 0x29CB0 + 16*(id-0x20))
+   is the letter; each poster owns 10 glyph slots and any cell may point to any slot of its poster, so there is no dependence on the kana layout.
+   Poster 2's ぼ/ダ/ド slots carry a dakuten tile in the metatile; `cipher.py` makes them plain.
+5. `cipher.py` has the variables `POSTER1`, `POSTER2` (the letters of the cells; poster 1 = 7+5 cells, poster 2 = 4+7 cells, `!` is fixed) and
+   `PATH` (letter, poster it is picked on). It computes the 14 positions, the digits and the tables, copies the letters from the game's
+   capital-letter font into the glyph slots, and refuses posters that need more than 10 different letters. Run `python3 cipher.py` to see
+   the solution and the clue. Current English: "FUN IS / HERE!" and "BOOK / TICKETS!", answer ITISOKUBO, clue `1626 2128 16 / 17 2612 1428 / 1326 1112`.
+6. The clue digits also appear in the dialogue (`tl_s24.py` M33/M37, `tl_s25.py` M32) and the poster slogans in S24 M1/M2/M36/M39 and S25 M36/M37:
+   change them together with the variables. `ci_test.py ROM tag` plays the solution from the user's save state on a ROM that differs from
+   the original only in the cipher tables (state files only fit the original dialogue layout).
+
 ## 9. Phase 8: testing, coverage and the playtest loop
 
 ### 9.1 Automated checks
@@ -503,6 +524,7 @@ report becomes an item; each fix is a rebuild + new patch.
 | `import_title.py` | Edited title screenshot -> tile patches (`title_tiles_data.py`, generated) for the title graphics. |
 | `screens.py` | Case title cards + password screen: tile block, placement records, external 8x16 font. |
 | `st2sm.py`, `shot_state.py`, `hh_dump.py`, `hh_run.py`, `check_screens.py`, `mock_cards.py` | Save-state tools: load a state in PyBoy / the tracer, dump maps, render previews. |
+| `cipher.py`, `ci_test.py` | Cipher puzzle (posters, path, clue digits, glyph tiles); emulator test of the solution. `ci_*.py` = tracing scripts. |
 | `maps.py`, `check_maps.py` | Map-screen room labels (B2F/B1F/B3F) as tile patches; render check. `map_shot.py`, `map_dump.py`, `map_tiles.py`, `map_trace*.py` = the tracing tools used to find them. |
 | `nondialogue.py` | Menus, command window, names, ranks: in-place string patches, tile patches (dakuten), rank layouts, name table. |
 
