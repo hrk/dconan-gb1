@@ -469,7 +469,7 @@ area…
 # JP | ワンダーランド！
 # JP | ・・・この ことばと
 BOOK
-TICKETS'
+TICKETS!
 …this and
 
 --- S24.M037 ---

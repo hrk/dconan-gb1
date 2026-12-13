@@ -253,10 +253,10 @@ poster.
 {PAGE}
 It's a code
 that com-
-bines the
+bines both
 {PAGE}
 poster and
-the note.
+note.
 
 --- S30.M018 ---
 # JP | それから たえこさんに

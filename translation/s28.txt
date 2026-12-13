@@ -107,19 +107,17 @@ pened.
 # JP | あんた いままでの
 # JP | じけんも すいそくで
 # JP | といて きたのか！？
-Just 'cause
 I've lis-
 tened quiet-
+ly while you
 {PAGE}
-ly, do you
-think you
-can run your
+were running
+your mouth
+like that.
 {PAGE}
-mouth like
-that? Do you
-solve cases
-{PAGE}
-by guessing?
+Do you solve
+cases by
+guessing?
 
 --- S28.M013 ---
 # JP | オレが はんにん だって

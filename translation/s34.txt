@@ -10,13 +10,19 @@
 # JP | この ゲームは
 # JP | シナリオを すすめないと
 # JP | しんそうが みえないんだ
-…I want to
-end this and
-save lives,
+…I'd like to
+solve this
+without any
 {PAGE}
-Play on, or
-the truth
-stays hidden
+more victims
+but in this
+game, to
+{PAGE}
+uncover the
+truth, you
+must advance
+{PAGE}
+the story.
 
 --- S34.M001 ---
 # JP | ・・・まあ バッド
@@ -25,13 +31,17 @@ stays hidden
 # JP | {PAGE}
 # JP | あせらずに シナリオを
 # JP | おって いこうぜ<00>
-Even a bad
-ending hints
-like this
+…Even if you
+get a bad
+ending, you
 {PAGE}
-So relax and
-follow the
-story.<00>
+still get
+hints like
+these. Take
+{PAGE}
+your time
+and follow
+the story.<00>
 
 --- S34.M002 ---
 # JP | ・・・かんがえる
@@ -41,21 +51,24 @@ story.<00>
 # JP | じけんを かいけつ
 # JP | する ための
 # JP | ヒントに なってるからな
-…The Think
+…The THINK
 command is
-pretty vital
+pretty im-
 {PAGE}
-It hints at
-solving the
-case.
+portant. It
+gives you
+hints that
+{PAGE}
+help solve
+the case.
 
 --- S34.M003 ---
 # JP | ・・・それに 3つの
 # JP | こうもくの せんたくしを
 # JP | ただしく こたえれば
 …Also, get
-all 3 picks
-right and…
+all 3 choic-
+es right and
 
 --- S34.M004 ---
 # JP | かんぜん かいけつを
@@ -69,9 +82,12 @@ solution.
 # JP | よく かんがえて
 # JP | ただしい すいりを
 # JP | して いこうぜ<00>
-Think hard
-and deduce
-correctly<00>
+Think care-
+fully and
+make the
+{PAGE}
+right deduc-
+tion.<00>
 
 --- S34.M006 ---
 # JP | ・・・はんにん すいりを

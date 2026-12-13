@@ -298,22 +298,24 @@ sleep…
 --- S09.M032 ---
 # JP | しまった！！
 # JP | はりが ねー！！<00>
-Uh-oh!!
-No needles!!<00>
+Damn!!
+I'm out of
+needles!!<00>
 
 --- S09.M033 ---
 # JP | {R:02}
 # JP | ・・・ん？
 # JP | どうした コナン
 {R:02}
-…Hm?
-What is it?
+…Hm? What is
+is, Conan?
 
 --- S09.M034 ---
 # JP | ・・・・・・・・・・
 # JP | ごめん おっちゃん！！
 …………………………
-Sorry, Uncle
+Sorry,
+Uncle!!
 
 --- S09.M035 ---
 # JP | な・・・！！
@@ -325,11 +327,11 @@ W-what…!!
 …………………………
 {R:0F}
 {R:0A}
-Bam Pow Thud
+WHAM! SMACK!
 
 --- S09.M036 ---
 # JP | キュウ・・・
-Nnng…
+Unng…
 
 --- S09.M037 ---
 # JP | ふう・・・
