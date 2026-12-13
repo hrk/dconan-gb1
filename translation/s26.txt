@@ -187,9 +187,8 @@ an accident?
 # JP | そうか！
 # JP | はんにんは・・・
 # JP | {R:00}
-I see!
-The culprit
-is…
+I see! The
+culprit is…
 {R:00}
 
 --- S26.M018 ---
