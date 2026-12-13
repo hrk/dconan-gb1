@@ -164,8 +164,8 @@ is…
 # JP | た たいへんだ！！
 # JP | オーナーが どこかに
 # JP | ふっとばされた！！
-!? The safe-
-ty bar is
+!? The seat
+belt is
 broken!?
 {PAGE}
 O-oh no! The
