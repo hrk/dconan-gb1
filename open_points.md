@@ -6,7 +6,7 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [T1] OPEN  Inline inserts: terminator `<08>` prints a NAME and `<07>` a NUMBER on the SAME ROW; the next line continues that row; a raw `{R:01}` forces a new row. English rows are written so prefix+value+suffix <= 12 (e.g. "So <08>" + " is"). RESOLVED for width: the `<08>` name table (bank 7 @0x1C6A3, 8 far pointers @0x1C68B) now holds Tamura / Owner / Makoto / Midori / Okubo / Taeko / Ken / Mizuho (max 6 letters, no honorifics), so the 12-glyph row budget can no longer overflow. Still check how it reads in context. (S05 M37/41/42/43, S08 M02/M34/M45/M46.)
 - [T2] OPEN  Pages with 4 lines (S05 M01, M37) kept as in the JP structure. Check rendering (does the 4th line show, scroll, or clip?).
 - [T3] DONE (confirmed by user: `<07>` range is 1-20, at most two digits, fits)  `<07>` number insert (S01 M46/M48: "me <07> times!"): check 1 vs 2 digits fit on the row.
-- [T4] OPEN  Control codes `{R:0F}{R:02}`, `{R:03}`, `{R:0C}`, `{R:13}{R:00}`, `{R:16}{R:0A}` precede choice prompts / special windows. Semantics unknown, preserved verbatim.
+- [T4] OPEN  Control codes `{R:0F}{R:02}`, `{R:03}`, `{R:13}{R:00}`, `{R:16}{R:0A}` precede choice prompts / special windows. Semantics unknown, preserved verbatim.
 - [T5] OPEN  Choice prompts (leading space + `<0A>` last line): S02 M17, S03 M05/M15/M23, S06 M29/M30/M32/M34/M42. Check layout/cursor position and that options are readable.
 - [T6] OPEN  Evidence label messages (S03 M00-M02: `{R:01}` + 1 line). Check the window width/height.
 - [T7] OPEN  Lines ending `<00>` (S02, S03, S05 M00/M08/M17/M27): unknown window type (monologue?). Check one-page limit.
@@ -27,7 +27,7 @@ Format: [ID] where -- issue -- what to check / who can answer. Status: OPEN / DO
 - [L3] OPEN  The single-glyph ellipsis (…) is tiny on screen; I used it only where a line was 1 glyph too long. Consider redrawing it.
 
 - [L4] OPEN  S12 M16 (puzzle solve time): structure `Oh! [num] min<09> [num] sec to / solve it!` -- guessed from raw codes {R:07}/<09>; check the real display (minutes/seconds numbers).
-- [L5] OPEN  S13 M00/M06 use `{R:0C}` mid-page (pause/clear?): check that the second half of the page appears correctly.
+- [L5] DONE  `{R:0C}` standalone = page break, identical to `{PAGE}` (tested S13.M006: 3 lines + `{R:0C}` + 3 lines works; 4 lines before it corrupt the screen). `translate_tool.check_message` now treats it as a page end, so 3+3 passes. Optional: `{R:0C}` may be written as `{PAGE}` (same result).
 - [L6] OPEN  S14 speakers are mostly untagged: lines assigned to Tamura (M02-03), Makoto/Midori (M05-07), Ken (M08, M12-14), Taeko (M12), Mizuho (M16-17) are inferred from content/voice. Please confirm when you see them in context.
 - [L7] DONE  Portrait tags 3/4/5 = Genta/Ayumi/Mitsuhiko confirmed by S12 M06-M08 voices.
 

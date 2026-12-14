@@ -142,6 +142,7 @@ def max_page_lines(m):
         if k[0]=='line':
             page+=1
             if k[2] in (0x0C,0x0D): mx=max(mx,page); page=0
+        elif k==('raw',0x0C): mx=max(mx,page); page=0      # standalone {R:0C} = page break too
     return max(mx,page)
 
 def check_message(m, maxpage=3):
@@ -156,6 +157,9 @@ def check_message(m, maxpage=3):
             if k[2] in (0x0C, 0x0D):
                 if page > maxpage: probs.append('page with %d lines > %d' % (page, maxpage))
                 page = 0
+        elif k == ('raw', 0x0C):          # standalone {R:0C}: page break (wait for button, clear), tested in the emulator
+            if page > maxpage: probs.append('page with %d lines > %d before {R:0C}' % (page, maxpage))
+            page = 0
     if page > maxpage: probs.append('unterminated page with %d lines' % page)
     return probs
 

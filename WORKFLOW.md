@@ -226,6 +226,7 @@ is...
 |---|---|
 | plain text | one 12-glyph row |
 | `{PAGE}` | page break: the previous line ends with `0C` |
+| `{R:0C}` | a standalone `0C` byte between two lines (S13.M000/M006). Behaves exactly like `{PAGE}` (wait for button, clear box); max 3 lines each side |
 | `<xx>` at line end | explicit terminator, e.g. `<00>`, `<07>`, `<08>`, `<0A>` |
 | `{T:aa,bb}` | portrait tag `10 aa bb 11` |
 | `{C:xx}` | `12 xx` |
