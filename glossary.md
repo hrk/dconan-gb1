@@ -13,7 +13,7 @@ are split across lines when a 12-glyph line cannot hold the full name.
 | 04 | Ayumi Yoshida | |
 | 05 | Mitsuhiko Tsuburaya | |
 | 07 | Genji Nobuhara (park owner) | |
-| 11 | Taeko Fujimoto (designer; the culprit) -- verified streams 9/10 | |
+| 11 | Taeko Fujimoto (designer) -- verified streams 9/10 | |
 | 12 | Ken Horiguchi (mechanic) -- verified in stream 7 | also used by the mirror-room taunter in stream 1 |
 | 17 | Shinichi Kudo (playable in the juggling mini-game) | |
 | 18 | ghost | |
@@ -25,12 +25,12 @@ Genji Nobuhara (owner), Makoto Nobuhara (son), Midori Nobuhara (daughter), Mizuh
 Ken Horiguchi (mechanic), Taeko Fujimoto (designer), Eiji Okubo (chief planner), Yasuo Tamura (secretary).
 
 ## Places / terms
-Horror House, Giant Maze, Coaster Ride, Underground Amusement Park (title: "Detective Conan: The Underground
+Horror House, Giant Maze, Jet Coaster, Underground Amusement Park (title: "Detective Conan: The Underground
 Amusement Park Murder Case").
 
 ## Technical limits (tested)
 <=12 glyphs per line, 3 lines per page (JP has a few 4-5 line pages in special windows), <=128 bytes per message
-(each line costs len+2 bytes). Charset: A-Z a-z 0-9 ! ? , . ' " : ; - ( ) / & + …
+(each line costs len+2 bytes). Charset: A-Z a-z 0-9 ! ? , . ' " : ; - ( ) < > / & + …
 Thought bubbles in the JP are wrapped in （ ）; use ( ) in English.
 
 ## Mini-game / UI terms (stream 11)
