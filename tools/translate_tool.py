@@ -117,7 +117,7 @@ def make_template_file(stream_idx, path, glossary_note=''):
     s = load_stream(b, a)
     out = ['# STREAM %02d  (bank %d @%04X)  -- %d messages' % (stream_idx, b, a, len(s['msgs'])),
            '# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.',
-           '# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . \' " : ; - ( ) / & + …', '']
+           '# Limits: <=12 glyphs/line (THINK titles after {R:01}: <=15), <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . \' " : ; - ( ) / & + …', '']
     for j, m in enumerate(s['msgs']):
         out.append('--- S%02d.M%03d ---' % (stream_idx, j))
         jp_lines = to_template(m)
@@ -148,11 +148,14 @@ def max_page_lines(m):
 def check_message(m, maxpage=3):
     """structural checks on encoded message; returns list of problems"""
     probs = []
+    tk0 = tokenize(m)
+    # THINK-screen titles ({R:01} + one line ended by <00>) are drawn above the dialogue box and hold 15 glyphs (the JP max)
+    maxline = 15 if tk0 and tk0[0] == ('raw', 0x01) else 12
     if len(m) > 128: probs.append('message %d bytes > 128' % len(m))
     page = 0
     for k in tokenize(m):
         if k[0] == 'line':
-            if len(k[1]) > 12: probs.append('line of %d glyphs > 12' % len(k[1]))
+            if len(k[1]) > maxline: probs.append('line of %d glyphs > %d' % (len(k[1]), maxline))
             page += 1
             if k[2] in (0x0C, 0x0D):
                 if page > maxpage: probs.append('page with %d lines > %d' % (page, maxpage))

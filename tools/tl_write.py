@@ -8,7 +8,7 @@ def write_stream(si, tr, outdir='translation'):
     b,a=stream_entries()[si]; s=load_stream(b,a)
     out=['# STREAM %02d  (bank %d @%04X)  -- %d messages'%(si,b,a,len(s['msgs'])),
          '# Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.',
-         "# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' \" : ; - ( ) / & + …",'']
+         "# Limits: <=12 glyphs/line (THINK titles after {R:01}: <=15), <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' \" : ; - ( ) / & + …",'']
     for j,m in enumerate(s['msgs']):
         out.append('--- S%02d.M%03d ---'%(si,j))
         jp=to_template(m)

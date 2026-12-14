@@ -1,6 +1,6 @@
 # STREAM 35  (bank 7 @7C1B)  -- 22 messages
 # Edit the plain lines under each "--- S..M... ---" header. Keep {T:..}/{R:..}/{C:..} lines.
-# Limits: <=12 glyphs/line, <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
+# Limits: <=12 glyphs/line (THINK titles after {R:01}: <=15), <=3 lines/page, <=128 bytes/message.  Charset: A-Za-z0-9 ! ? , . ' " : ; - ( ) / & + …
 
 --- S35.M000 ---
 # JP | ・・・わたし きのう

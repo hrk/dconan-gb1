@@ -618,3 +618,10 @@ report becomes an item; each fix is a rebuild + new patch.
   redraw them in the same 4-colour palette, patch with verified replacements.
 * Results screen: rewritten layouts need a check on screen (open point M7).
 * Playtest feedback on the menus (M1-M10 in `open_points.md`).
+
+
+### 7.10 THINK-screen titles hold 15 glyphs
+Messages made of `{R:01}` + one line ended by `<00>` (S03.M000-2, S18.M000-2, S26.M008-10) are the reasoning titles drawn above the dialogue box.
+They are as wide as the Japanese maximum, 15 glyphs, so `translate_tool.check_message` allows 15 for them (12 everywhere else).
+Earlier, a title over 12 was rejected by the build ("line of 15 glyphs > 12"), the message silently stayed Japanese, and the English font then drew it as garbage.
+Verified on S18.M002 ("Owner knew too?", exactly 15, fits the box edge to edge) with the state `THINK_15_chars_get_garbage_text`.

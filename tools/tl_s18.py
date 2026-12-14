@@ -4,7 +4,7 @@ from tl_write import *
 tr={
 0:["{R:01}","Lost tie pin<00>"],
 1:["{R:01}","Taeko murder<00>"],
-2:["{R:01}","Owner: maze?<00>"],
+2:["{R:01}","Owner knew too?<00>"],
 3:["{R:02}","A tie pin...","Something's","nagged me.",P,"After he was","killed I met","many people,"],
 4:["One person","didn't look","like before.",P,"...I recall","they looked","so sloppy."],
 5:["Why was it?"," Shirt out"," Messy tie<0A>","{R:00}"],
