@@ -7,22 +7,22 @@
 # JP | それは・・・
 # JP | {R:08}
 # JP | だ！
-I know who
-did it…
+Got it! The
+culprit is…
 {R:08}
 !
 
 --- S20.M001 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S20.M002 ---
 # JP | だって おまえ・・・
 # JP | あのひとは しんでるって
 # JP | いったじゃ ねーか！
 But you…
-said they
-were dead!
+You said
+they died!
 
 --- S20.M003 ---
 # JP | いや オレたちは
@@ -35,30 +35,30 @@ are alive!
 --- S20.M004 ---
 # JP | そ それじゃ
 # JP | いま どこに・・・！？
-T-then
+Th-then
 where are
-they now!?
+they now…?!
 
 --- S20.M005 ---
 # JP | オレの カンでは
 # JP | たぶん このなかに いる
 # JP | さがして みようぜ！
-My hunch is
-they're in
-here. Look!
+Bet they're
+in here.
+Let's look!
 
 --- S20.M006 ---
 # JP | あれ？ うしろの
 # JP | かべから
 # JP | なにか ころがって・・・
-Huh? Out of
-the wall…
-rolling out!
+Huh? What's
+rolling out
+of the wall…
 
 --- S20.M007 ---
 # JP | え・・・！？
 # JP | きゃあああっ！！
-Huh…!?
+Wh…!?
 Eeeek!!
 
 --- S20.M008 ---
@@ -74,7 +74,7 @@ Th-this is
 # JP | {R:08}
 # JP | {R:01}
 # JP | あんた だろ！
-It's 
+It was you…
 {R:08}
 {R:01}
 You did it!
@@ -86,53 +86,57 @@ You did it!
 # JP | さあ おっちゃんの
 # JP | まえで ぜんぶ
 # JP | はいて もらおうか！
-Some things
-are unclear,
-but…
+…I still
+don't get it
+all, but…
 {PAGE}
-Now, before
-Uncle, spill
-it all!
+Now, confess
+it all to
+Uncle!
 
 --- S20.M011 ---
 # JP | ・・・こんな ところに
 # JP | よびだして なにかと
 # JP | おもえば・・・
-…Calling
-me out here
-for this?
+…Dragging
+us here, and
+for this…?
 
 --- S20.M012 ---
 # JP | ・・・おまえら
 # JP | いいかげんに しないと
 # JP | ほんきで おこるぞ
-…Knock it
-off, or I'll
-get angry.
+…Kids, quit
+it, or I'll
+really snap.
 
 --- S20.M013 ---
 # JP | たえこは じぶんの
 # JP | ぶかに しか めいろの
 # JP | ことは はなしてないんだ
-Taeko only
-told her own
-staff of it.
+Only Taeko's
+staff knew
+the maze.
 
 --- S20.M014 ---
 # JP | オレも おおくぼも
 # JP | いままで しらなかった
 # JP | こと なんだぞ
-Even Okubo
-and I never
-knew of it!
+Okubo and I
+didn't know
+till now!
 
 --- S20.M015 ---
 # JP | それでも うたがうなら
 # JP | すきにしろ
 # JP | どこへでも いってやる
-If you still
-doubt, fine.
-Take me in!
+Still doubt
+me? Suit
+yourself.
+{PAGE}
+I'll go any-
+where you
+like.
 
 --- S20.M016 ---
 # JP | このあと <08>
@@ -146,19 +150,21 @@ Take me in!
 Then <08>
 {R:01}
 told Uncle
-the story.
+everything.
 {PAGE}
-Uncle bowed
+Uncle kept
+apologizing
 and we got
-a scolding.
+{PAGE}
+an earful.
 
 --- S20.M017 ---
 # JP | どうやら オレは
 # JP | みこみちがいを
 # JP | していた らしい・・・<00>
 Looks like I
-misjudged
-things…<00>
+got it all
+wrong…<00>
 
 --- S20.M018 ---
 # JP | ホントなの？
@@ -508,6 +514,6 @@ there!!
 # JP | じゃ・・・ じゃあ
 # JP | やっぱり
 # JP | しんで・・・！？<00>
-T-then…
-they really
-died…!?<00>
+Th-then…
+they're dead
+after all…?!<00>

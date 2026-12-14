@@ -347,10 +347,10 @@ come on!
 # JP | {R:08}
 # JP | {R:01}
 # JP | あなた でしょ？
-It's 
+It was you…
 {R:08}
 {R:01}
-you, right?
+…right?
 
 --- S19.M041 ---
 # JP | え！？
@@ -360,24 +360,28 @@ Huh!?
 # JP | コナンくんが いうから
 # JP | しんじては みたけど
 # JP | ・・・なんか ちがうよね
-I believed
-Conan, but
-it seems off
+I tried to
+believe you,
+Conan, but…
+{PAGE}
+something's
+off, right?
 
 --- S19.M043 ---
 # JP | ええ・・・
 # JP | ボクも そう おもってる
 # JP | ところ なんです・・・
 Yes… I was
-thinking so
-too…
+thinking the
+same thing…
 
 --- S19.M044 ---
 # JP | ホントに
 # JP | だいじょうぶ なのかよ
 # JP | コナンの ヤツ・・・
-Is Conan
-really OK?
+Is he really
+all right,
+that Conan…?
 
 --- S19.M045 ---
 # JP | ・・・コ・ナ・ン くーん
@@ -389,9 +393,9 @@ Co-na-n…
 # JP | たんてい ゴッコも
 # JP | いーかげんに
 # JP | しなさいっ！！
-Stop playing
-detective
-already!!
+Enough with
+playing de-
+tective!!
 
 --- S19.M047 ---
 # JP | で でも・・・
@@ -402,8 +406,8 @@ B-but…
 # JP | らんさん そんなに
 # JP | いわなくても・・・
 Now, now,
-Ran, no need
-to say that.
+Ran, go easy
+on him…
 
 --- S19.M049 ---
 # JP | いいえ こういう ことは
@@ -412,11 +416,12 @@ to say that.
 # JP | {PAGE}
 # JP | くど くど くど・・・
 # JP | ・・・・・・・・・・・
-No, I must
-scold him
-properly…
+No, he needs
+a proper
+scolding…
 {PAGE}
-Nag nag nag
+<Nag nag
+nag>…
 …………………………
 
 --- S19.M050 ---
@@ -427,13 +432,16 @@ Nag nag nag
 # JP | けいびいんが みっしつに
 # JP | きづいて けいさつに
 # JP | れんらくして くれるまで
-Ran lectured
-us even more
-than ever…
+Ran's lec-
+ture was ex-
+tra thorough
 {PAGE}
-till a guard
-noticed us &
-got police.
+until guards
+noticed the
+locked park
+{PAGE}
+and called
+the police…
 
 --- S19.M051 ---
 # JP | オレたちは こってり
@@ -443,14 +451,14 @@ got police.
 # JP | ほうも したいが
 # JP | どこかに きえてしまい
 We got a
-thorough
-grilling…
+real earful…
 {PAGE}
-The bodies
-vanished and
-the case…
+In the end,
+the bodies
+vanished,
 
 --- S19.M052 ---
 # JP | めいきゅういりと
 # JP | なって しまった・・・<00>
+and the case
 went cold…<00>

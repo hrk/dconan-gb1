@@ -294,13 +294,13 @@ undoing…
 # JP | ・・・ただ はんにんは
 # JP | ぬけみちの ことを
 # JP | しっているんだ
-I can't see
-any planning
-in this one.
+This case
+doesn't look
+planned…
 {PAGE}
-…But the
+…Still, the
 culprit knew
-the shortcut
+the passage.
 
 --- S34.M020 ---
 # JP | この じけん じたいは
@@ -310,13 +310,13 @@ the shortcut
 # JP | ・・・あと この
 # JP | シナリオ ちゅうに
 # JP | とるとるキャッチャーで
-This case
+The case
 itself isn't
-that hard.
+that hard…
 {PAGE}
-…And while
-playing the
-crane game,
+…Also, in
+this story,
+the crane
 
 --- S34.M021 ---
 # JP | サッカーボールを
@@ -325,9 +325,10 @@ crane game,
 # JP | {PAGE}
 # JP | エンディングが かわる
 # JP | ことも あるんだ
-you win a
-soccer ball
-& meet terms
+game's soc-
+cer ball can
+change the
 {PAGE}
-the ending
-may change.
+ending, if
+conditions
+are met.
