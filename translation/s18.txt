@@ -497,13 +497,12 @@ Taeko was…
 # JP | {PAGE}
 # JP | かのじょが じゃまに
 # JP | なって きたんだろう？
-In working
-with her in
-this park…
+Working with
+her at this
+park, she
 {PAGE}
-she got in
-your way,
-didn't she?
+got in your
+way, right?
 
 --- S18.M039 ---
 # JP | オーナーは きっと
@@ -516,7 +515,7 @@ The owner
 must have
 trusted her,
 {PAGE}
-You also
+and you
 resented
 that, too!
 
