@@ -169,35 +169,33 @@ after all…
 # JP | たからばこ・・・？
 # JP | ・・・なんだ かざりの
 # JP | オモチャだ あかないのか
-A chest…?
-…Just a dec-
-oration, it
-{PAGE}
-won't open.
+A chest…? …A
+toy prop. It
+won't open…
 
 --- S35.M017 ---
 # JP | なんで わざとらしく
 # JP | こんなもの
 # JP | おいたんでしょうね
 Why put this
-here so ob-
-viously?
+here so bla-
+tantly…?
 
 --- S35.M018 ---
 # JP | どうせ おくなら
 # JP | ほんものの おたから
 # JP | おいといて ほしいよな
-Put a real
-treasure out
-instead!
+They should
+put a real
+one instead!
 
 --- S35.M019 ---
 # JP | でも こういうのが
 # JP | おいてある なんて
 # JP | おもしろいよね
 But it's fun
-they put
-these out.
+that they're
+here, right?
 
 --- S35.M020 ---
 # JP | {R:02}

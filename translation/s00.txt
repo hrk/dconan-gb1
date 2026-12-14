@@ -430,7 +430,7 @@ go!
 # JP | きょうの ゴルフを
 # JP | キャンセル しそこねた！
 Ah! I forgot
-to cancel 
+to cancel
 today's golf
 {PAGE}
 game!

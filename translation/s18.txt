@@ -351,9 +351,9 @@ Taeko died.
 # JP | ・・・めいろなら
 # JP | なにか じけんを
 # JP | おこしやすいかな？<00>
-…A maze is
-easy cover
-for crime?<00>
+…Is a maze
+an easy spot
+for a crime?<00>
 
 --- S18.M024 ---
 # JP | わかったぞ！
@@ -375,9 +375,9 @@ don't know…<00>
 # JP | ちょっと まてよ・・・
 # JP | なぞを とくには
 # JP | まだ はやすぎないか？<00>
-Hold on…
-Too soon to
-solve this?<00>
+Wait… Isn't
+it too soon
+to solve it?<00>
 
 --- S18.M027 ---
 # JP | ぬけみち か・・・

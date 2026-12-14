@@ -12,9 +12,13 @@ is dead…
 # JP | フム・・・
 # JP | ネクタイが みだれるほど
 # JP | ひっしだった わけですな
-Hmm… So he
-fought hard,
-tie askew.
+Hmm… So you
+were frantic
+enough that
+{PAGE}
+your tie got
+all messed
+up, I see.
 
 --- S14.M002 ---
 # JP | わ・・・ わたしは
@@ -24,21 +28,25 @@ tie askew.
 # JP | オーナーが どこかへ
 # JP | いって しまったので
 # JP | あわてて さがしました
-I-I'd been
-scolded by
-the owner…
+I-I got a
+long scold-
+ing from the
 {PAGE}
-Then he left
-and I rushed
-to search.
+owner, then
+he walked
+off, so I
+{PAGE}
+searched for
+him in a
+panic.
 
 --- S14.M003 ---
 # JP | おかげで わたしは
 # JP | クタクタに つかれて
 # JP | しまいました・・・
-As a result
-I'm utterly
-exhausted…
+Thanks to
+that, I'm
+worn out…
 
 --- S14.M004 ---
 # JP | コナンくんも みんなも
@@ -50,11 +58,14 @@ exhausted…
 # JP | ・・・わかった？
 Conan, kids,
 don't wander
-so much.
+around much,
 {PAGE}
-It's risky
-after that
-case. OK?
+okay? After
+what hap-
+pened, it's
+{PAGE}
+dangerous…
+Got it?
 
 --- S14.M005 ---
 # JP | ・・・らんさんが ここに
@@ -64,21 +75,21 @@ case. OK?
 # JP | まさか とうさんが
 # JP | ころされて しまう
 # JP | なんて・・・
-…Ran said
+…Ran told us
 it's best to
 stay here.
 {PAGE}
-Who'd think
-Father would
-be killed…
+To think Dad
+would get
+killed…
 
 --- S14.M006 ---
 # JP | ボクも みどりも
 # JP | どうしたら いいのか
 # JP | わからなくて・・・
-Midori and I
-don't know
-what to do.
+Midori and
+I don't know
+what to do…
 
 --- S14.M007 ---
 # JP | ・・・パパ・・・
@@ -92,11 +103,11 @@ what to do.
 # JP | あのひとなら いつかは
 # JP | こんなことに なると
 # JP | おもって いたよ
-Whoever did
-it, bless
-the killer!
+Whoever the
+killer is,
+bless 'em!
 {PAGE}
-That guy was
+That man was
 bound to end
 up this way.
 
@@ -104,9 +115,9 @@ up this way.
 # JP | ここの れんちゅうは
 # JP | みんな そう おもって
 # JP | いるんじゃ ないかな
-Folks here
-probably all
-think so.
+I bet this
+whole bunch
+thinks so.
 
 --- S14.M010 ---
 # JP | ・・・いったい
@@ -116,9 +127,9 @@ think so.
 # JP | たしかに オーナーは
 # JP | いろんな やつに
 # JP | うらまれて いたが・・・
-…Who
-killed the
-owner?
+…Who on
+earth killed
+the owner?
 {PAGE}
 Sure, he was
 resented by
@@ -128,9 +139,9 @@ many, but…
 # JP | ころされる ほどの
 # JP | ものじゃ なかったと
 # JP | おもうがな・・・
-Hardly worth
-killing him,
-I'd say…
+…I doubt it
+was enough
+to kill for…
 
 --- S14.M012 ---
 # JP | ケンちゃん どうしよう
@@ -142,15 +153,21 @@ I'd say…
 # JP | ・・・むかし うちは
 # JP | とちのことで オーナーと
 # JP | もめたじゃ ない？
-Ken, what
-now? I might
-be suspected
+Kenny, what
+do I do…? I
+may be sus-
+{PAGE}
+pected…
 {PAGE}
 {R:0F}
 {R:03}
-…Long ago
-we clashed
-over land…
+…My family
+fought with
+the owner
+{PAGE}
+over land
+years ago,
+remember?
 
 --- S14.M013 ---
 # JP | なに いってる
@@ -162,7 +179,10 @@ over land…
 # JP | できるわけが ない
 What're you
 saying? That
-was settled!
+was settled
+{PAGE}
+for good,
+right?
 {PAGE}
 Besides, you
 could never
@@ -172,12 +192,13 @@ kill anyone.
 # JP | おまえには オレが
 # JP | ついてる・・・
 # JP | しんぱい するな
-I'm with you
-Don't worry.
+You've got
+me… Don't
+worry.
 
 --- S14.M015 ---
 # JP | ケンちゃん・・・
-Ken…
+Kenny…
 
 --- S14.M016 ---
 # JP | まさか オーナーが
@@ -187,13 +208,17 @@ Ken…
 # JP | オーナーも ざんねんね
 # JP | さいごまで めいろの
 # JP | しかけは わからずじまい
-The owner
-killed? How
-shocking…
+To think the
+owner would
+be killed…
 {PAGE}
-Too bad, he
-never solved
-the maze.
+I'm stunned.
+Poor man, he
+never did
+{PAGE}
+figure out
+the maze's
+tricks.
 
 --- S14.M017 ---
 # JP | ちょっとだけ
@@ -203,79 +228,89 @@ the maze.
 # JP | でも あのひとの
 # JP | ばあいは じごう じとく
 # JP | だと おもうわよ
-I kind of
-feel sorry
+I do feel a
+little sorry
 for him…
 {PAGE}
 But in his
-case, it's
-just karma.
+case, he had
+it coming.
 
 --- S14.M018 ---
 # JP | げんばは とくに
 # JP | かわりなしか・・・
-No change at
-the scene,
-I see…
+Nothing's
+changed at
+the scene…
 
 --- S14.M019 ---
 # JP | あれ？ あの
 # JP | たからばこに へんな
 # JP | かみが はさまってるよ
-Huh? A weird
+Huh? There's
+some weird
 paper stuck
-in that box!
+{PAGE}
+in that
+chest!
 
 --- S14.M020 ---
 # JP | お？ ホントだ！
 # JP | あんなのを みつけるとは
 # JP | さすが あゆみだぜ！
-Oh? Right!
-Great eye,
-Ayumi!
+Oh? It is!
+Nice find!
+That's Ayumi
+{PAGE}
+for you!
 
 --- S14.M021 ---
 # JP | でも オーナーが
 # JP | みちを ふさいで
 # JP | とりに いけませんね
-The owner's
-blocking the
-way to it.
+But the
+owner blocks
+the way…
 
 --- S14.M022 ---
 # JP | そんなの またいで
 # JP | いけば いいだろ
-Just step
-over him!
+So? Just
+step over
+it!
 
 --- S14.M023 ---
 # JP | イヤよ！
 # JP | したいを またぐなんて
 # JP | きもち わるーい！
-No way!
-Step over a
-body? Gross!
+No way! Step
+over a body?
+Ewww, gross!
 
 --- S14.M024 ---
 # JP | しかたない・・・
 # JP | おっちゃんを
 # JP | よんで くるか・・・
-Fine…
-Let's go get
-Uncle…
+Oh well…
+Guess I'll
+get Uncle…
 
 --- S14.M025 ---
 # JP | いやぁ
 # JP | ハッハッハ！
-Ah, ha ha!
+Well, now…
+Ha ha ha!
 
 --- S14.M026 ---
 # JP | もうりさん
 # JP | はやく はんにんを
 # JP | みつけて くださいね
-Mr. Mouri,
-please catch
-the culprit.
+Mr Mouri,
+please find
+the culprit
+{PAGE}
+quickly,
+okay?
 
 --- S14.M027 ---
 # JP | めいたんてい
@@ -285,16 +320,17 @@ the culprit.
 # JP | すぐに かいけつして
 # JP | だっしゅつ できるわよ
 # JP | ね？ もうりさん
-The famous
-Kogoro Mouri
-is here!
+With the
+great detec-
+tive Kogoro
 {PAGE}
-You'll solve
-it soon and
-we'll leave,
+Mouri here,
+we'll soon
+solve it and
 {PAGE}
-Right,
-Mr. Mouri?
+escape!
+Right, Mr
+Mouri?
 
 --- S14.M028 ---
 # JP | おまかせ ください
@@ -308,15 +344,16 @@ any case…
 # JP | パーッと かいけつ
 # JP | して みせましょう！
 # JP | ハッハッハ！
-I'll wrap it
-up quickly!
+…gets solved
+in a snap!
 Ha ha ha!
 
 --- S14.M030 ---
 # JP | たのもしいわぁ
 # JP | もうりさん
-So reliable,
-Mr. Mouri!
+How reliable
+you are, Mr
+Mouri!
 
 --- S14.M031 ---
 # JP | ・・・あのね
@@ -324,7 +361,7 @@ Mr. Mouri!
 # JP | {R:0C}
 # JP | オーナーの そばの
 # JP | たからばこが・・・
-…Say,
+…Um,
 Uncle…
 {R:0C}
 The chest by
@@ -334,50 +371,52 @@ the owner…
 # JP | うるせーぞ コナン
 # JP | いいところを
 # JP | じゃま するなよ
-Quiet, kid!
-Don't ruin
-my moment!
+Pipe down,
+Conan! Don't
+spoil this!
 
 --- S14.M033 ---
 # JP | ハッハッハ！
 # JP | まあ わたしに
 # JP | おまかせ ください！
 Ha ha ha!
-Leave it to
-me!
+Well, leave
+it to me!
 
 --- S14.M034 ---
 # JP | だめだ こりゃ・・・
-Hopeless…
+This is
+hopeless…
 
 --- S14.M035 ---
 # JP | はなしを きいても
 # JP | くれませんね
 He won't
-even listen.
+even listen
+to us…
 
 --- S14.M036 ---
 # JP | これだから オトナって
 # JP | ヤツは アテに
 # JP | ならねーんだよな
-Grown-ups
-just can't
-be trusted.
+Typical!
+Can't count
+on adults!
 
 --- S14.M037 ---
 # JP | やっぱり
 # JP | わたしたちが なんとか
 # JP | しなくっちゃね！
-Guess we'll
-have to do
-something!
+Guess it's
+up to us,
+after all!
 
 --- S14.M038 ---
 # JP | おう！
 # JP | オレたちで じけんを
 # JP | かいけつして やろうぜ！
-Yeah! Let's
-solve this
+Yeah! We'll
+solve it
 ourselves!
 
 --- S14.M039 ---
@@ -388,13 +427,13 @@ ourselves!
 # JP | よし！
 # JP | オレたち だけで
 # JP | いくか！
-If Uncle's
-no help,
+Can't count
+on Uncle, so
 no choice…
 {PAGE}
-Okay!
-We'll go it
-alone!
+Right! Let's
+go on our
+own!
 
 --- S14.M040 ---
 # JP | {R:0D}
@@ -412,17 +451,23 @@ alone!
 # JP | もうりさんが いれば
 # JP | じけんは かいけつしたも
 # JP | どうぜんね
-The case is
-solved with
-Mouri here.
+With Mr
+Mouri here,
+the case is
+{PAGE}
+as good as
+solved.
 
 --- S14.M044 ---
 # JP | もうりさん
 # JP | はやく はんにんを
 # JP | つかまえて くださいね
-Please catch
-the culprit,
-Mr. Mouri!
+Mr Mouri,
+please catch
+the culprit
+{PAGE}
+quickly,
+okay?
 
 --- S14.M045 ---
 # JP | おや おや・・・
@@ -432,20 +477,23 @@ Mr. Mouri!
 # JP | まだ はんにんが
 # JP | つかまって ないから
 # JP | あぶないんだよ
-My, my…
+Well, well…
 What's up,
 little ones?
 {PAGE}
-The killer
-is at large,
-so be wary.
+The culprit
+hasn't been
+caught yet,
+{PAGE}
+so it's
+dangerous.
 
 --- S14.M046 ---
 # JP | うん・・・
 # JP | ところで おじさんは
 # JP | なに してるの？
-Yeah… So,
-what are you
+Okay… And
+what're you
 doing, sir?
 
 --- S14.M047 ---
@@ -455,10 +503,11 @@ doing, sir?
 # JP | {PAGE}
 # JP | どこで
 # JP | なくしたのかな・・・
-Just a bit
-looking for
-something…
+Oh, nothing…
+Just looking
+for some-
 {PAGE}
+thing…
 Where did I
 lose it…?
 
@@ -470,20 +519,27 @@ lose it…?
 # JP | ここは あぶないぜ
 # JP | まだ はんにんが
 # JP | ウロウロ してる かもな
-Why are you
-kids here?
+What are you
+kids doing
+in here?
 {PAGE}
-It's risky:
-the killer
-may be near.
+It's unsafe.
+The culprit
+may still be
+{PAGE}
+wandering
+around…
 
 --- S14.M049 ---
 # JP | はやく めいたんていか
 # JP | おねーさんの ところに
 # JP | もどったほうが いいぜ
-Go back to
-the sleuth
-or the lady.
+Better hurry
+back to the
+great detec-
+{PAGE}
+tive or your
+big sister.
 
 --- S14.M050 ---
 # JP | なに やってるんだ？
