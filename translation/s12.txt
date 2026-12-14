@@ -222,23 +222,23 @@ go find it!
 # JP | とけたぜ！
 {R:0F}
 {R:15}
-Oh!
+Whoa!
 {R:09}
 {R:00}
 {R:07}
- min<09>
+ m<09>
 {R:01}
 {R:07}
- sec to
-solve it!
+ s
+to solve it!
 
 --- S12.M017 ---
 # JP | みんな！
 # JP | とにかく かべを
 # JP | しらべるぞ！
 Everyone!
-Check the
-walls now!
+Let's check
+the walls!
 
 --- S12.M018 ---
 # JP | {T:00,00}
@@ -252,8 +252,8 @@ walls now!
 {T:00,00}
 {C:00}
 Restore the
-path, then
-return to me
+path; return
+to me anew…
 {PAGE}
 {R:13}
 {R:00}
@@ -269,9 +269,9 @@ return to me
 # JP | {R:00}
 {T:00,00}
 {C:00}
-Well done,
-you made it.
-Come to me!
+Well done!
+Now, come
+to me!
 {PAGE}
 {R:13}
 {R:00}

@@ -454,13 +454,13 @@ Game over.
 # JP | {R:00}
 {T:11,00}
 {C:00}
-Finally…!
-Always stuck
-as Conan…
+I'm finally
+on! It's al-
+ways Conan…
 {PAGE}
-Now then…
+Let's do it…
  Let's go!
- Controls?<0A>
+ Remind me?<0A>
 {R:00}
 
 --- S11.M033 ---
@@ -471,17 +471,17 @@ Now then…
 # JP | Aボタンで ボールを
 # JP | はじいて リフティングだ
 # JP | どのくらい つづくかな
-Um… D-pad to
-turn and
-move me,
+Um… Turn and
+move with
+the D-pad,
 {PAGE}
-A to kick
-the ball:
-how long can
+and hit the
+ball with A
+to juggle!
 {PAGE}
-I keep jug-
-gling it in
-the air?
+How long can
+you keep it
+up?
 
 --- S11.M034 ---
 # JP | {R:00}
@@ -494,8 +494,8 @@ the air?
 # JP | {PAGE}
 # JP | {R:13}
 # JP | {R:00}
-Drop it and
-it's over.
+Drop it, and
+game's over!
 A to start!
 {PAGE}
 {R:13}
@@ -518,9 +518,9 @@ A to start!
 # JP | {PAGE}
 # JP | {R:13}
 # JP | {R:00}
-Hmm…
-Total slump,
-I'd say…
+Hmm… I'm
+totally off
+my game…
 {PAGE}
 {R:13}
 {R:00}
@@ -533,8 +533,8 @@ I'd say…
 # JP | {R:13}
 # JP | {R:00}
 W-well…
-this stuff
-happens.
+these things
+happen.
 {PAGE}
 {R:13}
 {R:00}
@@ -563,9 +563,9 @@ pretty good!
 # JP | {R:00}
 {R:0F}
 {R:15}
-All right!
-I'm in top
-form!!
+Yesss!
+Totally on
+my game!!
 {PAGE}
 {R:13}
 {R:00}
