@@ -6,30 +6,31 @@
 # JP | うわー！！
 # JP | もー だめだ！！
 Waaah!!
-It's over!!
+We're done
+for!!
 
 --- S21.M001 ---
 # JP | クックック・・・
 # JP | こんどこそ おわりだな
-Heh heh…
-This is the
-end for you
+Heh heh heh…
+This time,
+it's over.
 
 --- S21.M002 ---
 # JP | ！！ そうだ！！
 # JP | たしか ゲーセンで
 # JP | サッカーボールを・・・
-!! Right!!
-The arcade's
+!! I know!!
+The arcade
 soccer ball…
 
 --- S21.M003 ---
 # JP | よーし・・・ シューズの
 # JP | しゅつりょくを
 # JP | あげて・・・
-OK… boost
-the shoes'
-power…
+Alright…
+Powering up
+my shoes…
 
 --- S21.M004 ---
 # JP | てめーの こんじょう
@@ -37,9 +38,9 @@ power…
 # JP | ・・・やるぜっ！！<0F>
 # JP | {R:13}
 # JP | {R:00}
-Fixing your
-bad attitude
-Here I go!!<0F>
+Time to beat
+some sense
+into you!!<0F>
 {R:13}
 {R:00}
 
@@ -47,25 +48,27 @@ Here I go!!<0F>
 # JP | ！！
 # JP | ぐあっ！！
 !!
-Guaah!!
+Gwaah!!
 
 --- S21.M006 ---
 # JP | ふう・・・
 # JP | あぶなかったぜ・・・<00>
 Phew…
-Close one…<00>
+That was
+close…<00>
 
 --- S21.M007 ---
 # JP | やったー！！
 # JP | たすかったのね！！
-Yay!!
+Yaaay!!
 We're safe!!
 
 --- S21.M008 ---
 # JP | よくも やったな！！
 # JP | こいつめ！！
-You'll pay!!
-You jerk!!
+How dare
+you!! You
+creep!!
 
 --- S21.M009 ---
 # JP | げんたくん！！
@@ -83,11 +86,11 @@ please…
 # JP | のこった ものは
 # JP | ぜんいん ぶじに
 # JP | かえることが できた
-…And so we
-beat Tamura,
-and…
+…And so, we
+took down
+Tamura…
 {PAGE}
-All who were
+and everyone
 left made it
 home safe.
 
