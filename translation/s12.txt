@@ -4,7 +4,7 @@
 
 --- S12.M000 ---
 # JP | な なんだ！？
-W-what!?
+Wh-what!?
 
 --- S12.M001 ---
 # JP | いきなり かべが
@@ -17,13 +17,13 @@ popped up!?
 # JP | とじこめられて
 # JP | しまったんですか！？
 Have we been
-locked in!?
+trapped!?
 
 --- S12.M003 ---
 # JP | そ そんな！！
 # JP | マジかよ！？
 N-no way!!
-Seriously!?
+For real!?
 
 --- S12.M004 ---
 # JP | ・・・なるほど
@@ -37,16 +37,16 @@ Seriously!?
 # JP | とにかく かべを
 # JP | しらべるぞ！
 …I see.
-'Prove your
-worth,' eh?
+"Prove your
+worth," huh…
 {PAGE}
 Looks like
 we're being
 tested.
 {PAGE}
 Everyone!
-Check the
-walls first!
+Let's check
+the walls!
 
 --- S12.M005 ---
 # JP | {T:00,00}
@@ -62,12 +62,13 @@ walls first!
 # JP | {R:00}
 {T:00,00}
 {C:00}
-Huh? A note
-is posted…
+Huh? There's
+a note stuck
+up here!
 {PAGE}
 Restore the
-path, then
-return to me
+path; return
+to me anew…
 {PAGE}
 {R:13}
 {R:00}
@@ -82,8 +83,9 @@ return to me
 # JP | {R:00}
 {T:03,00}
 {C:00}
-Restore the
-path, huh?
+So we gotta
+put the path
+back?!
 {PAGE}
 {R:13}
 {R:00}
@@ -99,9 +101,9 @@ path, huh?
 # JP | {R:00}
 {T:04,00}
 {C:00}
-Whaaat!?
-I'm already
-confused!
+Whaaat?!
+I've already
+lost track!
 {PAGE}
 {R:13}
 {R:00}
@@ -117,9 +119,9 @@ confused!
 # JP | {R:00}
 {T:05,00}
 {C:00}
-'To me'…
-means the
-treasure?
+"To me"…
+The chest, I
+suppose…?
 {PAGE}
 {R:13}
 {R:00}
@@ -135,9 +137,9 @@ treasure?
 # JP | {R:00}
 {T:00,00}
 {C:00}
-First, check
-the walls,
-then fix it!
+Let's check
+the walls to
+restore it!
 {PAGE}
 {R:13}
 {R:00}
@@ -157,13 +159,13 @@ then fix it!
 # JP | {R:00}
 {T:00,00}
 {C:00}
-…?
-Something is
-written here
+…? There's
+writing on
+the wall…
 {PAGE}
-Well done,
-you made it.
-Come to me!
+Well done!
+Now, come
+to me!
 {PAGE}
 {R:13}
 {R:00}
@@ -173,34 +175,37 @@ Come to me!
 # JP | やっと とけたぜ
 Yes!!
 Finally
-solved it!
+cracked it!
 
 --- S12.M012 ---
 # JP | ・・・で
 # JP | なにが おこるのかな？
-…So what
-happens now?
+…So what'll
+happen now?
 
 --- S12.M013 ---
 # JP | しんえんなる ちかへの
 # JP | とびらを ひらくって
 # JP | いってませんでしたか？
-It said it'd
-open a door
-to the deep?
+Didn't it
+say it opens
+the door to
+{PAGE}
+the deep un-
+derground?
 
 --- S12.M014 ---
 # JP | じゃあ どこかで
 # JP | ちかへの とびらが
 # JP | ひらいたって ことか
-So a door to
-the deep has
-opened…
+So the door
+opened up
+somewhere?
 
 --- S12.M015 ---
 # JP | よし！
 # JP | さがしに いこう！
-Okay! Let's
+Right! Let's
 go find it!
 
 --- S12.M016 ---

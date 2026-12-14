@@ -7,8 +7,8 @@
 # JP | わの なかに なんて
 # JP | はいれないよ・・・
 …I can't
-break into a
-women's chat
+barge into
+girl talk…
 
 --- S17.M001 ---
 # JP | でも みどりが
@@ -17,13 +17,13 @@ women's chat
 # JP | {PAGE}
 # JP | すこしは がまん
 # JP | しなくちゃね
-But Midori
-has cheered
-up a bit.
+But Midori's
+cheered up a
+little.
 {PAGE}
-I'll just
-have to bear
-it a while.
+Guess I'll
+have to put
+up with it.
 
 --- S17.M002 ---
 # JP | あゆみちゃんて
@@ -32,29 +32,29 @@ it a while.
 # JP | {PAGE}
 # JP | わたしも こんな
 # JP | いもうとが ほしかったな
-Ayumi is so
+Ayumi's so
 sweet and
-adorable!
+cute, right?
 {PAGE}
-I wish I'd
-had a sister
-like her!
+Wish I had a
+sister like
+her…
 
 --- S17.M003 ---
 # JP | あんな じけんが
 # JP | あったって いうのに
 # JP | わきあいあいって かんじ
-Even after
-that case,
-such warmth!
+Such a cozy
+mood, even
+after that…
 
 --- S17.M004 ---
 # JP | やっぱり おんなどうしで
 # JP | いると こうなっちゃうの
 # JP | かしらね
-I guess this
-is how girls
-act together
+Guess that's
+how it is
+with girls…
 
 --- S17.M005 ---
 # JP | （なに かんがえてんだ
@@ -75,13 +75,16 @@ them…?)
 # JP | {R:00}
 Mizuho and
 Horiguchi's
-story: wow!
+story made
+{PAGE}
+my heart
+pound!
 {PAGE}
 {R:0F}
 {R:02}
 Wanna hear?
- Tell me
- No thanks<0A>
+ Tell me!
+ …I'll pass<0A>
 {R:00}
 
 --- S17.M007 ---
@@ -92,77 +95,85 @@ Wanna hear?
 # JP | ・・・でねー
 # JP | ・・・って なって
 # JP | ・・・なことが あって
-You see,
-they started
-dating…
+So, how they
+started dat-
+ing was…
 {PAGE}
-…so then
-…it was…
-…and stuff
+…and so…
+…and like…
+…this thing…
 
 --- S17.M008 ---
 # JP | も・・・ もう いいよ
 # JP | あゆみちゃん・・・
 # JP | （わ わからねえ・・・）
-E-enough…
-Ayumi…
-(I-I'm lost)
+I-it's fine
+now, Ayumi…
+(I'm lost…)
 
 --- S17.M009 ---
 # JP | ふーんだ
 # JP | もう おしえて
 # JP | あーげないっ！
-Hmph!
-No more
-telling you!
+Hmph! Now I
+won't tell
+you! Nyah!
 
 --- S17.M010 ---
 # JP | やだ てれるわ
 # JP | そんなに いいものじゃ
 # JP | ないのよ もう・・・
-Oh, stop,
-I'm shy…
-It's nothing
+Oh, stop!
+You'll make
+me blush!
+{PAGE}
+It's not all
+that great,
+really…
 
 --- S17.M011 ---
 # JP | え・・・？
 # JP | ・・・なにが？
 Huh…?
-…What?
+…What is?
 
 --- S17.M012 ---
 # JP | え？ あ・・・
 # JP | ごめんね きづかなくて
 # JP | わたしに なにか よう？
-Oh, sorry!
-Missed you.
-Need me?
+Huh? Oh…
+Sorry, I
+didn't see
+{PAGE}
+you there.
+Need some-
+thing?
 
 --- S17.M013 ---
 # JP | ちょっと おねーさんに
 # JP | ききたい ことが
 # JP | あるんだけど・・・
-Miss, I'd
-like to ask
-something…
+Miss, can I
+ask you
+something…?
 
 --- S17.M014 ---
 # JP | あら なにかしら？
 # JP |  めいろの こと
 # JP |  なにが てれるの？<0A>
 # JP | {R:00}
-Oh? What is
+What is it?
  The maze
- Why so shy?<0A>
+ Why blush?<0A>
 {R:00}
 
 --- S17.M015 ---
 # JP | たえこさんの ほかに
 # JP | めいろに くわしい
 # JP | ひとって いるのかな
-Who, besides
-Taeko, knows
-the maze?
+Who else
+knows the
+maze well…?
 
 --- S17.M016 ---
 # JP | めいろに くわしいひと？
@@ -170,14 +181,15 @@ the maze?
 # JP | そうね オーナーだわ
 Who knows it
 well? Um…
-The owner.
+The owner!
 
 --- S17.M017 ---
 # JP | ええっ！？
 # JP | オ オーナー！？
 # JP | {R:0D}
-What!?
-O-owner!?
+What?!
+Th-the
+owner?!
 {R:0D}
 
 --- S17.M018 ---
@@ -188,13 +200,17 @@ O-owner!?
 # JP | めいろが とけなくて
 # JP | くやしいって いいながら
 # JP | たえこさんに きいてたわ
-Yes, he's a
-sore loser,
-you see.
+Yes. The
+owner hated
+losing, so
 {PAGE}
-Stuck on the
-maze, he'd
-ask Taeko.
+he'd grumble
+about not
+solving the
+{PAGE}
+maze and ask
+Taeko about
+it.
 
 --- S17.M019 ---
 # JP | オーナーったら
@@ -204,13 +220,13 @@ ask Taeko.
 # JP | やっぱり たえこさんの
 # JP | つぎに くわしいのは
 # JP | オーナーよ
-Each visit,
-he'd go into
-the maze.
+Whenever he
+came, he'd
+do the maze.
 {PAGE}
-After Taeko,
-the owner
-knows most.
+So he knows
+it best, af-
+ter Taeko.
 
 --- S17.M020 ---
 # JP | めいろに くわしい
@@ -219,10 +235,10 @@ knows most.
 # JP | その ふたりが
 # JP | ころされた
 # JP | りゆうは・・・？
-Maze experts
-Taeko and
-the owner…<0D>
-Why were
+Both victims
+knew the
+maze well…<0D>
+So why were
 those two
 killed…?
 
@@ -233,42 +249,43 @@ killed…?
 # JP | {PAGE}
 # JP | これらが しめす
 # JP | ものは いったい・・・？
-And the tie
-pin found in
-the maze…
+And then the
+tie pin lost
+in the maze…
 {PAGE}
-What could
-all this
-mean…?
+Just what
+does it all
+point to…?
 
 --- S17.M022 ---
 # JP | もうすこし なんだ・・・
 # JP | おちついて かんがえて
 # JP | みれば わかるかも・・・
 So close…
-Think calmly
-and I'll see
+Stop, think,
+it'll come…
 
 --- S17.M023 ---
 # JP | えっ！？ や やだ・・・
 # JP | コドモが きにする
 # JP | ことじゃ ないのよ
-Huh!? Oh…
-Kids needn't
-worry!
+Huh?! O-oh,
+that's not
+for kids!
 
 --- S17.M024 ---
 # JP | らんさんに しんぱい
 # JP | かけちゃ だめよ
-Don't worry
-Ran, okay?
+Don't make
+Ran worry,
+okay?
 
 --- S17.M025 ---
 # JP | みんな おとなしく
 # JP | ここに いなさいね
-Everyone,
-stay here
-quietly.
+Behave and
+stay here,
+everyone.
 
 --- S17.M026 ---
 # JP | みどりの やつ じこに
@@ -278,13 +295,15 @@ quietly.
 # JP | きょうの こと
 # JP | すごく たのしみに
 # JP | してたんだよ
-Since her
-accident,
-Midori's sad
+Midori's
+been so down
+since her
 {PAGE}
-She'd looked
-forward to
-today a lot.
+accident…
+She'd been
+so excited
+{PAGE}
+for today.
 
 --- S17.M027 ---
 # JP | そりゃあ とうさんが
@@ -294,12 +313,15 @@ today a lot.
 # JP | ・・・いま だけでも
 # JP | わすれて ほしい・・・
 # JP | そんな きもち なんだ
-Of course,
-Father's end
-is a shock,
+Sure, what
+happened to
+Dad is a
 {PAGE}
-I want her
-to forget
+shock, but…
+I just want
+her to for-
+{PAGE}
+get, just
 for now…
 
 --- S17.M028 ---
@@ -317,13 +339,13 @@ Thank you!
 # JP | そういえば さっき
 # JP | あゆみちゃんが
 # JP | みせてくれた・・・
-I'm so happy
+I'm so glad
 to meet you
 all today.
 {PAGE}
-Oh, right…
-Ayumi showed
-me before:
+Oh, and that
+thing Ayumi
+showed me…
 
 --- S17.M030 ---
 # JP | あの ネクタイピン
@@ -333,19 +355,19 @@ me before:
 # JP | ・・・パパの
 # JP | ものじゃ ないのは
 # JP | おぼえてるんだけど・・・
-That tie pin
+The tie pin…
 I've seen it
 somewhere…
 {PAGE}
-…It isn't
-Daddy's, I
-know that…
+…I know it's
+not Daddy's,
+though…
 
 --- S17.M031 ---
 # JP | みどりさんが みた
 # JP | ことが ある・・・？
-Midori has
-seen it…?
+Midori saw
+it before…?
 
 --- S17.M032 ---
 # JP | ・・・！！
@@ -357,25 +379,25 @@ That's it!!
 # JP | あ みんな！！
 # JP | きいて きいて
 # JP | あのね・・・
-Everyone!!
-Listen up!
-You see…
+Oh, guys!!
+Listen, lis-
+ten! So…
 
 --- S17.M034 ---
 # JP | あゆみちゃん・・・
 # JP | それよりも はなしが
 # JP | あるんだ・・・
 Ayumi…
-I need to
-talk to you
+Hold on, I
+need a word…
 
 --- S17.M035 ---
 # JP | ・・・な なあに？
 # JP |  たのしい？
 # JP |  ネクタイピンは？<0A>
 # JP | {R:00}
-…W-what?
- Fun?
+…Wh-what?
+ Having fun?
  Tie pin?<0A>
 {R:00}
 
@@ -398,27 +420,28 @@ it safe!
 --- S17.M038 ---
 # JP | ・・・それ ちょっと
 # JP | かして くれる？
-…Can I
-borrow it?
+…Can I bor-
+row it for
+a sec?
 
 --- S17.M039 ---
 # JP | はい どうぞ！
-Sure, here!
+Here you go!
 
 --- S17.M040 ---
 # JP | おい コナン
 # JP | ネクタイピンが
 # JP | どうか したのか？
-Hey Conan,
-what about
+Hey, Conan!
+What's with
 the tie pin?
 
 --- S17.M041 ---
 # JP | もしかして なにか
 # JP | わかったんですか？
-Could you
-have figured
-it out?
+Did you
+figure some-
+thing out…?
 
 --- S17.M042 ---
 # JP | ああ・・・
@@ -426,7 +449,7 @@ it out?
 # JP | じけんの なぞが・・・
 Yeah…
 I've solved
-the mystery
+the mystery…
 
 --- S17.M043 ---
 # JP | たえこさんは

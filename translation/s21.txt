@@ -110,16 +110,16 @@ Boys!'<00>
 --- S21.M012 ---
 # JP | あわわわ・・・
 # JP | こ ころさないで・・・
-Eeep…
+Aaah…
 D-don't kill
-me…
+us, please…
 
 --- S21.M013 ---
 # JP | クックック・・・
 # JP | こんどこそ おわりだな
-Heh heh…
-This is the
-end for you
+Heh heh heh…
+This time,
+it's over.
 
 --- S21.M014 ---
 # JP | はあっ！！<0F>
@@ -133,7 +133,7 @@ Hyaah!!<0F>
 # JP | ！！
 # JP | ぐあっ！！
 !!
-Guaah!!
+Gwaah!!
 
 --- S21.M016 ---
 # JP | ら らんねーちゃん！！<00>
@@ -141,17 +141,16 @@ S-Sis Ran!!<00>
 
 --- S21.M017 ---
 # JP | すっごーい！！
-Awesome!!
+Amaaazing!!
 
 --- S21.M018 ---
 # JP | つ・・・ つえー・・・
-So strong…
+S-so strong…
 
 --- S21.M019 ---
 # JP | か・・・
 # JP | かっこいー・・・
-S-so
-cool…
+S… So cool…
 
 --- S21.M020 ---
 # JP | みんな！！
@@ -166,13 +165,13 @@ Are you OK!?
 # JP | {PAGE}
 # JP | ぜんいん ぶじ
 # JP | けいさつに たすけられた
-…Thanks to
-Ran, all of
-us were safe
+…And so,
+thanks to
+Ran, we were
 {PAGE}
-The police
-came to our
-rescue.
+all rescued
+safely by
+the police.
 
 --- S21.M022 ---
 # JP | らんは みんなに
@@ -182,13 +181,15 @@ rescue.
 # JP | でも らん・・・
 # JP | おまえの おかげで
 # JP | ホントに たすかったぜ<00>
-Ran blushed
-at all the
-praise…
+Ran was all
+smiles and
+blushes at
 {PAGE}
-Ran… you
-really saved
-us all.<00>
+the praise…
+But, Ran…
+you really
+{PAGE}
+saved us.<00>
 
 --- S21.M023 ---
 # JP | お おまえら
@@ -271,45 +272,45 @@ be there!!
 --- S21.M032 ---
 # JP | しまった！！
 # JP | もう にげきれねえ！！
-Damn!!
-Can't outrun
-him!!
+Oh no!!
+We can't get
+away!!
 
 --- S21.M033 ---
 # JP | クックック・・・
 # JP | あきらめるんだな
-Heh heh…
-Give up.
+Heh heh heh…
+Give it up.
 
 --- S21.M034 ---
 # JP | ・・・そ そうだ！！
 # JP | あがさ はかせが
 # JP | いってたっけ・・・
-…A-ha!!
-Dr. Agasa
+…I know!!
+Prof Agasa
 once said…
 
 --- S21.M035 ---
 # JP | これは しんしゅく
 # JP | サスペンダーと いってな
 These are
-extendable
-suspenders.
+my stretchy
+suspenders
 
 --- S21.M036 ---
 # JP | ボタン ひとつで
 # JP | のびちぢみ するんじゃ
-One button
-stretches or
-shrinks it!
+One push and
+they stretch
+or shrink!
 
 --- S21.M037 ---
 # JP | よーし・・・
 # JP | こいつは つかえるかも
 # JP | ・・・
-OK…
-This might
-work…
+Alright…
+these might
+be useful…
 
 --- S21.M038 ---
 # JP | ん・・・？ その
@@ -319,26 +320,26 @@ work…
 # JP | クックック・・・
 # JP | ムダだ ムダだ！！
 # JP | それっ！！
-Hm…?
-You'd tie me
-with these?
+Hm…? Gonna
+tie me up
+with those?
 {PAGE}
-Heh heh…
-Useless!
-Take that!!
+Heh heh heh…
+No use! No
+use!! Hah!!
 
 --- S21.M039 ---
 # JP | ああっ！！
 # JP | こいつ・・・！！
-Aaah!!
-You…!!
+Ah!!
+Why, you…!!
 
 --- S21.M040 ---
 # JP | ど・・・ どうしよう
 # JP | とられちゃったよ・・・
-What do we
-do? He took
-it away…
+Wh-what now…
+He took
+them…
 
 --- S21.M041 ---
 # JP | ほう・・・
@@ -348,24 +349,24 @@ it away…
 # JP | ・・・しかし
 # JP | つかえなければ タダの
 # JP | ガラクタだなあ！！
-Hoh…
-A device in
-here too…
+Oho… So
+there's a
+trick to it…
 {PAGE}
-…But if I
-can't use it
-it's scrap!!
+…But out of
+your hands,
+it's junk!!
 
 --- S21.M042 ---
 # JP | や やべえ！！
 # JP | にげろ！！
-Uh-oh!!
+Cr-crap!!
 Run!!
 
 --- S21.M043 ---
 # JP | まて！！
 # JP | にがさんぞ！！
-Wait!!
+Come back!!
 You won't
 escape!!
 
@@ -373,9 +374,9 @@ escape!!
 # JP | きいたわよ らん
 # JP | すごい かつやく
 # JP | だったんだって？
-Heard, Ran!
-You were
-amazing?
+Ran! I heard
+you were a
+total hero!
 
 --- S21.M045 ---
 # JP | ハッハッハ！！
@@ -383,12 +384,12 @@ amazing?
 # JP | むすめだ！！
 Ha ha ha!!
 That's my
-daughter!!
+girl!!
 
 --- S21.M046 ---
 # JP | え？ いや・・・
 # JP | そんな・・・
 # JP | それほどでも・・・
-Huh? Oh…
-No… it was
+Huh? Oh, I…
+No, it was
 nothing…

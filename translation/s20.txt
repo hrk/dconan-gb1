@@ -163,29 +163,30 @@ things…<00>
 --- S20.M018 ---
 # JP | ホントなの？
 # JP | コナンくん・・・
-Really?
-Conan…
+Is it true,
+Conan…?
 
 --- S20.M019 ---
 # JP | ・・・ああ
 # JP | まちがい ない
 …Yeah.
-No mistake.
+No doubt
+about it.
 
 --- S20.M020 ---
 # JP | で・・・ でもよ
 # JP | オレたち だけで
 # JP | だいじょうぶ かよ・・・
-But will we
-be okay on
-our own…?
+B-but…
+Just us? Is
+that safe…?
 
 --- S20.M021 ---
 # JP | や やっぱり おとなの
 # JP | ひとを よんで
 # JP | きた ほうが・・・
-Maybe we
-should fetch
+M-maybe we
+should get
 an adult…
 
 --- S20.M022 ---
@@ -195,13 +196,19 @@ an adult…
 # JP | {PAGE}
 # JP | おい！ きいてんだろ！？
 # JP | しんはんにん！！
-Adults won't
-listen…
-Ready? Go!
+Adults never
+listen to
+kids anyway.
+{PAGE}
+…Ready? Here
+we go!
 {PAGE}
 Hey! I know
 you can hear
-me, killer!!
+me!!
+{PAGE}
+The real
+culprit!!
 
 --- S20.M023 ---
 # JP | ・・・まだ わかんねー
@@ -211,40 +218,40 @@ me, killer!!
 # JP | でてきて せつめいして
 # JP | もらおうか！！
 # JP | たむらさん！！
-…I'm still
-unsure of a
-few things.
+…I still
+don't get a
+few things…
 {PAGE}
 Come out and
 explain!!
-Mr. Tamura!!
+Tamura!!
 
 --- S20.M024 ---
 # JP | おや！？
 # JP | どうしたんだい？
 # JP | ぼうやたち・・・
-Oh!?
+Oh?!
 What's up,
-boys…?
+little ones…
 
 --- S20.M025 ---
 # JP | とぼけんなよ
 # JP | ネタは われてんだ
-Don't play
-dumb. We
-know it all.
+Quit playing
+dumb. The
+game's up.
 
 --- S20.M026 ---
 # JP | え！？
 # JP | なにが どうしたって！？
-Huh!?
-What're you
-saying!?
+Huh?! What
+are you on
+about?!
 
 --- S20.M027 ---
 # JP | て てめー！！
 # JP | いいかげんに・・・
-Y-you jerk!!
+Wh-why you!!
 Enough of
 this…
 
@@ -257,39 +264,46 @@ this…
 # JP | すいりで わたしを
 # JP | はんにんに しようなんて
 That's my
-line, boys
+line, little
+ones…
 {PAGE}
-To accuse me
-on such weak
-deduction…
+Pinning it
+on me with
+such flimsy
+{PAGE}
+reasoning…
 
 --- S20.M029 ---
 # JP | ぼうやたちの おじさんが
 # JP | しんじてくれると
 # JP | おもうかい？
-Do you think
+You think
 your uncle
-believes it?
+will buy it?
 
 --- S20.M030 ---
 # JP | な・・・ なに！？
-W-what!?
+Wh-what!?
 
 --- S20.M031 ---
 # JP | このあと オレたちは
 # JP | たむらを おっちゃんの
 # JP | まえに つれていき
-We then took
+After that,
+we brought
 Tamura to
-Uncle and…
 
 --- S20.M032 ---
 # JP | いちぶしじゅう せつめい
 # JP | したが あんのじょう
 # JP | しんじて もらえなかった
-told him all
-but he just
-refused.
+Uncle and
+explained it
+all, but as
+{PAGE}
+expected, he
+didn't be-
+lieve us.
 
 --- S20.M033 ---
 # JP | ぬけみちの かべに
@@ -298,13 +312,16 @@ refused.
 # JP | {PAGE}
 # JP | したいが みつかったのは
 # JP | ずっと あとの ことで
-Walled up in
-the passage:
-owner, Taeko
+The bodies
+of the owner
+and Taeko,
 {PAGE}
-Their bodies
-were found
-much later,
+buried in
+the passage
+walls, were
+{PAGE}
+found much
+later…
 
 --- S20.M034 ---
 # JP | そのころ たむらは
@@ -315,11 +332,12 @@ much later,
 # JP | あと 1ぽ
 # JP | だったのに・・・<00>
 By then,
-Tamura had
-vanished…
+Tamura was
+long gone…
 {PAGE}
 Damn it…
-So close…<00>
+We were one
+step away…<00>
 
 --- S20.M035 ---
 # JP | つまり あんたは
@@ -329,13 +347,16 @@ So close…<00>
 # JP | ぬけみちの そんざいを
 # JP | しり はんこうに
 # JP | りよう したんだ
-So being at
-the owner's
-side always,
+So, always
+at the own-
+er's side,
 {PAGE}
 you learned
-the path and
-used it!
+of the pas-
+sage and
+{PAGE}
+used it for
+the crimes!
 
 --- S20.M036 ---
 # JP | ぬけみちを しっている
@@ -345,27 +366,31 @@ used it!
 # JP | あんた みたいに
 # JP | きの よわそうな やつは
 # JP | なにするか わかんねーな
-Killing even
+Even killing
 Taeko, who
-knew it…
+knew of it…
 {PAGE}
-Meek guys
-like you can
-do anything.
+You never
+know with
+meek guys…
 
 --- S20.M037 ---
 # JP | え！？ そうだろう！？
 # JP | たむらさん！！
-Am I right,
-Mr. Tamura!!
+Well?! Am I
+right?!
+Tamura!!
 
 --- S20.M038 ---
 # JP | クックック・・・
 # JP | そこまで わかるとは
 # JP | こぞう なにもんだ？
-Heh heh…
-Clever. Who
-are you?
+Heh heh heh…
+You figured
+that out?
+{PAGE}
+Just who are
+you, kid?
 
 --- S20.M039 ---
 # JP | えどがわ コナン！
@@ -382,13 +407,16 @@ A detective!
 # JP | おまえらが ぬけみちを
 # JP | みつけた ときには
 # JP | さすがに あせったよ
-Hmph… took
+Hmph… Took
 you for kids
-and relaxed.
+and got lax…
 {PAGE}
-Finding the
-secret path
-rattled me.
+When you
+found the
+passage, I
+{PAGE}
+sure got
+nervous.
 
 --- S20.M041 ---
 # JP | わるいが オレは
@@ -398,13 +426,15 @@ rattled me.
 # JP | でも きが ついたら
 # JP | オーナーの くびを
 # JP | しめてたのさ
-Sorry, but I
+Mind you, I
 never meant
 to kill…
 {PAGE}
-But before I
-knew it, I'd
-choked him.
+But next I
+knew, I was
+strangling
+{PAGE}
+the owner.
 
 --- S20.M042 ---
 # JP | あわてて かくそうと
@@ -415,12 +445,18 @@ choked him.
 # JP | いつ ぬけみちの ことを
 # JP | はなすか ヒヤヒヤしたぜ
 I rushed to
-hide it, but
-you meddled.
+hide him but
+you brats
 {PAGE}
-Her too. I
-feared she'd
-reveal it.
+kept butting
+in. And that
+woman too…
+{PAGE}
+I feared
+she'd spill
+about the
+{PAGE}
+passage…
 
 --- S20.M043 ---
 # JP | まあ いい・・・
@@ -435,12 +471,12 @@ What's done
 is done…
 {PAGE}
 Now I just
-need you
+need you all
 to vanish!
 
 --- S20.M044 ---
 # JP | うわあっ！！
-Waaah!!
+Whoa!!
 
 --- S20.M045 ---
 # JP | に にげろ！！
@@ -448,21 +484,24 @@ R-run!!
 
 --- S20.M046 ---
 # JP | まて！！
-Wait!!
+Come back!!
 
 --- S20.M047 ---
 # JP | ど どうしよう！！
 # JP | おいかけて くるよ！！
-W-what now!!
-He's chasing
-us!!
+Wh-what do
+we do?! He's
+chasing us!!
 
 --- S20.M048 ---
 # JP | おおひろまへ いくぞ！！
 # JP | おっちゃんたちが
 # JP | いる はずだ！！
-Great Hall!!
-Uncle waits
+To the great
+hall!! Uncle
+and the rest
+{PAGE}
+should be
 there!!
 
 --- S20.M049 ---

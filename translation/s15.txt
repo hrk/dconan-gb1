@@ -6,8 +6,8 @@
 # JP | あれ？
 # JP | オーナーが きえてる
 # JP | ・・・
-Huh?
-The owner
+Huh? The
+owner's
 vanished…
 
 --- S15.M001 ---
@@ -21,15 +21,16 @@ note!
 # JP | そうだな！
 # JP | ・・・で なんて
 # JP | かいて あるんだ？
-Right!
-…So what
-does it say?
+Yeah! …So,
+what's it
+say?
 
 --- S15.M003 ---
 # JP | ボクが よみましょう
 # JP | えーっと・・・
-Let me read.
-Um…
+I'll read
+it. Let's
+see…
 
 --- S15.M004 ---
 # JP | ひだりてを かべに そえ
@@ -37,33 +38,35 @@ Um…
 # JP | {PAGE}
 # JP | みぎうえに おりかえした
 # JP | そのさきにて まつ・・・
-Keep your
-left hand on
-the wall for
+Left hand on
+the wall; do
+not let go.
 {PAGE}
 29 steps…
-then turn at
-upper right,
+Double back
+to the upper
 {PAGE}
-and wait at
-its end…
+right; just
+beyond, it
+awaits…
 
 --- S15.M005 ---
 # JP | なんだ そりゃ？
-What's that?
+What the
+heck?
 
 --- S15.M006 ---
 # JP | どういう いみ？
 What does
-that mean?
+it mean?
 
 --- S15.M007 ---
 # JP | （・・・なるほどね）
 # JP | とにかく いって
 # JP | みようぜ
-(…I see.)
+(…Got it.)
 Let's just
-go and see.
+go and see!
 
 --- S15.M008 ---
 # JP | なんだよ コナン
@@ -77,15 +80,15 @@ need adults?
 # JP | メモが
 # JP | はさまって いる・・・
 A note is
-stuck here
+stuck here…
 
 --- S15.M010 ---
 # JP | げっ！！ はずれ！？
 # JP | こんなもん おくんじゃ
 # JP | ねーよ！！
-Ugh!! Dud!?
-Don't leave
-this junk!!
+Ugh! A dud?!
+Quit leaving
+these here!!
 
 --- S15.M011 ---
 # JP | ざんねん でした！？
@@ -106,17 +109,22 @@ with us!!
 # JP | メモが はさまってる
 # JP | ・・・どうやら これが
 # JP | つぎの なぞ みたいだな
-A note…
-This is the
-next puzzle.
+A note is
+stuck here…
+Looks like
+{PAGE}
+the next
+riddle.
 
 --- S15.M014 ---
 # JP | なるほど！
 # JP | そのさきにて まつのは
 # JP | たからばこ だったんだな
-I see! What
-waited there
-was a chest!
+Aha! So what
+awaits just
+beyond was
+{PAGE}
+the chest!
 
 --- S15.M015 ---
 # JP | つぎのは なんて
@@ -128,8 +136,9 @@ say?
 --- S15.M016 ---
 # JP | わたしが よんであげる！
 # JP | えーっと・・・
-Let me read!
-Um…
+I'll read it
+for you!
+Let's see…
 
 --- S15.M017 ---
 # JP | みぎてを かべに そえ
@@ -140,53 +149,56 @@ Um…
 # JP | すすむ さきにて
 # JP | まつ・・・
 Right hand
-on the wall,
-to the Great
+on the wall;
+do not let
 {PAGE}
-Hall… Then
-left hand on
-the wall, go
+go. To the
+great hall…
 {PAGE}
-ahead, wait
-beyond that.
+Left hand on
+the wall;
+as you go,
+{PAGE}
+it awaits…
 
 --- S15.M018 ---
 # JP | おおひろま なんて
 # JP | あったっけ？
-Great Hall?
-Is there one
-here?
+Was there a
+great hall?
 
 --- S15.M019 ---
 # JP | ・・・とにかく
 # JP | いって みようぜ
-…Anyway,
-let's go
-and see!
+…Let's just
+go and see!
 
 --- S15.M020 ---
 # JP | メモが はさまってる
 # JP | ・・・つぎの なぞは
 # JP | これか・・・
-A note…
-Is this the
-next puzzle?
+A note is
+stuck here…
+So this is
+{PAGE}
+the next
+riddle…
 
 --- S15.M021 ---
 # JP | メモを かせ！
 # JP | オレが よんでやる！
 # JP | えーっと・・・
-Gimme that!
-I'll read it
-Um…
+Gimme! I'll
+read it!
+Let's see…
 
 --- S15.M022 ---
 # JP | ここより ひたすら
 # JP | うえに いき
 # JP | したに いけ・・・
 From here,
-just go up,
-then go down
+go ever up,
+then down…
 
 --- S15.M023 ---
 # JP | はあ！？
@@ -199,26 +211,27 @@ it at all!
 # JP | とにかく
 # JP | いって みようよ
 Let's just
-go see!
+go and see!
 
 --- S15.M025 ---
 # JP | まだ あんのかよ
 # JP | いいかげんに
 # JP | して ほしいぜ
-More!? Give
-me a break!
+Still more?!
+Gimme a
+break, man!
 
 --- S15.M026 ---
 # JP | えーっと・・・
 # JP | ひだりかどの こべやにて
 # JP | さいごに まつもの あり
-Um…
+Let's see…
 In the small
-room at the
+corner room
 {PAGE}
-left corner,
-something
-awaits…
+on the left
+lies what
+awaits last.
 
 --- S15.M027 ---
 # JP | どうやら これで
@@ -231,33 +244,37 @@ last one.
 # JP | おお！ そうか！
 # JP | なら はやいとこ
 # JP | なぞを といちまおうぜ！
-Oh! Great!
-Then let's
-crack it!
+Oh! Then
+let's crack
+it, quick!
 
 --- S15.M029 ---
 # JP | げんきんな ひとですね
 # JP | げんたくんは・・・
-How fickle,
-Genta…
+My, you've
+changed your
+tune, Genta…
 
 --- S15.M030 ---
 # JP | なにが まってるのかな
 # JP | たのしみだね
-What awaits?
-So exciting!
+I wonder
+what awaits!
+Can't wait!
 
 --- S15.M031 ---
 # JP | ほんものの おたから
 # JP | だったりして・・・
-Maybe it's
-real loot…
+What if it's
+real trea-
+sure…
 
 --- S15.M032 ---
 # JP | とにかく
 # JP | いって みましょう
-Anyway,
-let's go see
+In any case,
+let's go
+and see.
 
 --- S15.M033 ---
 # JP | あれ？
@@ -267,21 +284,24 @@ let's go see
 # JP | われ しんえんなる
 # JP | ちかへの とびらを
 # JP | ひらく ものなり・・・
-Huh? Another
-note's stuck
-here…
+Huh?
+Another note
+stuck here…
 {PAGE}
-I shall open
+I am that
+which opens
 the door to
-the abyss…
+{PAGE}
+the deep
+underground…
 
 --- S15.M034 ---
 # JP | ・・・かべを しらべよ
 # JP | なんじらの じつりょくを
 # JP | しめせ・・・？
-…Check the
-walls. Prove
-your worth?
+…Examine the
+wall. Prove
+your worth…?
 
 --- S15.M035 ---
 # JP | おい コナン
@@ -346,34 +366,37 @@ you can too?
 
 --- S15.M040 ---
 # JP | ・・・はしごが！？
-A ladder!?
+…A ladder!?
 
 --- S15.M041 ---
 # JP | さっきの しかけを
 # JP | とくと あらわれるように
 # JP | なって いたんですね
-So solving
-that puzzle
-reveals it!
+It was set
+to show up
+once we
+{PAGE}
+solved that
+trick, then.
 
 --- S15.M042 ---
 # JP | これが ちかへの
 # JP | とびらか！
-So this is
-the door to
-the abyss!
+This is the
+door to the
+underground!
 
 --- S15.M043 ---
 # JP | はやく おりて
 # JP | みようよ！
-Let's hurry
-down there!
+Let's climb
+down, quick!
 
 --- S15.M044 ---
 # JP | あれ？ なにが
 # JP | おちてるんだろ・・・
-Huh? What
-is lying
+Huh? What's
+that lying
 there…?
 
 --- S15.M045 ---
@@ -387,24 +410,26 @@ a tie pin?
 # JP | おとうさんが いっぱい
 # JP | もってるもん！
 I know that!
-Dad has lots
-of them!
+My dad has
+lots of 'em!
 
 --- S15.M047 ---
 # JP | でも・・・ なんで
 # JP | そんなものが ここに
 # JP | おちてるんでしょうね？
-But why is
-such a thing
-down here?
+But… why
+would that
+be here…?
 
 --- S15.M048 ---
 # JP | ここを つくってる
 # JP | とちゅうで だれかが
 # JP | おとしたんじゃ ねーの？
-A worker
+Bet someone
 dropped it
-building it?
+while build-
+{PAGE}
+ing this!
 
 --- S15.M049 ---
 # JP | ・・・いや こいつは
@@ -414,13 +439,16 @@ building it?
 # JP | だとすると オレたちの
 # JP | ほかにも ぬけみちを
 # JP | とおったヤツが いる？
-…No, this
+…No. This
 was clearly
-dropped now.
+dropped just
 {PAGE}
-Then someone
-else passed
-this way?
+moments ago.
+So someone
+else came
+{PAGE}
+through the
+passage too?
 
 --- S15.M050 ---
 # JP | ・・・わかんねーな
@@ -430,13 +458,15 @@ this way?
 # JP | スタートボタンを おして
 # JP | あたらしい コマンドを
 # JP | つかって みよう
-…No idea.
-Let's calm
-down, think.
+…I don't get
+it. Better
+stop and
+{PAGE}
+think a bit.
 {PAGE}
 Press START
 to try the
-new command.
+new command!
 
 --- S15.M051 ---
 # JP | ひだりかどの こべやにて

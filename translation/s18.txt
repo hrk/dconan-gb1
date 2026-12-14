@@ -12,13 +12,13 @@ Lost tie pin<00>
 # JP | {R:01}
 # JP | たえこが ころされた なぞ<00>
 {R:01}
-Taeko murder<00>
+Why Taeko?<00>
 
 --- S18.M002 ---
 # JP | {R:01}
 # JP | オーナーが めいろにくわしい？<00>
 {R:01}
-Owner: maze?<00>
+Owner knew too?<00>
 
 --- S18.M003 ---
 # JP | {R:02}
@@ -32,11 +32,15 @@ Owner: maze?<00>
 {R:02}
 A tie pin…
 Something's
-nagged me.
+bugged me
 {PAGE}
-After he was
-killed I met
-many people,
+all along.
+Since the
+murder, I've
+{PAGE}
+talked with
+lots of peo-
+ple, but…
 
 --- S18.M004 ---
 # JP | さいしょに あったときと
@@ -47,19 +51,23 @@ many people,
 # JP | だらしないなーって
 # JP | おもったんだけど・・・
 One person
-didn't look
-like before.
+looked dif-
+ferent than
 {PAGE}
-…I recall
-they looked
-so sloppy.
+when I first
+met them.
+…I remember
+{PAGE}
+thinking
+how sloppy
+they were…
 
 --- S18.M005 ---
 # JP | なんで だろう？
 # JP |  はみでた シャツ
 # JP |  みだれた ネクタイ<0A>
 # JP | {R:00}
-Why was it?
+What was it?
  Shirt out
  Messy tie<0A>
 {R:00}
@@ -79,20 +87,20 @@ Why was it?
 {R:0F}
 {R:05}
 That's it!
-The shirt
-hung out!
+Their shirt
+was out!
 {PAGE}
 …Then that
 tie pin has
-no bearing.
+no bearing…?
 
 --- S18.M007 ---
 # JP | あれは だれかに つみを
 # JP | きせるために わざと
 # JP | おいて あったのか？
-Was it left
-to frame
-someone?
+Planted to
+frame some-
+one, maybe?
 
 --- S18.M008 ---
 # JP | {R:02}
@@ -109,12 +117,12 @@ someone?
 {R:0F}
 {R:05}
 …I recall!
-His tie was
-a mess!
+Their tie
+was messy!
 {PAGE}
-He likely
-dropped it
-killing him.
+Likely lost
+it killing
+the owner.
 
 --- S18.M009 ---
 # JP | ・・・ということは
@@ -124,21 +132,21 @@ killing him.
 # JP | このなかで めいろの
 # JP | ぬけみちを しっている
 # JP | ひとは だれだ？
-…So the
-killer knows
-shortcuts?
+…Meaning the
+culprit knew
+the passage?
 {PAGE}
-Who among us
-knows the
-maze's exit?
+Who among
+them knows
+the passage?
 
 --- S18.M010 ---
 # JP | ・・・それとなく
 # JP | みんなに きいて
 # JP | みるしか ないな・・・
-…I'll have
-to quietly
-ask around.
+…Guess I'll
+casually ask
+around…
 
 --- S18.M011 ---
 # JP | {R:02}
@@ -151,10 +159,10 @@ ask around.
 # JP | じんぶつ だった・・・
 {R:02}
 The culprit
-killed the
-owner, Taeko
+even killed
+Taeko…
 {PAGE}
-Taeko was
+And she was
 the maze's
 creator…
 
@@ -166,13 +174,13 @@ creator…
 # JP |  めいろでの うらみ
 # JP |  めいろに くわしいから<0A>
 # JP | {R:00}
-What's the
-reason Taeko
-was killed?
+The reason
+Taeko was
+killed is…
 {PAGE}
-…Which?
+…what, then?
  Maze grudge
- Knows maze<0A>
+ Maze expert<0A>
 {R:00}
 
 --- S18.M013 ---
@@ -185,12 +193,12 @@ was killed?
 # JP | たえこさんに しごとを
 # JP | とられた うらみ・・・
 {R:02}
-Maybe the
-culprit bore
+Did the cul-
+prit hold a
 maze grudge?
 {PAGE}
-…Perhaps
-Taeko took
+…Like, Taeko
+stealing
 their job…
 
 --- S18.M014 ---
@@ -201,13 +209,13 @@ their job…
 # JP | ・・・と すると
 # JP | オーナーも しごとの
 # JP | ことで うらまれていた？
-No proof yet
-but it's a
-fine motive.
+…No proof
+yet, but a
+good motive.
 {PAGE}
-…Was the
-owner hated
-over work?
+…Maybe the
+owner was
+hated, too?
 
 --- S18.M015 ---
 # JP | {R:0F}
@@ -217,8 +225,8 @@ over work?
 # JP | つじつまが あうな・・・
 {R:0F}
 {R:05}
-I see!
-That way it
+I see! That
+way, it all
 adds up…
 
 --- S18.M016 ---
@@ -233,14 +241,14 @@ adds up…
 # JP | ぬけみちも しっている
 {R:02}
 Killed for
-knowing the
-maze well?
+being a maze
+expert?
 {PAGE}
 {R:0F}
 {R:05}
-…I see!
-Maze experts
-know exits.
+…Of course!
+She'd know
+the passage!
 
 --- S18.M017 ---
 # JP | そのことが バレると
@@ -250,13 +258,17 @@ know exits.
 # JP | つまり くちふうじ か！
 # JP | ざんこくな はんにんだな
 # JP | いや あるいは・・・
-If that got
-out, it'd be
-bad news…
+If it got
+out, that'd
+be bad for
 {PAGE}
-To silence
-her! Cruel,
-or maybe…
+the culprit…
+So it was to
+silence her!
+{PAGE}
+Ruthless…
+No, wait… or
+maybe…
 
 --- S18.M018 ---
 # JP | {R:02}
@@ -266,12 +278,13 @@ or maybe…
 # JP | ほかに くわしいひとは
 # JP | いない みたいだし・・・
 {R:02}
-The owner
-knew it too
+So the owner
+knew it well
+too…
 {PAGE}
-Nobody else
-seems to
-know it.
+And nobody
+else seems
+to…
 
 --- S18.M019 ---
 # JP | ・・・！？ まてよ
@@ -282,13 +295,13 @@ know it.
 # JP |  そばに いるひとも
 # JP |  だから ねらわれた<0A>
 # JP | {R:00}
-…!? Wait.
+…?! Wait…
 The owner
-knew it well
+knowing it
 {PAGE}
-That is…
- His aides
- Targeted<0A>
+well means…
+ His aide
+ So targeted<0A>
 {R:00}
 
 --- S18.M020 ---
@@ -302,13 +315,13 @@ That is…
 # JP | ・・・なるほど
 # JP | そういう ことか！
 {R:02}
-The aide who
-is always by
-him knows?
+That person
+at his side
+knows too…?
 {PAGE}
 {R:0F}
 {R:05}
-…I see!
+…I see.
 That's it!
 
 --- S18.M021 ---
@@ -323,13 +336,13 @@ That's it!
 {R:02}
 {R:0F}
 {R:05}
-I see!
-That's why
-he was hit!
+Right! He
+was targeted
+for that!
 {PAGE}
 Maybe the
 culprit hid
-in the maze
+something
 
 --- S18.M022 ---
 # JP | ひとに しられたくない
@@ -339,12 +352,12 @@ in the maze
 # JP | ・・・と すると
 # JP | たえこさんが ねらわれた
 # JP | りゆうにも つながるな
-a secret
-no one must
-know of?
+in the maze
+they don't
+want known?
 {PAGE}
-…That ties
-in with why
+…That'd also
+explain why
 Taeko died.
 
 --- S18.M023 ---
@@ -383,58 +396,57 @@ to solve it?<00>
 # JP | ぬけみち か・・・
 # JP | はんにんは こいつを
 # JP | りよう したのかな？<00>
-Shortcut…
-Culprit used
-it, maybe?<00>
+A passage…
+Did the cul-
+prit use it?<00>
 
 --- S18.M028 ---
 # JP | そうか！
 # JP | はんにんは・・・
 # JP | {R:00}
-I see!
-The culprit
-is…
+I see! The
+culprit is…
 {R:00}
 
 --- S18.M029 ---
 # JP | やっぱり あせらずに
 # JP | もうすこし かんがえて
 # JP | みると するか・・・<00>
-Don't rush,
-think a bit
-more…<00>
+Better not
+rush. Let me
+think more…<00>
 
 --- S18.M030 ---
 # JP | いや まて・・・
 # JP | けっていてきな
 # JP | しょうこが ない・・・<00>
 No, wait…
-No decisive
-proof…<00>
+I've got no
+hard proof…<00>
 
 --- S18.M031 ---
 # JP | やっと わかったぞ！
 # JP | はんにんは・・・
 # JP | {R:00}
-At last!
-The culprit
-is…
+At last! The
+culprit is…
 {R:00}
 
 --- S18.M032 ---
 # JP | しょうこも なにもかも
 # JP | これで ぜんぶ
 # JP | そろったんだ！<00>
-All proof is
-now in hand!<00>
+Every piece
+of evidence
+is in place!<00>
 
 --- S18.M033 ---
 # JP | オレたちが ひろった
 # JP | ネクタイピンに
 # JP | ついて だけど・・・
-About the
-tie pin we
-picked up…
+Now, about
+the tie pin
+we found…
 
 --- S18.M034 ---
 # JP | あんたは だれかに
@@ -457,12 +469,13 @@ purpose!
 # JP | つまり あんたは
 # JP | めいろの ぬけみちを
 # JP | つかって
-Isn't this
-yours?
+This is
+yours, isn't
+it?
 {PAGE}
-That means
+Which means
 you used the
-secret path
+maze passage
 
 --- S18.M036 ---
 # JP | はんこうを
@@ -473,9 +486,9 @@ the crimes!
 --- S18.M037 ---
 # JP | あんたが たえこさんを
 # JP | ころした りゆうは
-Your reason
-for killing
-Taeko is…
+The reason
+you killed
+Taeko was…
 
 --- S18.M038 ---
 # JP | この ゆうえんちで
@@ -515,13 +528,13 @@ that, too!
 # JP | たえこさんは めいろを
 # JP | つくった じんぶつ・・・
 # JP | つまり あんたは
-Afraid she'd
-tell of the
-secret path?
+fear that
+she'd reveal
+the passage,
 {PAGE}
-Taeko made
-the maze…
-So you…
+right? Taeko
+created the
+maze… So you
 
 --- S18.M041 ---
 # JP | くちふうじの ために
@@ -537,9 +550,9 @@ her!
 # JP | {PAGE}
 # JP | オレは なるほど と
 # JP | おもったんだ
-Hearing the
-owner knew
-the maze…
+When I heard
+the owner
+knew it well
 {PAGE}
 I thought,
-'That fits.'
+"Of course."

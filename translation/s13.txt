@@ -46,9 +46,9 @@ on ahead?
 # JP | おい コナン
 # JP | オーナーを おいて
 # JP | いく つもりか？
-Hey Conan,
-leaving the
-owner here?
+Hey, Conan!
+Ditching the
+owner?
 
 --- S13.M004 ---
 # JP | まったく・・・

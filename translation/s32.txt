@@ -171,12 +171,12 @@ me out.)
 # JP | この ゲーム じつは
 # JP | Dから Aの ほかに
 You cleared
-every story!
+every case!
 Well done!
 {PAGE}
-How's your
-rank? Beyond
-D to A,
+What rank
+did you get?
+Besides D-A,
 
 --- S32.M019 ---
 # JP | スペシャル ランクも
@@ -187,12 +187,12 @@ D to A,
 # JP | {R:0F}
 # JP | {R:02}
 # JP | ・・・！？
-a special
-rank exists,
-I hear. And
+there's also
+a Special
+rank, named
 {PAGE}
-that is who
-I admire
+after the
+one I admire
 {R:0F}
 {R:02}
 …!?
@@ -200,44 +200,45 @@ I admire
 --- S32.M020 ---
 # JP | やべえっ！
 # JP | ちょっと かくれるぜ！
-Uh-oh! Time
-to hide!
+Crap!
+Gotta hide
+for a sec!
 
 --- S32.M021 ---
 # JP | ふう・・・
 # JP | コナンくん どこへ
 # JP | いっちゃったのかしら？
-Hmm… where
-did Conan
-go off to?
+Phew… Where
+could Conan
+have gone?
 
 --- S32.M022 ---
 # JP | やーね らん
 # JP | なに キョロ キョロ
 # JP | してるのよ
-Ran, why are
-you looking
-around?
+Geez, Ran.
+What're you
+looking for?
 
 --- S32.M023 ---
 # JP | あ・・・ うん
 # JP | コナンくんも ここに
 # JP | くるはず なんだけど
-Oh… Conan
-should be
-coming too.
+Oh… Well,
+Conan should
+be here too…
 
 --- S32.M024 ---
 # JP | きっと オトモダチと
 # JP | あそびに いったのよ
 # JP | いいから でかけましょ！
-He's playing
-with pals.
-Let's go!
+Bet he went
+off with his
+pals. C'mon!
 
 --- S32.M025 ---
 # JP | そーね いきましょ！
-Right! Let's
+Sure, let's
 go!
 
 --- S32.M026 ---
@@ -250,13 +251,13 @@ go!
 # JP | もういっかい
 # JP | かくれるぜ！
 Whew, that
-scared me…
+was close…
 {R:0F}
 {R:02}
 …!?
 {PAGE}
-Uh-oh! Time
-to hide
+Crap!
+Gotta hide
 again!
 
 --- S32.M027 ---
@@ -267,25 +268,25 @@ again!
 # JP | へいわな いちにちに
 # JP | なりそーだな
 # JP | フン フン フン・・・
-Hum hum…
+Hmm hmm hmm…
 No big cases
 today…
 {PAGE}
 Looks like a
-peaceful day
-Hum hum…
+quiet day.
+Hmm hmm hmm…
 
 --- S32.M028 ---
 # JP | あー あせった・・・
 # JP | {PAGE}
 # JP | それじゃ ミニゲームで
 # JP | あおーぜ！！
-Phew, that
-was close…
+Phew, close
+call…
 {PAGE}
-Now let's go
-play some
-mini-games!
+See you in
+the mini-
+games!!
 
 --- S32.M029 ---
 # JP | なに！？
