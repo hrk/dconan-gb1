@@ -102,13 +102,13 @@ home safe.
 # JP | しょうねん たんていだん
 # JP | またまた おてがら！！
 # JP | って ほめられたんだ<00>
-Days later,
+…Days later,
 the police
-honored us,
+honored us:
 {PAGE}
-'Great work,
-Detective
-Boys!'<00>
+"Detective
+Boys, good
+job again!!"<00>
 
 --- S21.M012 ---
 # JP | あわわわ・・・
@@ -197,13 +197,14 @@ saved us.<00>
 --- S21.M023 ---
 # JP | お おまえら
 # JP | どうしたんだ！？
-Y-you guys,
-what is it!?
+Y-you kids!
+What's going
+on?!
 
 --- S21.M024 ---
 # JP | まて！！
 # JP | ガキどもめ！！
-Wait!!
+Come back!!
 You brats!!
 
 --- S21.M025 ---
@@ -211,7 +212,7 @@ You brats!!
 # JP | あいつが はんにんだ！！
 Uncle, it's
 him!! He's
-the killer!!
+the culprit!
 
 --- S21.M026 ---
 # JP | なに！？
@@ -219,11 +220,11 @@ What!?
 
 --- S21.M027 ---
 # JP | こいつか！！
-This one!?
+This guy?!
 
 --- S21.M028 ---
 # JP | とりおさえろ！！
-Catch him!!
+Grab him!!
 
 --- S21.M029 ---
 # JP | ・・・こうして たむらは
@@ -232,9 +233,12 @@ Catch him!!
 # JP | {PAGE}
 # JP | ぜんいん ぶじ
 # JP | けいさつに たすけられた
-Tamura was
-caught by
-Uncle & co.
+…And so,
+Uncle and
+the others
+{PAGE}
+pinned Tamu-
+ra down…
 {PAGE}
 We were all
 rescued by
@@ -248,12 +252,12 @@ the police.
 # JP | はやく もとの
 # JP | からだに
 # JP | もどりたいぜ・・・<00>
-Honestly…
-Being a kid
-is so hard.
+Geez… Being
+a kid's such
+a pain…
 {PAGE}
-I want my
-real body
+I wanna get
+my old body
 back soon…<00>
 
 --- S21.M031 ---
@@ -264,13 +268,16 @@ back soon…<00>
 # JP | おおひろまに
 # JP | おっちゃんたちが
 # JP | いる はずだ！！
-No hall!!
-Only women
-there!!
+No! The Hall
+is all
+women!!
 {PAGE}
-Great Hall!!
-Uncle should
-be there!!
+To the Great
+Hall!! Uncle
+and the rest
+{PAGE}
+should be
+there!!
 
 --- S21.M032 ---
 # JP | しまった！！
