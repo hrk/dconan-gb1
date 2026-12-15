@@ -298,8 +298,8 @@ Which phrase
 do I start?
 {PAGE}
 Which one?
- 'Our…'
- 'Big…'<0A>
+ 'Book…'
+ 'Fun…'<0A>
 {R:00}
 
 --- S30.M021 ---
