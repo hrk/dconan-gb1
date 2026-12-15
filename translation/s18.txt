@@ -6,7 +6,7 @@
 # JP | {R:01}
 # JP | おちていた ネクタイピン<00>
 {R:01}
-Lost tie pin<00>
+Dropped tie pin<00>
 
 --- S18.M001 ---
 # JP | {R:01}
@@ -300,8 +300,8 @@ The owner
 knowing it
 {PAGE}
 well means…
- His aide
- So targeted<0A>
+ Aide too…
+ A target<0A>
 {R:00}
 
 --- S18.M020 ---

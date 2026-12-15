@@ -82,8 +82,7 @@ Tam. suicide<00>
 # JP | {R:01}
 # JP | コースターの トリック<00>
 {R:01}
-Coast. trick<00>
-
+Coaster trick<00>
 
 --- S26.M011 ---
 # JP | {R:02}
