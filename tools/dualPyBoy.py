@@ -192,9 +192,9 @@ class DualRunner:
     def _on_message(self, who, sid, is_new, is_revised=False):
         self.last_message = (who, sid)
         if is_new:
-            print("[COVERAGE] new %s (%s ROM) -> %d total" % (sid, who, len(self.coverage.seen)))
+            print("\033[32m[COVERAGE] new %s (%s ROM) -> %d total\033[0m" % (sid, who, len(self.coverage.seen)))
         if not is_revised:
-            print("[COVERAGE] revise %s (%s ROM)" % (sid, who))
+            print("\033[36m[COVERAGE] revise %s (%s ROM)\033[0m" % (sid, who))
 
     # -- audio ----------------------------------------------------------------------------
     def _apply_audio_state(self):
