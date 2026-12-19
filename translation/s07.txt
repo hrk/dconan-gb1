@@ -24,13 +24,12 @@ to, mister?
 
 --- S07.M002 ---
 # JP | ・・・おにいさん だろ？
-…I'm a young
-man, you
-know!?
+…Do I look
+that old?
 
 --- S07.M003 ---
 # JP | ご ごめんなさい
-S-sorry!
+S-sorry…
 
 --- S07.M004 ---
 # JP | まあ いい・・・
@@ -47,14 +46,14 @@ that…
 {PAGE}
 {R:0F}
 {R:03}
-…The execu-
-tion plat-
-form's gone…
+…The block
+that stood
+here's gone…
 
 --- S07.M005 ---
 # JP | だんとうだい？
 # JP | ギロチンの こと？
-Platform?
+The block?
 You mean the
 guillotine?
 
@@ -66,11 +65,12 @@ guillotine?
 # JP | ・・・どこへ
 # JP | いったんだろう？
 Yeah… the
-owner im-
-ported it.
+owner had it
+imported.
 {PAGE}
-They say it
-is cursed…
+It's got a
+grim past,
+so I heard.
 {PAGE}
 …Where could
 it have
@@ -83,9 +83,9 @@ gone?
 # JP | {PAGE}
 # JP | ・・・どこへ
 # JP | いったんだろう？
-…The execu-
-tion plat-
-form's gone…
+…The block
+that stood
+here's gone…
 {PAGE}
 …Where could
 it have
@@ -96,7 +96,7 @@ gone?
 # JP | しらべてみるか・・・
 Let's exam-
 ine this
-stand…
+box…
 
 --- S07.M009 ---
 # JP | あれ？
@@ -108,11 +108,15 @@ stand…
 # JP | くらくて よく みえない
 Huh? There's
 a hole where
-the head…
+a head was…
 {PAGE}
-…Blood? It's
-too dark to
-see clearly.
+Is that…
+blood inside
+the box?
+{PAGE}
+It's too
+dark to see
+clearly.
 
 --- S07.M010 ---
 # JP | きゃあああっ！！
@@ -124,8 +128,8 @@ S-somebody!!
 # JP | らん！？
 # JP | なにか あったのか！？<03>
 # JP | {R:00}
-Ran!?
-What is it!?<03>
+Ran!? What
+happened!?<03>
 {R:00}
 
 --- S07.M012 ---
@@ -136,37 +140,39 @@ Conan was so
 late, I got
 worried and
 {PAGE}
-came to see,
-and then…
+came to
+check and…
 
 --- S07.M013 ---
 # JP | したいが あったって
 # JP | わけか・・・
-So there was
-a body here…
+And found a
+body, huh…
 
 --- S07.M014 ---
 # JP | こ このふくは
 # JP | おおくぼ・・・
-Th-that
-outfit is
+Th-these
+clothes… are
 Okubo's…
 
 --- S07.M015 ---
 # JP | なに！？
 # JP | ということは
 # JP | おおくぼさんも・・・
-What!? That
-means that
+What!? Then
 Okubo too…
 
 --- S07.M016 ---
 # JP | みんな
 # JP | ここにいては あぶない
 # JP | ひなん するぞ
-It's danger-
-ous here! We
-are leaving!
+Everyone,
+this place
+isn't safe.
+{PAGE}
+Let's take
+shelter!
 
 --- S07.M017 ---
 # JP | でも・・・！！
@@ -185,16 +191,14 @@ But…!!
 # JP | もちこたえるんだ
 Don't worry,
 if the doors
-are still
+stay shut
 {PAGE}
-locked by
-nightfall,
-the guards
+tonight, the
+guards will
+step in. We
 {PAGE}
-will act. We
 just have to
-{PAGE}
-hold out.
+to hold out.
 
 --- S07.M019 ---
 # JP | ・・・・・・・・・・
@@ -212,7 +216,7 @@ First we saw
 the owner's
 head on the
 {PAGE}
-stand. Then
+box. Then
 his body was
 found out-
 {PAGE}
@@ -231,11 +235,9 @@ Next, only
 Taeko's body
 was found…
 {PAGE}
-Then, there
-were three
-heads on the
-{PAGE}
-stand…
+Then the box
+held three
+heads again…
 
 --- S07.M022 ---
 # JP | そして こんどは
@@ -263,7 +265,8 @@ we've seen…
 # JP | {PAGE}
 # JP | それに きえたという
 # JP | だんとうだい・・・
-3 heads, 3
+Three heads,
+and three
 bodies…
 {PAGE}
 Mizuho's
@@ -272,10 +275,9 @@ Okubo's head
 {PAGE}
 are still
 missing… as
-is the exe-
+is the van-
 {PAGE}
-cution plat-
-form.
+ished block.
 
 --- S07.M024 ---
 # JP | だんとうだいの いちと
@@ -284,16 +286,12 @@ form.
 # JP | でぐちと いりぐちは
 # JP | かなり ちかい いちに
 # JP | ある・・・
-The location
-of the exe-
-cution plat-
+The block's
+spot and the
+box's one…
 {PAGE}
-form and the
-stand…
 The entrance
-{PAGE}
-and the exit
-are very
+and exit are
 close by…
 
 --- S07.M025 ---
@@ -327,10 +325,9 @@ to get to
 {PAGE}
 safety!
 {T:02,00}
-What am I
-going to do
+You're hope-
+less…
 {PAGE}
-with you…?
 Stay close
 to me!
 
@@ -339,11 +336,11 @@ to me!
 # JP | {PAGE}
 # JP | はやく みんなの
 # JP | ところに もどれ！
-…You again?!
+…Yosu again!
 {PAGE}
-Go back to
+Get back to
 the others,
-quickly!
+now!
 
 --- S07.M028 ---
 # JP | ほりぐちさん
@@ -378,7 +375,7 @@ I know…
 {PAGE}
 I, too…
 just like
-Okubo…
+Okubo did…
 {PAGE}
 …I want to
 avenge
@@ -393,14 +390,14 @@ Mizuho…
 # JP | ねえ おおくぼさんと
 # JP | たえこさんって
 # JP | つきあって いたの？
-(I see…
-So Horiguchi
-and Mizuho…)
+(So that's
+it… he and
+Mizuho…)
 {PAGE}
 {T:00,00}
 Were Okubo
 and Taeko
-dating?
+going out?
 
 --- S07.M031 ---
 # JP | いや・・・
@@ -412,10 +409,11 @@ dating?
 # JP | うわきもの だった
 No…
 Not exactly
-dating.
+going out.
 {PAGE}
-He was glib,
-a womanizer.
+He was glib…
+a real
+flirt.
 
 --- S07.M032 ---
 # JP | ・・・そういえば
@@ -451,11 +449,8 @@ it, Conan?
 # JP | おじさん ここ
 # JP | ぜったい あやしいと
 # JP | おもわない？
-Uncle, don't
-you think
-this place
-{PAGE}
-is really
+Uncle, isn't
+this spot
 suspicious?
 
 --- S07.M036 ---
@@ -505,15 +500,15 @@ Huh?
 # JP | ほんとだ！
 # JP | ほりぐちさん
 # JP | うごかして みましょう！
-It does!
+So it does!
 Horiguchi,
-let's try!
+let's push!
 
 --- S07.M041 ---
 # JP | ええ！
 # JP | せーの・・・！
-Right! Heave
-ho…!
+Right!
+Heave-ho…!
 
 --- S07.M042 ---
 # JP | こ こんなところに

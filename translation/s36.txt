@@ -7,24 +7,24 @@
 # JP | この おばけの かんばん
 # JP | かわいーじゃん
 HORROR HOUSE
-The ghost is
-very cute.
+That ghost
+sogn's cute!
 
 --- S36.M001 ---
 # JP | ジェットコースター か
 # JP | この かんばん
 # JP | こってるよな・・・
 JET COASTER
-Quite a
-fancy sign…
+This sign's
+so detailed…
 
 --- S36.M002 ---
 # JP | きょだい めいろ か
 # JP | ・・・けっこう ムチャな
 # JP | かんばん だよな これ
 GIANT MAZE
-That's quite
-a claim…
+This sign's
+pretty wild…
 
 --- S36.M003 ---
 # JP | ゲームセンター か

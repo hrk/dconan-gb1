@@ -12,44 +12,42 @@
 # JP | ・・・ん？
 Huh? These
 dolls are
-really well-
+well made.
 {PAGE}
-crafted…
-this one
+This one
 looks just
-{PAGE}
 like the
-owner…
 {PAGE}
-…Wait?
+owner…
+…Hm?
 
 --- S01.M001 ---
 # JP | こっ これは・・・！
 # JP | ほ ほんものの
 # JP | オーナーの くび！？
-Th-this…! Is
-this his
-real head!?
+Th-this is…!
+The owner's
+real head?!
 
 --- S01.M002 ---
 # JP | な なんだ！？
 # JP | いきなり まっくらに
 # JP | なったぞ！？
-W-what!?
-It suddenly
-went dark!?
+Wh-what?!
+Everything
+went dark?!
 
 --- S01.M003 ---
 # JP | どうなってるの！？
 # JP | ていでん かしら！？
 What's going
-on!? A power
-failure!?
+on?! Is it a
+blackout?!
 
 --- S01.M004 ---
 # JP | いやあっ！！
 # JP | こわいよー！！
-Eeek!!
+Noooo!!
 I'm scared!!
 
 --- S01.M005 ---
@@ -57,14 +55,13 @@ I'm scared!!
 # JP | でんきが ついた
 Oh… The
 lights came
-back.
+back on.
 
 --- S01.M006 ---
 # JP | あれ・・・？
 # JP | くびが なくなってる
-Huh…?
-The head's
-gone!
+Huh…? The
+head's gone…
 
 --- S01.M007 ---
 # JP | おとうさんたら・・・
@@ -84,17 +81,17 @@ imagined it?
 # JP | ちが ついてる
 Hold on, he
 wasn't mis-
-taken.
+taken. There
 {PAGE}
-See? There's
-blood where
-the head was
+is blood
+where the
+head was.
 
 --- S01.M009 ---
 # JP | ん・・・？
 # JP | おお たしかに・・・
 # JP | ほんものの ちの ようだ
-Hm…? Yes, it
+Hm…? Yeah,
 looks like
 real blood.
 
@@ -107,19 +104,17 @@ won't open!
 
 --- S01.M011 ---
 # JP | なんだって！？
-What did you
-say!?
+What?!
 
 --- S01.M012 ---
 # JP | マジかよ！？
 # JP | でんわせんも
 # JP | きられちまってるんだぜ
-Are you kid-
-ding!? The
-phone line's
+For real?!
+The phone
+line's been
 {PAGE}
-been cut
-too!
+cut too!
 
 --- S01.M013 ---
 # JP | わたしの もっている
@@ -136,6 +131,8 @@ the emergen-
 cy exits!?
 
 --- S01.M015 ---
+# JP | ひじょうぐちも ぜんぶ
+# JP | カギが かかって いたよ
 The emergen-
 cy exits are
 locked, too.
@@ -156,8 +153,8 @@ N-no way!!
 # JP | とにかく おちついて
 # JP | これから みなさんに
 # JP | いろいろと おききします
-Everyone,
-calm down. I
+Calm down,
+everyone. I
 need to ask
 {PAGE}
 you all some
@@ -171,13 +168,13 @@ questions.
 # JP | なにが さんこうに
 # JP | なるか わかりません
 # JP | からね
-Tell me ev-
-erything you
-know. Any-
+Tell me
+anything
+you know.
 {PAGE}
-thing might
-turn out to
-be useful.
+You never
+know what
+might help.
 
 --- S01.M020 ---
 # JP | おい コナン！
@@ -200,12 +197,11 @@ murder case…
 # JP | コナンくん！ これは
 # JP | おばけの しわざよ！
 What are you
-talking
-about Conan!
+saying
+Conan!
 {PAGE}
-This was a
-ghost's
-doing!
+The ghost
+did this!
 
 --- S01.M023 ---
 # JP | ボクは そんな
@@ -235,9 +231,9 @@ just scared?
 --- S01.M025 ---
 # JP | なっ なにを・・・！
 # JP | そんなこと ありません！
-W-what…!
-I'm not
-scared!
+Wh-what…!
+That's not
+true!
 
 --- S01.M026 ---
 # JP | （おばけの しわざだ
@@ -251,7 +247,7 @@ help us…)
 # JP | はは・・・
 # JP | オレ やっぱり
 # JP | やめとくよ
-Haha… I'll
+Ha ha… I'll
 sit this one
 out.
 
@@ -265,17 +261,15 @@ ghosts too?
 
 --- S01.M029 ---
 # JP | そうじゃ ないけど・・・
-It's not
-that…
+That's not
+it, but…
 
 --- S01.M030 ---
 # JP | コナンくんが いかない
 # JP | なら やめようよ
-If Conan
-won't come,
-let's skip
-{PAGE}
-it.
+If Conan's
+not going,
+let's not.
 
 --- S01.M031 ---
 # JP | ホラーハウス よりも
@@ -283,13 +277,13 @@ it.
 # JP | センターに いきましょう
 Let's go to
 the arcade
-upstairs.
+upstairs!
 
 --- S01.M032 ---
 # JP | おお！ そっちのほうが
 # JP | おもしろそうだな
 # JP | じゃあな コナン！
-Oh! Sounds
+Ooh! Sounds
 more fun!
 Bye, Conan!
 
@@ -306,7 +300,7 @@ Conan!
 What are you
 doing here?!
 {PAGE}
-Ayumi and…?
+The others…?
 {T:01,01}
 They went to
 the arcade!?
@@ -315,9 +309,9 @@ the arcade!?
 # JP | もう・・・ コナンくんは
 # JP | おとうさんの そばから
 # JP | はなれちゃ だめよ！
-Jeez Conan…
-Don't leave
-dad's side!
+Honestly…
+Conan, stay
+with Dad!
 
 --- S01.M035 ---
 # JP | ・・・ここは
@@ -330,9 +324,11 @@ related.
 # JP | ・・・でぐち か
 # JP | やっぱり いりぐちから
 # JP | しらべたいな
-Exit…? I'd
-rather check
-the entrance
+…The exit…
+I'd rather
+check the
+{PAGE}
+entrance.
 
 --- S01.M037 ---
 # JP | ・・・
@@ -345,7 +341,7 @@ is locked…
 --- S01.M038 ---
 # JP | おい コナン！
 # JP | きこえるか！？
-Hey Conan!
+Hey, Conan!
 Can you hear
 me!?
 
@@ -360,12 +356,12 @@ me!?
 # JP | あいつらも もってたのか
 Whoa! That
 startled me…
-a radio?
+The radio?
 {PAGE}
 {T:00,00}
+So they have
 Prof Agasa's
-badge. They
-have it too?
+badges too.
 
 --- S01.M040 ---
 # JP | そういえば はかせが
@@ -382,12 +378,12 @@ said…
 # JP | ちょう こがた
 # JP | トランシーバー ないぞう
 # JP | じゃよ
-This is the
-Detective
+This here's
+a Detective
 Badge!
 {PAGE}
 {T:14,02}
-Comes with a
+It's got a
 tiny radio
 built in!
 
@@ -403,8 +399,8 @@ fun! Later!
 # JP | げんたの やつ
 # JP | いうだけ いって
 # JP | きっちまった・・・
-Genta just
-talked and
+Genta said
+his bit and
 hung up…
 
 --- S01.M044 ---
@@ -559,10 +555,8 @@ all!
 # JP | オーナーの あたまの
 # JP | かたちが へんだったよ
 # JP | なぐられたのかな
-The owner's
-head looked
-strange.
-{PAGE}
+His head was
+misshapen…
 Was he hit?
 
 --- S01.M051 ---
@@ -576,13 +570,13 @@ Was he hit?
 # JP | {PAGE}
 # JP | とにかく けいさつに
 # JP | れんらくして おこう
-…Was he mur-
-dered, then
-beheaded and
+Hmm… Clubbed
+to death,
+beheaded,
 {PAGE}
-left here?…
-So where did
-the head go?
+left here…
+So where's
+the head?
 {PAGE}
 Anyway, bet-
 ter call the

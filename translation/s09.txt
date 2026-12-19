@@ -98,14 +98,15 @@ What!?
 
 --- S09.M012 ---
 # JP | そんな・・・！！
-No way…!!
+Can't be…!!
 
 --- S09.M013 ---
 # JP | ・・・さあ
 # JP | でてくるんだ！！
 # JP | {R:08}
 # JP | ！！
-…Come out,
+…Now then,
+come out.
 {R:08}
 !!
 
@@ -134,12 +135,13 @@ storeroom…
 # JP | {PAGE}
 # JP | 4にんぶんの したい
 # JP | だけ だった・・・<00>
-At the back
-we found… in
-a sea of
+And in the
+back, all we
+found was…
 {PAGE}
-blood… four
-corpses…<00>
+four corpses
+in a sea of
+blood…<00>
 
 --- S09.M016 ---
 
@@ -165,23 +167,24 @@ Why!?
 # JP | みどりさん あなた
 # JP | ほんとは あるけるんじゃ
 # JP | ないんですか？
-Maybe Makoto
-and Midori
-were accom-
+I'd say
+Makoto and
+Midori are
 {PAGE}
-plices.
+accomplices.
+Midori, you
+can actually
 {PAGE}
-Midori, can
-you actually
-walk?
+walk, can't
+you?
 
 --- S09.M022 ---
 # JP | あなたの あしを
 # JP | みて かくにんさせて
 # JP | もらいましょうか！
-Let's see
-your legs to
-make sure!
+Let's take a
+look at that
+leg!
 
 --- S09.M023 ---
 # JP | ・・・だが
@@ -191,15 +194,13 @@ make sure!
 # JP | オレは みどりさんを
 # JP | うたがい きずつかせて
 # JP | なかせて しまった
-…But there
-were large
-scars on her
+…But she had
+a large scar
+on her leg.
 {PAGE}
-legs. I hurt
-her feelings
-and made her
-{PAGE}
-cry.
+I hurt her
+feelings and
+she cried.
 
 --- S09.M024 ---
 # JP | たしかに
@@ -239,13 +240,12 @@ What!?
 # JP | だんとうだいや ほかの
 # JP | ことについても いちばん
 # JP | くわしいからだ
-You, out of
-everyone,
-know best
+Because no
+one here
+knows the
 {PAGE}
-about the
-execution
-platform.
+block better
+than you.
 
 --- S09.M028 ---
 # JP | そこが ぎゃくに
@@ -269,20 +269,20 @@ detective
 suspects
 {PAGE}
 without any
-proof? You
-will look
+proof? Fine,
+but you'll
 {PAGE}
-foolish. Are
-you sure you
-want that?
+be the fool
+later. Sure
+about that?
 
 --- S09.M030 ---
 # JP | はじなど かきませんよ
 # JP | しらべれば わかる
 # JP | こと ですからね・・・
-I won't look
-foolish. We
-will find
+I won't be
+the fool.
+We'll find
 {PAGE}
 out once we
 investigate.
@@ -380,7 +380,7 @@ T-Taeko!?
 --- S09.M042 ---
 # JP | ・・・い いきて
 # JP | いたのか！
-…She was
+…Sh-she was
 alive!?
 
 --- S09.M043 ---
@@ -390,9 +390,9 @@ N-no way…
 --- S09.M044 ---
 # JP | このひとが・・・
 # JP | パパを・・・！？
-She…
+This woman…
 killed
-Daddy…!?
+Daddy…?!
 
 --- S09.M045 ---
 # JP | つまり こういう
@@ -409,7 +409,7 @@ it went…
 # JP | つづけて いたんだ
 Taeko only
 pretended to
-be missing…
+vanish…
 {PAGE}
 …and contin-
 ued with her
@@ -438,9 +438,9 @@ you explain
 # JP | なぜ わたしが わざわざ
 # JP | せつめい しなければ
 # JP | ならないの！？
-Hmph…
-An explana-
-tion?!
+Hmph… An ex-
+planation,
+you say?!
 {PAGE}
 Why should I
 bother to
@@ -462,7 +462,7 @@ And besides…
 {T:0B,00}
 Now, at last
 …………………………
-<Stab>!!
+<Stab!!>
 
 --- S09.M050 ---
 # JP | あっ！？

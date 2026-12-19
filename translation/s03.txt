@@ -12,13 +12,13 @@ Owner's head<00>
 # JP | {R:01}
 # JP | 2つの からだだけの したい<00>
 {R:01}
-Headless x2<00>
+Two bodies<00>
 
 --- S03.M002 ---
 # JP | {R:01}
 # JP | おおくぼの くびのない したい<00>
 {R:01}
-Okubo (body)<00>
+Okubo's body<00>
 
 --- S03.M003 ---
 # JP | {R:02}
@@ -62,12 +62,12 @@ little time.
 # JP |  くびは つながっていた
 # JP |  よくできた つくりもの<0A>
 # JP | {R:00}
-So, when we
-saw just the
-owner's head
+So the head
+we saw that
+time was…
 {PAGE}
-What was it?
- Still on
+…what?
+ Not cut off
  A good fake<0A>
 {R:00}
 
@@ -84,17 +84,15 @@ What was it?
 {R:02}
 {R:0F}
 {R:05}
-Right! The
-head was
+That's it!
+The head was
 still on!
 {PAGE}
-Then they
-moved the
-body else-
+Then he was
+moved else-
+where, then
 {PAGE}
-where and
-cut off the
-head.
+beheaded.
 
 --- S03.M007 ---
 # JP | それから からだだけ
@@ -141,9 +139,12 @@ I knew it!
 It was a
 good fake!
 {PAGE}
-They used
-animal blood
-to fake it,
+Animal blood
+made ready
+beforehand
+{PAGE}
+made it look
+real.
 
 --- S03.M010 ---
 # JP | ほんものの したいは
@@ -153,19 +154,22 @@ to fake it,
 # JP | それから からだだけ
 # JP | そとに ほうりだして
 # JP | のろいのえんしゅつをする
-hid him away
-and killed
-him later.
+The real
+owner was
+hidden away,
 {PAGE}
-After that
-they threw
-the body out
+then killed,
+and only his
+body dumped
+{PAGE}
+outside to
+stage a
+curse.
 
 --- S03.M011 ---
 # JP | だけど・・・
 # JP | なぜ そんなことを？
-to stage the
-curse. But…
+But…
 why do that?
 
 --- S03.M012 ---
@@ -196,9 +200,9 @@ I consider?<00>
 We saw three
 heads, but…
 {PAGE}
-…so far only
-two headless
-bodies.
+By then we'd
+seen only
+two bodies.
 
 --- S03.M015 ---
 # JP | ということは・・・
@@ -222,18 +226,15 @@ Which means…
 # JP | どこかに かくしているの
 # JP | かも しれない
 {R:02}
-Is there an-
-other head-
-less body?
+So there's a
+body some-
+where?
 {PAGE}
 {R:0F}
 {R:05}
-I see!
-The culprit
-may have
-{PAGE}
-hidden it
-somewhere!
+Of course!
+Maybe it's
+hidden away!
 
 --- S03.M017 ---
 # JP | と すると はんにんの
@@ -275,17 +276,15 @@ suspected!
 # JP | ・・・だけど なにか
 # JP | ひっかかる・・・
 # JP | なんだろう？
-Then is the
-culprit the
+So the cul-
+prit is the
 one whose
 {PAGE}
 body was
 missing?
 {PAGE}
-…something
-doesn't feel
-right…
-{PAGE}
+…something's
+bugging me…
 What is it?
 
 --- S03.M020 ---
@@ -327,16 +326,15 @@ is… but why?
 {R:02}
 The culprit
 likely used
-the guillo-
+the block to
 {PAGE}
-tine to com-
-mit the mur-
-ders. They
+commit the
+murders.
+They were
 {PAGE}
-were all
-killed the
-same way.
-
+all killed
+the same
+way.
 
 --- S03.M023 ---
 # JP | ・・・でも なんで
@@ -353,7 +351,7 @@ head gone?
 {PAGE}
 …Why…?
  Is special?
- Hiding it?<0A>
+ Revealing?<0A>
 {R:00}
 
 --- S03.M024 ---
@@ -368,7 +366,7 @@ head gone?
 # JP | おおくぼさんの ことを
 # JP | ・・・
 {R:02}
-Is Okubo
+Was Okubo
 special to
 the culprit?
 {PAGE}
@@ -417,11 +415,9 @@ heads were!
 # JP | あくまで のろいのように
 # JP | みせかけて いるんだ！
 {R:02}
-Is there a
-reason they
-don't want
-{PAGE}
-it found?
+Would it be
+bad if it
+were found?
 {PAGE}
 {R:0F}
 {R:05}
@@ -440,16 +436,16 @@ a curse!
 # JP | はんにんは きっと
 # JP | ぼちに ホラーハウスが
 # JP | つくられて うらんでいる
-They'll hide
-it for now
-and scare us
+It's hidden
+for now, to
+scare later.
 {PAGE}
-later. They
-resent the
+The culprit
+resents the
 Horror House
 {PAGE}
 being built
-in the
+on the
 graveyard.
 
 --- S03.M029 ---
@@ -460,14 +456,13 @@ graveyard.
 # JP | ほおっては いけない！
 # JP | オーナーを うらんで
 # JP | いそうなやつは だれだ？
-That must be
-why they're
-faking a
+That's why
+it's staged
+as a curse!
 {PAGE}
-curse! We
-can't let
-this go! Who
+Can't let
+this go!
 {PAGE}
-may resent
-the owner
-for this?
+Who might
+resent the
+owner?

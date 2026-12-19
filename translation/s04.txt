@@ -5,8 +5,8 @@
 --- S04.M000 ---
 # JP | ああっ！！
 # JP | くっそー！！
-Aaah!!
-Dammit!!
+Argh!!
+Dang it!!
 
 --- S04.M001 ---
 # JP | おい おまえが
@@ -21,28 +21,30 @@ killed!
 # JP | このめんも クリアだ！！
 Yay!!
 Cleared this
-level too!!
+stage too!!
 
 --- S04.M003 ---
 # JP | ボク このゲームは
 # JP | とくい なんですよ
-This game is
-my forte!
+I'm rather
+good at this
+game.
 
 --- S04.M004 ---
 # JP | あーん
 # JP | また とれなかった
 # JP | ・・・
-Awww…
-Lost again…
+Aww…
+Missed it
+again…
 
 --- S04.M005 ---
 # JP | でもね このゲーム
 # JP | いまは タダで やってて
 # JP | いいって ラッキーだね
 But the game
-is free now,
-lucky us!
+is free for
+now! Lucky!
 
 --- S04.M006 ---
 # JP | いつもは みんな
@@ -75,38 +77,42 @@ I see.
 # JP | あとを おっていき
 # JP | わたしは
 The owner
-disappeared
-around the
+vanished
+just as you
 {PAGE}
-time you
-were out of
+went out of
 sight. He
+followed
 {PAGE}
-went after
-you, and I…
+after you,
+and I…
 
 --- S04.M009 ---
 # JP | すこし たってから
 # JP | オーナーを おいかけて
 # JP | いったのですが・・・
-A bit later
-I went after
+after a bit,
+went after
 him, but…
 
 --- S04.M010 ---
 # JP | パパ・・・
 # JP | だいじょうぶ かしら
 # JP | ・・・
-Daddy… Is he
-okay?…
+Daddy…
+Is he all
+right…?
 
 --- S04.M011 ---
 # JP | だいじょうぶだよ みどり
 # JP | とうさんなら そのうち
 # JP | ひょっこり あらわれるよ
-Don't worry,
-Midori. Dad
-will turn up
+He's fine,
+Midori.
+Knowing Dad,
+{PAGE}
+he'll pop up
+soon enough.
 
 --- S04.M012 ---
 # JP | どこへ いっちまったんだ
@@ -115,16 +121,13 @@ will turn up
 # JP | まあ このまま
 # JP | いなくなって くれれば
 # JP | オレは たすかるけどな
-Where the
-hell did the
-owner go…?
+Where'd the
+owner run
+off to…
 {PAGE}
 Well, if he
-stays miss-
-ing, that'd
-{PAGE}
-suit me just
-fine.
+stays gone,
+I'm saved.
 
 --- S04.M013 ---
 # JP | なにしろ ひどい
@@ -134,13 +137,16 @@ fine.
 # JP | おっと！ オレが
 # JP | こんなこと いったなんて
 # JP | もうりさんには いうなよ
-He's setting
-me up with
-real uglies…
+He was push-
+ing an ar-
+ranged match
 {PAGE}
-Oops! Don't
-tell Mouri I
-said that!
+on me with
+an ugly gal…
+{PAGE}
+Whoa! Keep
+that from
+Mr Mouri!
 
 --- S04.M014 ---
 # JP | ・・・ここは
@@ -157,12 +163,12 @@ related.
 # JP | てんけん していたんだよ
 # JP | でも そんなことより
 When the
-owner disap-
-peared, I
+owner van-
+ished, I was
 {PAGE}
-was checking
-an area with
-Okubo… but…
+doing rounds
+with Okubo…
+However…
 
 --- S04.M016 ---
 # JP | ほかを てんけんしていた
@@ -173,41 +179,41 @@ Mizuho were
 checking
 {PAGE}
 another area
-and they're
-nowhere to
-{PAGE}
-be found!
+and they've
+vanished!
 
 --- S04.M017 ---
 # JP | きゃあああっ！！
 # JP | パ パパ！！
-Eeeek!!
+Eeeeek!!
 D-Daddy!!
 
 --- S04.M018 ---
 # JP | な なんだ！？
 # JP | なにか あったのか！？
-W-what!?
-What is it!?
+W-what!? Did
+something
+happen?!
 
 --- S04.M019 ---
 # JP | オ オーナーの
 # JP | くびが ない・・・
-The owner's
-head is
+T-the own-
+er's head is
 missing…
 
 --- S04.M020 ---
 # JP | とうさん・・・
 # JP | だれが こんなことを
 # JP | ・・・
-Father…
-Who would do
+Dad… Who
+could do
 this…?
 
 --- S04.M021 ---
 # JP | の のろいだ・・・
-A c-curse…
+I-it's a
+curse…
 
 --- S04.M022 ---
 # JP | え！？
@@ -234,13 +240,13 @@ graveyard!
 # JP | なにものかが
 # JP | のぶはら オーナーを
 # JP | さつがい したのです
-Mr Tamura,
-calm down.
-This is a
+Tamura, calm
+down. This
+is a crime.
 {PAGE}
-case: some-
-one murdered
-the owner.
+Someone mur-
+dered the
+owner.
 
 --- S04.M025 ---
 # JP | もうりさん！
@@ -259,7 +265,7 @@ Actually…
 # JP | ・・・
 What!? Two
 women have
-disappeared?
+vanished?!
 {PAGE}
 {T:02,00}
 Hmm… I hope
@@ -283,12 +289,10 @@ or maybe…
 # JP | まさか たえこさんや
 # JP | みずほが はんにんだと
 # JP | いうのか！？
-You aren't
-meaning to
-say that one
+You don't
+mean one of
+them is the
 {PAGE}
-of them has
-to be the
 culprit!?
 
 --- S04.M030 ---
@@ -353,7 +357,7 @@ new command!
 --- S04.M034 ---
 # JP | なにが あったんだ！？
 What's going
-on!?
+on?!
 
 --- S04.M035 ---
 # JP | ・・・ここは
@@ -365,7 +369,7 @@ related.
 --- S04.M036 ---
 # JP | と とうさん・・・
 # JP | ・・・！！
-F-Father…
+D-Dad…
 …!!
 
 --- S04.M037 ---
@@ -380,7 +384,7 @@ How awful…
 
 --- S04.M039 ---
 # JP | ・・・オーナー
-…Owner
+…The owner…
 
 --- S04.M040 ---
 # JP | だ・・・
@@ -399,8 +403,8 @@ such a pain!
 # JP | みずほ・・・
 # JP | どこに いったんだ？
 Mizuho…
-Where did
-you go?
+Where'd she
+go?
 
 --- S04.M043 ---
 # JP | しかし ここの
@@ -416,7 +420,7 @@ well made…
 
 --- S04.M045 ---
 # JP | ・・・とうさん・・・
-…Father…
+…Dad…
 
 --- S04.M046 ---
 # JP | ・・・やっぱり
@@ -445,9 +449,9 @@ imported…
 box… the old
 well… the
 {PAGE}
-guillotine…
-I objected
-so strongly…
+block… I was
+so against
+them…
 
 --- S04.M048 ---
 # JP | ん？
@@ -495,9 +499,9 @@ ing women?
 # JP | た たえこ・・・！？
 # JP | この ようふくは
 # JP | たえこの ものだ！！
-Ta-Taeko…!?
-That outfit
-is Taeko's!!
+Ta-Taeko…?!
+That's what
+Taeko wore!!
 
 --- S04.M051 ---
 # JP | なんだって！？
@@ -517,6 +521,6 @@ Mizuho too…!
 # JP | いかん！！
 # JP | いそいで みずほさんを
 # JP | さがそう！！
-Damn!! We
-have to find
-Mizuho!!
+Damn!! Let's
+find Mizuho,
+now!!

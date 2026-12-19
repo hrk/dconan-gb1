@@ -142,8 +142,8 @@ a joke…<00>
 # JP | それは・・・
 # JP | {R:08}
 # JP | だ！
-I know who
-did it…
+Got it! The
+culprit is…
 {R:08}
 !
 
@@ -289,7 +289,7 @@ Proof…)
 # JP | {R:08}
 # JP | {R:01}
 # JP | あんた だろ！
-It's 
+It was you…
 {R:08}
 {R:01}
 You did it!

@@ -6,9 +6,9 @@
 # JP | ・・・わたし きのう
 # JP | たのしみで
 # JP | ねむれなかったの
-I couldn't
-sleep, I was
-so excited!
+…Too excited
+to sleep
+last night!
 
 --- S35.M001 ---
 # JP | オレも オレも！
@@ -44,7 +44,7 @@ guardian…)
 # JP | みえて きましたよ
 Oh… I can
 see the en-
-trance now.
+trance!
 
 --- S35.M006 ---
 # JP | はやく はやく！
@@ -149,21 +149,21 @@ Read more?
 # JP | ゴミばこに ビニールが
 # JP | かぶせて ある・・・
 # JP | まだ きれい だよな
-Plastic bag
-in the bin.
+This bin's
+got a liner.
 Still clean.
 
 --- S35.M015 ---
 # JP | けんばいき だ・・・
 # JP | はつばい ちゅうし か
 # JP | オープンまえ だもんな
-A vendine
-machine… out
-of order?
+Ticket ma-
+chines… Out
+of service.
 {PAGE}
-The park is
-not open yet
-after all…
+Makes sense,
+the park's
+not open.
 
 --- S35.M016 ---
 # JP | たからばこ・・・？

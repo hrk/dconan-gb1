@@ -6,13 +6,13 @@
 # JP | ねえ その にもつ
 # JP | どうして むこうに
 # JP | もって いくの？
-Why are you
-moving the
-package?
+Say, why are
+you taking
+it that way?
 
 --- S32.M001 ---
 # JP | ぎくうっ！！
-Gack!!
+Urk!!
 
 --- S32.M002 ---
 # JP | お・・・ おまえらが
@@ -25,17 +25,18 @@ business…
 --- S32.M003 ---
 # JP | ・・・すっごく
 # JP | きに なるなあ・・・
-Now I'm very
-curious…
+…Now I'm
+really curi-
+ous…
 
 --- S32.M004 ---
 # JP | ねえ ねえ・・・
 # JP |  おしえてよ
 # JP |  まあ いいや<0A>
 # JP | {R:00}
-Come on…
+Hey, hey…
  Tell me
- Forget it<0A>
+ Never mind<0A>
 {R:00}
 
 --- S32.M005 ---
@@ -46,13 +47,12 @@ Come on…
 # JP | いいか？
 # JP | ほかの コドモには
 # JP | ないしょ だぞ・・・
-Fine…
-You're Conan
-right?
+Fine… You're
+Conan, yeah?
 {PAGE}
-Don't tell
-the other
-kids, ok…?
+Listen. Keep
+this from
+the others…
 
 --- S32.M006 ---
 # JP | ・・・ゴクリ・・・
@@ -66,15 +66,15 @@ kids, ok…?
 # JP | おくりかえす しなもの
 # JP | だから いりぐちの
 # JP | ところに おいといたんだ
-Actually,
-this is a
-return item…
+Truth is,
+it's a re-
+turned item…
 {PAGE}
 It's being
 sent back,
-so I left it
+so I'd left
 {PAGE}
-by the
+it at the
 entrance.
 
 --- S32.M008 ---
@@ -87,33 +87,34 @@ entrance.
 # JP | だから ないしょ だぞ
 But you all
 worked so
-hard…
+hard on it…
 {PAGE}
 How could I
 tell you
-that?
+that? So…
 {PAGE}
-So keep it a
+…keep it a
 secret.
 
 --- S32.M009 ---
 # JP | いいか わかったな？
-Got it? OK?
+Got it?
 
 --- S32.M010 ---
 # JP | あー いいこと した
 # JP | あとって
 # JP | キモチ イイね！
-Ahh, done a
-good deed!
-Feels great!
+Ahh, good
+deeds feel
+so nice!
 
 --- S32.M011 ---
 # JP | よろこんで もらえた
 # JP | みたいで
 # JP | よかった ですね
-I'm glad he
-liked it!
+He seemed
+pleased. How
+nice.
 
 --- S32.M012 ---
 # JP | な！？
@@ -156,11 +157,9 @@ say that…)
 # JP | （こうでも いわなきゃ
 # JP |  ここから だして
 # JP |  もらえない もんな）
-(Had to say
-that or she
-wouldn't let
-{PAGE}
-me out.)
+(Only way
+she'll ever
+let me out.)
 
 --- S32.M018 ---
 # JP | シナリオの オールクリア

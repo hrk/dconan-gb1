@@ -10,19 +10,17 @@
 # JP | じぶんと にた
 # JP | たいけいの みずほさんを
 # JP | みがわりに して
-The culprit
-staged these
-murders like
+In short,
+the killings
+were staged
 {PAGE}
-results of a
-curse while
-using Mizuho
+as a curse.
+Mizuho, who
+had a build
 {PAGE}
-who has a
-similar body
-as a scape-
-{PAGE}
-goat.
+like hers,
+served as
+her double.
 
 --- S10.M001 ---
 # JP | はじめに オーナーの
@@ -32,12 +30,14 @@ goat.
 # JP | こんどは じぶんが
 # JP | しんだふりを するための
 # JP | トリックに つかった
-The stand
-used to hide
-the owner's
+The box used
+to hide the
+owner's body
 {PAGE}
-body was re-
-used for her
+was used for
+the trick to
+her own
+{PAGE}
 faked death.
 
 --- S10.M002 ---
@@ -49,8 +49,9 @@ was…
 # JP | もう いいわよ
 # JP | めいたんてい さん
 # JP | ・・・
-Enough, Mr
-Detective…
+Enough now,
+great detec-
+tive…
 
 --- S10.M004 ---
 # JP | あの オーナーはね
@@ -64,9 +65,9 @@ The owner
 wanted him
 away from me
 {PAGE}
-arranging
-blind dates
-for him…
+Forcing that
+arranged
+match…
 
 --- S10.M005 ---
 # JP | {T:0B,00}
@@ -86,7 +87,7 @@ but… she'd
 {T:0B,03}
 always bad-
 mouth him in
-front of me.
+front of me…
 
 --- S10.M006 ---
 # JP | フフ・・・ へんよね
@@ -158,13 +159,13 @@ Taeko,
 please hear
 me out.
 {PAGE}
-Okubo didn't
-dislike you
-at all.
+Okubo never
+disliked
+you.
 
 --- S10.M013 ---
 # JP | うそ・・・！
-Lies…!
+Liar…!
 
 --- S10.M014 ---
 # JP | ほんとうです
@@ -209,14 +210,14 @@ Uuuu…………………<00>
 # JP | ほんとう です
 # JP | かれは しんでない
 # JP | このへやに かくれている
-Right. He's
-alive and
-hiding here.
+It's true.
+He's alive,
+hiding here!
 
 --- S10.M018 ---
 # JP | ほんとう です
 # JP | かのじょは しんでない
 # JP | このへやに かくれている
-Right. She's
-alive and
-hiding here.
+It's true.
+She's alive,
+hiding here!

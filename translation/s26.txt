@@ -54,9 +54,8 @@ comes first<00>
 # JP | やっと わかったぞ！
 # JP | はんにんは・・・
 # JP | {R:00}
-At last!
-The culprit
-is…
+At last! The
+culprit is…
 {R:00}
 
 --- S26.M007 ---

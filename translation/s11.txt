@@ -242,21 +242,21 @@ it's over!?<03>
 {R:02}
 Got it?
  Got it
- No idea<0A>
+ Not really<0A>
 {R:00}
 
 --- S11.M017 ---
 # JP | ふう・・・ しかたねーな
 # JP | おしえて やるよ
-Phew…
-Fine, I'll
-teach you.
+Sigh… Fine,
+I'll show
+you how.
 
 --- S11.M018 ---
 # JP | {R:02}
 # JP | よーし つぎは・・・
 {R:02}
-OK, next…
+Okay, next…
 
 --- S11.M019 ---
 # JP | {R:0F}
@@ -266,8 +266,8 @@ OK, next…
 # JP | {R:00}
 {R:0F}
 {R:14}
-Over here!
-…Try it.<03>
+This way!
+…Try it!<03>
 {R:00}
 
 --- S11.M020 ---
@@ -279,8 +279,8 @@ Over here!
 # JP | {R:00}
 {R:0F}
 {R:14}
-Over here!
-Act like a
+This way! Do
+it like a
 mirror, OK?<03>
 {R:00}
 
@@ -288,7 +288,8 @@ mirror, OK?<03>
 # JP | {R:02}
 # JP | よーし さいごは・・・
 {R:02}
-OK, last…
+Okay, last
+one…
 
 --- S11.M022 ---
 # JP | {R:02}
@@ -296,9 +297,9 @@ OK, last…
 # JP | こういう ふうに
 # JP | まねするんだぜ
 {R:02}
-OK!
-Copy me
-like this!
+OK! That's
+how you copy
+me, see?
 
 --- S11.M023 ---
 # JP | {R:0F}
@@ -311,7 +312,7 @@ like this!
 {R:14}
 When I turn
 right, so do
-you. Try it.<03>
+you… Try it!<03>
 {R:00}
 
 --- S11.M024 ---
@@ -330,7 +331,7 @@ you. Try it.<03>
 Give me!
 {R:0C}
 {T:00,01}
-Sis Ran!? 
+Sis Ran!?
 Wh-where did
 you co…!?
 {PAGE}
@@ -613,4 +614,4 @@ game over.
 {R:02}
 OK! Press A
 to start!
-Here I go!
+Here we go!

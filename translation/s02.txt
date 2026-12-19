@@ -6,33 +6,33 @@
 # JP | さて はんにんは・・・
 # JP | ・・・って なにも
 # JP | わかってないじゃないか<00>
-The culprit
-is… wait, no
-clue yet!<00>
+Now, the
+culprit is…
+…No idea!<00>
 
 --- S02.M001 ---
 # JP | いのちを ねらわれている
 # JP | わりには ずいぶん
 # JP | きらくな オーナーだよな<00>
-Targeted but
-he's awfully
-carefree.<00>
+Pretty laid-
+back for a
+marked man…<00>
 
 --- S02.M002 ---
 # JP | ぼちを ホラーハウスに
 # JP | したことで うらんでいる
 # JP | ひとが いるのかな？<00>
-Anyone angry
-about the
-graveyard?<00>
+A grudge
+over using
+the graves?<00>
 
 --- S02.M003 ---
 # JP | きびしい オーナーだな
 # JP | うらまれるのも
 # JP | わかる きがする<00>
-What a hard
-owner. Makes
-sense, then.<00>
+Harsh owner…
+No wonder
+he's hated…<00>
 
 --- S02.M004 ---
 # JP | わかったぞ！
@@ -62,9 +62,8 @@ to think.<00>
 # JP | そうか！
 # JP | はんにんは・・・
 # JP | {R:00}
-I see!
-The culprit
-is…
+I see! The
+culprit is…
 {R:00}
 
 --- S02.M008 ---
@@ -79,16 +78,15 @@ a bit more.<00>
 # JP | だんとうだい・・・？
 # JP | そうか！ はんにんは
 # JP | {R:00}
-Guillotine?
-I see! The
-culprit is
+Block…? Aha!
+The culprit…
 {R:00}
 
 --- S02.M010 ---
 # JP | いや まだだ
 # JP | あせらないで
 # JP | もうすこし かんがえよう<00>
-Not yet.
+No, not yet.
 Don't rush,
 think more.<00>
 
@@ -96,9 +94,9 @@ think more.<00>
 # JP | まだ はんにんを
 # JP | とくてい するには
 # JP | なにかが たりない・・・<00>
-I still lack
-the proof to
-pin it down<00>
+Not enough
+yet to name
+the culprit…<00>
 
 --- S02.M012 ---
 # JP | オレの すいりが

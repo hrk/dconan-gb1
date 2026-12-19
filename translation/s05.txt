@@ -5,8 +5,8 @@
 --- S05.M000 ---
 # JP | オーナーは
 # JP | しんでるじゃ ねーか！！<00>
-The owner is
-dead!!<00>
+The owner's
+dead, duh!!<00>
 
 --- S05.M001 ---
 # JP | よーし いつもどおり
@@ -14,8 +14,8 @@ dead!!<00>
 # JP | {R:0F}
 # JP | {R:02}
 # JP | ・・・え！？
-Nap time for
-Uncle…
+Time to put
+Uncle out…
 {R:0F}
 {R:02}
 …Huh!?
@@ -30,8 +30,8 @@ Uncle…
 # JP | オーナーと いっしょに
 # JP | いた・・・
 Ha ha ha!
-What an easy
-case this is
+Such an easy
+case!
 {PAGE}
 {T:02,00}
 The culprit
@@ -41,7 +41,7 @@ the owner…
 --- S05.M003 ---
 # JP | たむらさん！
 # JP | あなただ！！
-Mr. Tamura!
+Tamura!
 It's you!!
 
 --- S05.M004 ---
@@ -58,9 +58,9 @@ Me!?
 # JP | さーて・・・
 # JP | けいびいんが この
 # JP | みっしつに きがつくまで
-Playing dumb
-is useless.
-Only you fit
+Don't play
+dumb! it can
+only be you.
 {PAGE}
 Now then…
 Until guards
@@ -69,23 +69,24 @@ find us here
 --- S05.M006 ---
 # JP | こいつを ふんじばって
 # JP | おきましょう！
-Let's bind
-him up now!
+let's tie
+this guy up!
 
 --- S05.M007 ---
 # JP | ちがう！
 # JP | わ わたしじゃない！！
 # JP | ちがうんだ！！
-No! I-it's
-not me!!
-I didn't!!
+No! I-it
+wasn't me!!
+It's wrong!!
 
 --- S05.M008 ---
 # JP | な なんか・・・
 # JP | ちがうような きが
 # JP | してきたぞ・・・<00>
-S-something…
-feels wrong…<00>
+S-somehow…
+this feels
+wrong…<00>
 
 --- S05.M009 ---
 # JP | よーし いつもどおり
@@ -127,15 +128,14 @@ It's you!
 
 --- S05.M013 ---
 # JP | なんだって！？
-What did you
-say!?
+What?!
 
 --- S05.M014 ---
 # JP | どうして！？
 # JP | なんで そうなるのよ！？
-Why!?
-How do you
-get that!?
+Why?!
+How can you
+say that?!
 
 --- S05.M015 ---
 # JP | ・・・あなたたち じつは
@@ -144,36 +144,36 @@ get that!?
 # JP | {PAGE}
 # JP | あまりにも かおが
 # JP | にていない！
-You aren't
-truly father
-and child?
+…You're not
+really his
+kids, right?
 {PAGE}
-Your faces
-look nothing
-alike!
+You look
+nothing like
+him!
 
 --- S05.M016 ---
 # JP | しつれいね！ わたしも
 # JP | にいさまも にてなくても
 # JP | ほんとうの おやこよ！
 How rude!
-My brother
-and I look
+Brother and
+I are his
 {PAGE}
-different,
-but we're
-real family!
+real kids,
+resemblance
+or not!
 
 --- S05.M017 ---
 # JP | ・・・って ことは
 # JP | オレの すいりミス！？<00>
-…Meaning
+…Which means
 my deduction
-was wrong!?<00>
+was wrong?!<00>
 
 --- S05.M018 ---
 # JP | はあ！？
-Huh!?
+Huh?!
 
 --- S05.M019 ---
 # JP | なんで！？
@@ -183,9 +183,12 @@ Why!?
 # JP | わたしの カンですが
 # JP | たぶん まちがいない
 # JP | さあ かんねんしなさい！
-It's a hunch
-but I'm sure
-Now confess!
+My gut says
+I'm probably
+right. Now,
+{PAGE}
+give up and
+confess!
 
 --- S05.M021 ---
 # JP | オレと おおくぼは
@@ -193,46 +196,46 @@ Now confess!
 # JP | てんけん してたぜ！？
 Okubo and I
 were on our
-rounds, see?
+rounds!
 
 --- S05.M022 ---
 # JP | そうだよ！！
 # JP | オーナーの こどもたちも
 # JP | そのことは しってるぞ！
-Right!!
-The owner's
-kids know!
+Right!! The
+owner's kids
+know that!
 
 --- S05.M023 ---
 # JP | さあ かんねんして
 # JP | ・・・あ あれ！？
 # JP | いない・・・
-Now, confess
-…Huh!?
-Gone…
+Give up now…
+…H-huh?! She
+isn't here…
 
 --- S05.M024 ---
 # JP | たえこも みずほも
 # JP | さっきから みかけないぞ
-No sign of
-Taeko or
-Mizuho.
+Haven't seen
+Taeko or Mi-
+zuho lately.
 
 --- S05.M025 ---
 # JP | どこに いったんだ？
-Where did
-they go?
+Where'd they
+go?
 
 --- S05.M026 ---
 # JP | おとうさん たいへんよ！
-Dad! This is
+Dad! It's
 terrible!
 
 --- S05.M027 ---
 # JP | な・・・
 # JP | なんだって！？<00>
-W-what…
-Say what!?<00>
+Wh…
+What?!<00>
 
 --- S05.M028 ---
 # JP | オーナーが
@@ -242,23 +245,23 @@ Say what!?<00>
 # JP | くびだけの すがたで
 # JP | あらわれた ときですが
 First the
-owner disap-
-peared and
+owner van-
+ished before
 {PAGE}
+our eyes and
 reappeared
-as just a
-head.
-
+as a head…
 
 --- S05.M029 ---
 # JP | そのあと からだだけ
 # JP | そとに ほうりだして
 # JP | のろいのえんしゅつをした
-His body was
-later thrown
-out to stage
+Then only
+his body was
+dumped to
 {PAGE}
-a curse.
+stage the
+curse.
 
 --- S05.M030 ---
 # JP | このとき くびは
@@ -283,13 +286,16 @@ conceal it.
 # JP | ほんものの したいは
 # JP | かくし あとで くびを
 # JP | きったのでしょう
-The head was
-a well-made
-fake.
+That head
+was a good
+fake!
 {PAGE}
 They hid the
-body, then
-beheaded it.
+owner, then
+later be-
+{PAGE}
+headed him,
+I'd say.
 
 --- S05.M032 ---
 # JP | たえこさんの
@@ -299,7 +305,7 @@ beheaded it.
 # JP | くびを はっけんした
 # JP | ときですが
 When we dis-
-covered
+covered only
 Taeko's body
 {PAGE}
 and later
@@ -318,17 +324,13 @@ three heads…
 # JP | きょうちょう して
 # JP | みせたかったんです
 The culprit
-had hidden
-the headless
+hid a body
+somewhere to
 {PAGE}
-body some-
-where, then
-{PAGE}
-wanted to
 emphasize
 that the
-{PAGE}
 Horror House
+{PAGE}
 was cursed.
 
 --- S05.M034 ---
@@ -338,7 +340,7 @@ was cursed.
 # JP | {PAGE}
 # JP | ころされた ように
 # JP | みせかけたんです
-To avoid
+To escape
 suspicion,
 the culprit
 {PAGE}
@@ -354,7 +356,7 @@ saw at that
 time was…
 {PAGE}
 …Mizuho's,
-not Taeko's.
+not Taeko's!
 
 --- S05.M036 ---
 # JP | おおくぼさんの
@@ -366,17 +368,17 @@ not Taeko's.
 # JP | わたしは このことから
 # JP | はんこうの どうきが
 # JP | みえて きたんです
-The matter
-of Okubo's
+As for
+Okubo's
 body…
 {PAGE}
-Oddly, there
-was no head.
-I began to
+for some
+reason, the
+head's gone.
 {PAGE}
-see the mo-
-tive behind
-the murders.
+That's what
+showed me
+the motive.
 
 --- S05.M037 ---
 # JP | そんな！！
@@ -384,7 +386,7 @@ the murders.
 # JP | は
 # JP | しんでるんだぜ！？
 No way!!
-So <08>
+But <08>
 {R:01}
 is dead!?
 
@@ -392,9 +394,13 @@ is dead!?
 # JP | いえ いきています
 # JP | なんらかの トリックで
 # JP | しんだように みせただけ
-Still alive:
-a trick
-faked death.
+No, they're
+alive! They
+used some
+{PAGE}
+trick to
+make it seem
+that way.
 
 --- S05.M039 ---
 # JP | カラクリは こうです
@@ -436,12 +442,12 @@ come on out!
 # JP | ムダ だった
 But <08>
 {R:01}
-didn't come
+never come
 out.
 {PAGE}
-We all
-searched,
-in vain.
+We searched
+together, in
+vain.
 
 --- S05.M044 ---
 # JP | そのうち けいびいんが
@@ -450,21 +456,28 @@ in vain.
 # JP | {PAGE}
 # JP | オレたちは けいさつに
 # JP | いろいろ きかれたが
-A guard soon
-noticed us,
-alerted the
+Eventually a
+guard no-
+ticed the
 {PAGE}
-police. They
-asked us a
-lot, but…
+locked park
+and called
+the police.
+{PAGE}
+We were
+questioned
+but…
 
 --- S05.M045 ---
 # JP | ひ・・・ ひとが
 # JP | ホラーハウスの なかで
 # JP | しんでるわ！ 3にんも！
-P-people…
-Three bodies
-in the house
+P-people
+are dead in
+the Horror
+{PAGE}
+House! Three
+of them!
 
 --- S05.M046 ---
 # JP | そんな！！

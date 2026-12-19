@@ -492,9 +492,9 @@ dangerous.
 # JP | うん・・・
 # JP | ところで おじさんは
 # JP | なに してるの？
-Okay… And
-what're you
-doing, sir?
+Hm… And what
+are you do-
+ing, mister?
 
 --- S14.M047 ---
 # JP | いや なに・・・

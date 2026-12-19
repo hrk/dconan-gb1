@@ -10,13 +10,13 @@
 # JP | とにかく こちらでも
 # JP | ゆくえ ふめいに なった
 # JP | ひとを さがして みよう
-Hmm… the
-body we saw
-vanished…
+Hmm… So the
+body you saw
+is gone, eh…
 {PAGE}
-Anyway, we
-search for
-the missing.
+We'll search
+for them
+on our end.
 
 --- S31.M001 ---
 # JP | ・・・けいぶ たちは
@@ -26,17 +26,16 @@ the missing.
 # JP | けっきょく なにも
 # JP | わからず この じけんは
 # JP | めいきゅういりと なった<00>
-The police
-worked hard
-on the case.
+…Megure's
+men gave it
+their all,
 {PAGE}
-In the end,
-no answers
-were found
+but in the
+end, nothing
+turned up,
 {PAGE}
 and the case
-remained
-unsolved.<00>
+went cold…<00>
 
 --- S31.M002 ---
 # JP | ・・・たむらは
@@ -46,21 +45,21 @@ unsolved.<00>
 # JP | まあ そのうち
 # JP | ゆっくり じじょうを
 # JP | きいて やるさ
-…Tamura was
-hospitalized
-after that…
+…Tamura's
+in hospital.
+No wonder…
 {PAGE}
-Eventually
-we'll hear
-his version.
+We'll get
+his story
+in time.
 
 --- S31.M003 ---
 # JP | ・・・しかし たむらは
 # JP | かいふくの みこみが
 # JP | なく・・・
-…But Tamura
-had no hope
-of recovery…
+…Sadly,
+Tamura never
+recovered…
 
 --- S31.M004 ---
 # JP | もうりくん こまるよ
@@ -99,18 +98,18 @@ cued us but…
 # JP | ひどい ことを
 # JP | したもんだ
 # JP | かわいそうに・・・
-I was wrong
-about you…
+I misjudged
+you lot.
 {R:0C}
-What a cruel
-thing to do…
-Poor things…
+That was
+cruel. Poor
+girl…
 
 --- S31.M007 ---
 # JP | あら・・・ めずらしく
 # JP | すなお なのね
 # JP | ねつでも あるのかしら？
-Oh… you're
+My… you're
 unusually
 obedient.
 {PAGE}
@@ -119,15 +118,16 @@ a fever?
 
 --- S31.M008 ---
 # JP | （オイ オイ・・・）
-(Hey, hey…)
+(Oh, come
+on…)
 
 --- S31.M009 ---
 # JP | もう・・・
 # JP | どうして そういうこと
 # JP | いうの？
 Honestly…
-Why say such
-a thing?
+Why do you
+say that?
 
 --- S31.M010 ---
 # JP | なに なに？
@@ -143,16 +143,16 @@ hunting?
 # JP | じつは ユーレイがね
 (Hmm… how do
 I put this…)
-Actually…
 {PAGE}
-…there's a
+Actually
+there's a
 spirit…
 
 --- S31.M012 ---
 # JP | えーっ！？
 # JP | ユーレイ なの！？
 # JP | じゃあ いかない！！
-Eeeh!?
+Whaaat?!
 A spirit!?
 I won't go!!
 
@@ -162,7 +162,7 @@ I won't go!!
 # JP | ちがうの！？
 Huh!? Ghosts
 and spirits
-differ!?
+do differ!?
 
 --- S31.M014 ---
 # JP | テレビで いってたよ！！
@@ -178,24 +178,25 @@ possess you!
 --- S31.M015 ---
 # JP | （そんな もんかなあ
 # JP |  ・・・まあ いいや）
-(Is that so?
-…Whatever)
+(Is that how
+it works…?
+Whatever)
 
 --- S31.M016 ---
 # JP | オレの ポケットに
 # JP | らんねーちゃんに
 # JP | もらった おかしが・・・
-Sis Ran gave
-me some can-
-dy that I-…
+I've got
+snacks from
+Sis Ran…
 
 --- S31.M017 ---
 # JP | サンキュー！！
 # JP | おまえって
 # JP | イイヤツ だな！！
 Thanks!!
-You're such
-a good guy!!
+You're a
+great guy!!
 
 --- S31.M018 ---
 # JP | オ オレ やる なんて
@@ -203,18 +204,15 @@ a good guy!!
 # JP | あーあ くっちまった
 I never said
 you could…
-…He ate it…
+…He ate 'em…
 
 --- S31.M019 ---
 # JP | いま すっごく
 # JP | きけんな じけんが
 # JP | おこってるんだ・・・
-There's a
-very danger-
-ous case go-
-{PAGE}
-ing on right
-now…
+Right now, a
+dangerous
+case is on…
 
 --- S31.M020 ---
 # JP | そうですか・・・
@@ -232,16 +230,16 @@ What're you
 talking
 about!!
 {PAGE}
-Leave such
-things to
-the adults!!
+Leave that
+to the
+grown-ups!!
 
 --- S31.M022 ---
 # JP | ところで ボクになにか？
 # JP |  いっしょに いこう
 # JP |  なんでも ない<0A>
 # JP | {R:00}
-Need me?
+You need me?
  Let's go
  Never mind<0A>
 {R:00}
@@ -250,27 +248,25 @@ Need me?
 # JP | まさか きみまで
 # JP | おばけたいじ なんて
 # JP | いうんじゃ・・・
-Don't tell
-me you're
+Not you too,
 going ghost
-{PAGE}
-hunting too…
+hunting…?
 
 --- S31.M024 ---
 # JP | まあ いいや
 # JP | ボクも いっしょに
 # JP | いって あげますよ
-Oh well…
-I'll come
-along too.
+Fine… I'll
+come along
+with you.
 
 --- S31.M025 ---
 # JP | なんだ・・・
 # JP | いっておくけど ここは
 # JP | しばらく あきませんよ
-What? Here's
-a warning:
-closed a bit
+Oh… I'll be
+on this one
+a while!
 
 --- S31.M026 ---
 # JP | ところで どうしたの？
@@ -294,11 +290,12 @@ cided to go
 {PAGE}
 ghost-hunt-
 ing! Let's
-hurry!
+go, quick!
 
 --- S31.M028 ---
 # JP | なんだ つまんないの
-Aw, boring.
+Aww, you're
+no fun.
 
 --- S31.M029 ---
 # JP | なんか ようか？
@@ -320,15 +317,15 @@ Oh!? Finally
 up for ghost
 hunting!!
 {PAGE}
-All right,
+Alright,
 let's go!!
 
 --- S31.M031 ---
 # JP | ・・・ったく なら
 # JP | じゃま するなよな
-…TJeez, then
-don't get in
-the way.
+…Geez. Then
+don't bug
+me!
 
 --- S31.M032 ---
 # JP | ん？
@@ -341,25 +338,24 @@ box…?
 # JP | ずいぶん おおきな
 # JP | にもつ だね
 # JP | なにが はいってるのかな
-What a big
-package…
-What's in?
+Wow, a big
+package! I
+wonder what…
 
 --- S31.M034 ---
 # JP | ここに かいて
 # JP | ありますよ
 # JP | えーっと・・・
-It's written
-here. Um…
+There's a
+label here.
+Let's see…
 
 --- S31.M035 ---
 # JP | でぐちに あたらしく
 # JP | おく にんぎょう
 # JP | みたいですね
 Looks like a
-new doll to
-be placed by
-{PAGE}
+new doll for
 the exit.
 
 --- S31.M036 ---
@@ -367,22 +363,20 @@ the exit.
 # JP | まちがえたんだね
 This is the
 entrance!
-They got it
-{PAGE}
-wrong, huh?
+Wrong spot!
 
 --- S31.M037 ---
 # JP | なあ オレたちで
 # JP | はこんで やろうぜ
-Hey, let's
-move it over
+Hey! Let's
+haul it over
 ourselves!
 
 --- S31.M038 ---
 # JP | え！？ でも これ
 # JP | そうとう
 # JP | おもたい ですよ！！
-Huh!? But
+What?! But
 it's really
 heavy!!
 
@@ -409,9 +403,9 @@ corner!
 --- S31.M040 ---
 # JP | あーん・・・
 # JP | もう うごかせないよ
-Aww… I can't
-move it
-anymore.
+Aww…
+It won't
+budge now…
 
 --- S31.M041 ---
 # JP | カドに おしこむなって
@@ -419,21 +413,21 @@ anymore.
 # JP | だれだよ まったく・・・
 I said no
 corners! Who
-did that…?
+did it…?
 
 --- S31.M042 ---
 # JP | ボ ボクじゃ
 # JP | ありません からね！
-I-I didn't
-do it, ok?!
+I-it wasn't
+me, okay!
 
 --- S31.M043 ---
 # JP | チッ まいったな・・・
 # JP | いいよ もう
 # JP | ここから でようぜ
-Tch… fine,
-let's just
-get out.
+Tch, man…
+Forget it.
+Let's split.
 
 --- S31.M044 ---
 # JP | やっと みつけたわ
@@ -442,13 +436,13 @@ get out.
 # JP | {PAGE}
 # JP | さあ うえに
 # JP | もどりましょう
-Found you!
-…Where have
-you been?
+Found you at
+last! Where
+were you?!
 {PAGE}
-Now let's go
-back up-
-stairs.
+Come on,
+let's head
+back up.
 
 --- S31.M045 ---
 # JP | よーし やったぜ！！
@@ -459,8 +453,8 @@ We did it!!
 # JP | さすがに つかれたけど
 # JP | いいこと したよな！！
 Tiring, but
-a good deed
-for sure!!
+we did a
+good deed!!
 
 --- S31.M047 ---
 # JP | ん？ おまえら

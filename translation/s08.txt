@@ -10,13 +10,12 @@ What!?
 # JP | なぞの おおい
 # JP | じけんだが あなたいがい
 # JP | かんがえられないんだ
-It's a case
+This case is
 full of mys-
-teries, but…
+teries, but
 {PAGE}
-I think it
-can't be any
-one but you.
+it can only
+be you.
 
 --- S08.M002 ---
 # JP | さあ せつめいして
@@ -24,19 +23,19 @@ one but you.
 # JP | {R:08}
 # JP | ！
 Now let's
-hear your
+hear it,
 {R:08}
-explanation!
+!
 
 --- S08.M003 ---
 # JP | う・・・ うあ・・・
 # JP | うわあああああっ！！
-U-ugh…
-Waaaaah!!
+Uh… uhh…
+AAAAAAAH!!
 
 --- S08.M004 ---
 # JP | な なんだ！？
-W-what!?
+Wh-what!?
 
 --- S08.M005 ---
 # JP | ・・・そのご みんなで
@@ -48,7 +47,7 @@ W-what!?
 # JP | けいさつを よんでくれた
 …We all held
 down Tamura
-as he fought
+as he raged.
 {PAGE}
 Eventually,
 the guards
@@ -62,12 +61,12 @@ the police.
 # JP | オレたちは けいさつに
 # JP | いろいろと きかれ
 # JP | たむらは たいほされたが
-The police
-questioned
-us a lot and
+We were
+questioned,
+and Tamura
 {PAGE}
-arrested
-Tamura, but…
+was taken
+in, but…
 
 --- S08.M007 ---
 # JP | けっきょく なにも
@@ -92,13 +91,11 @@ tive Mouri…
 # JP | めいたんてい だなんて
 # JP | ウソだったのね・・・
 # JP | ひどいわ！！
-So much for
-the great
-detective…
+So "great
+detective"
+was a lie…
 {PAGE}
-You were a
-fraud! How
-awful!!
+How cruel!!
 
 --- S08.M010 ---
 # JP | まったく・・・
@@ -107,13 +104,13 @@ awful!!
 # JP | {PAGE}
 # JP | きょう はじめて
 # JP | ここに きたんだ
-Honestly…
-These kids
-like you two
+Geez… These
+kids came
+here for the
 {PAGE}
-They first
-came here
-today!
+first time
+today, just
+like you!
 
 --- S08.M011 ---
 # JP | しかも ころされたのは
@@ -122,12 +119,13 @@ today!
 # JP | {PAGE}
 # JP | どうやって ころすって
 # JP | いうんだよ
-And who died
-is their own
-father!
+And it's
+their father
+who died!
 {PAGE}
 How could
-they do it?
+they have
+done it?
 
 --- S08.M012 ---
 # JP | （や やばい！
@@ -138,9 +136,9 @@ they do it?
 # JP | ・・・と いうのは
 # JP | じょうだんで じつは
 # JP | まだ わかりません
-(Uh-oh!
- I was way
- off!)
+(Uh-oh! I
+was totally
+wrong!)
 {PAGE}
 {T:00,03}
 …Kidding!
@@ -152,15 +150,15 @@ yet, really.
 # JP | なら もう つまらん
 # JP | じょうだんは よすんだな
 …I see.
-Then no more
-dumb jokes.
+Then cut the
+lame jokes.
 
 --- S08.M014 ---
 # JP | （ホッ・・・
 # JP |  うまく ごまかせたな）
 (Phew…
- Fooled them
- nicely)
+Got out of
+that one.)
 
 --- S08.M015 ---
 # JP | ばかばかしい・・・
@@ -176,24 +174,28 @@ along.
 # JP | はっきり いいます
 # JP | あんな ちからわざ
 # JP | あなたいがい むりですよ
-Please wait,
+Hold on,
 Horiguchi.
+I'll be
 {PAGE}
-Frankly,
-only you are
-that strong.
+blunt: only
+you could
+manage such
+{PAGE}
+a feat of
+strength.
 
 --- S08.M017 ---
 # JP | ・・・すきに しろ
 # JP | オレは やってない
 # JP | しらべれば すぐわかる
-Think what
-you like.
-Not guilty.
+…Suit your-
+self. Wasn't
+me. Look
 {PAGE}
-Investigate
-and you'll
-know soon.
+into it and
+you'll see
+soon enough.
 
 --- S08.M018 ---
 # JP | そのうち けいびいんが
@@ -251,21 +253,23 @@ unsolved.<00>
 # JP | まいったな・・・
 # JP | さがして こないと
 # JP | ・・・
-Now, confess
-…Huh!?
-Gone…
+Give up now…
+…H-huh?!
+He's gone…
 {PAGE}
-Damn…
+Just great…
 I'll have to
-find them…
+go find him…
 
 --- S08.M022 ---
 # JP | ふう・・・
 # JP | ・・・しっかり しろよ
 # JP | めいたんてい
-Phew…
+Sheesh…
 Get a grip,
-Detective.
+great detec-
+{PAGE}
+tive.
 
 --- S08.M023 ---
 # JP | あなたです・・・
@@ -282,7 +286,8 @@ dead!
 --- S08.M025 ---
 # JP | ・・・ブツ ブツ ブツ
 # JP | ・・・・・・・・・・
-…Mutter…
+…<mutter,
+mutter>…
 …………………………
 
 --- S08.M026 ---
@@ -293,12 +298,12 @@ dead!
 # JP | いちばん
 # JP | あやしかったんだ
 Playing deaf
-is useless,
-Mr Tamura.
+won't help,
+Tamura.
 {PAGE}
 You were the
 top suspect
-all along.
+all along!
 
 --- S08.M027 ---
 # JP | さあ かんねんして
@@ -482,9 +487,9 @@ We searched
 desperately
 for Taeko…
 {PAGE}
-Soon after,
-Horiguchi,
-at the House
+Later, in
+the Horror
+House,
 
 --- S08.M048 ---
 # JP | ちかへ いける
@@ -492,11 +497,13 @@ at the House
 # JP | {PAGE}
 # JP | そこで オレたちが
 # JP | みたものは・・・
+Horiguchi
 found stairs
-going below.
+going bwloe.
 {PAGE}
-What we saw
-there was…
+And there,
+what we saw
+was…
 
 --- S08.M049 ---
 # JP | だんとうだいの そばで
@@ -506,13 +513,15 @@ there was…
 # JP | いきたえていた
 # JP | たえこさんの
 # JP | すがた だった・・・
-By the
-guillotine,
-Okubo's head
+Taeko, by
+the block,
+hugging
 {PAGE}
-was clutched
-by Taeko,
-dead there.
+Okubo's head
+close…
+{PAGE}
+…no longer
+breathing…
 
 --- S08.M050 ---
 # JP | なぜ かのじょが
@@ -522,21 +531,24 @@ dead there.
 # JP | どんな りゆうが
 # JP | あったのかは
 # JP | けっきょく わからず
-Why did she
-kill three
-people…?
+Why she'd
+killed three
+people…
 {PAGE}
-What reason
-she had was
-never known,
+We never
+figured out
+her motive,
 
 --- S08.M051 ---
 # JP | じけんは たえこさんが
 # JP | はんにんと いうことしか
 # JP | わからなかった・・・<00>
-We only knew
-Taeko was
-the killer…<00>
+All we ever
+found out
+was that she
+{PAGE}
+was the cul-
+prit…<00>
 
 --- S08.M052 ---
 # JP | そうだよ！ オーナー
