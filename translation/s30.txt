@@ -6,7 +6,7 @@
 # JP | ・・・
 # JP | あ あれ！？
 …
-H-huh!?
+H-huh?!
 
 --- S30.M001 ---
 # JP | フン・・・ なにが
@@ -16,7 +16,7 @@ H-huh!?
 # JP | わからねーじゃ ねーか！
 Hmph… What
 kind of code
-is this!?
+is this?!
 {PAGE}
 I can't make
 any sense of
@@ -28,7 +28,7 @@ it!
 # JP | まちがえたんだ！？
 Strange…
 Where did I
-go wrong!?
+go wrong?!
 
 --- S30.M003 ---
 # JP | はンにンはおおくぼ・・・

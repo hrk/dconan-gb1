@@ -159,7 +159,7 @@ S… So cool…
 # JP | みんな！！
 # JP | だいじょうぶ！？
 Everyone!!
-Are you OK!?
+Are you OK?!
 
 --- S21.M021 ---
 # JP | ・・・こうして
@@ -216,7 +216,7 @@ the culprit!
 
 --- S21.M026 ---
 # JP | なに！？
-What!?
+What?!
 
 --- S21.M027 ---
 # JP | こいつか！！

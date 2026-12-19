@@ -230,7 +230,7 @@ I guess?<03>
 {T:00,01}
 I didn't get
 even one and
-it's over!?<03>
+it's over?!<03>
 {R:00}
 
 --- S11.M016 ---
@@ -331,9 +331,9 @@ you… Try it!<03>
 Give me!
 {R:0C}
 {T:00,01}
-Sis Ran!?
+Sis Ran?!
 Wh-where did
-you co…!?
+you co…?!
 {PAGE}
 {T:01,02}
 Heh heh heh…

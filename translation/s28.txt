@@ -4,11 +4,11 @@
 
 --- S28.M000 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S28.M001 ---
 # JP | ど どうして！？
-W-why!?
+W-why?!
 
 --- S28.M002 ---
 # JP | あなたたち ほんとうは
@@ -22,7 +22,7 @@ aren't you?
 {PAGE}
 Come on, why
 don't you
-confess!?
+confess?!
 
 --- S28.M003 ---
 # JP | ちょっと もうりさん
@@ -62,12 +62,12 @@ detective…
 --- S28.M007 ---
 # JP | な なに！？
 # JP | ちがうのか！？<00>
-W-what!?
-Am I wrong!?<00>
+W-what?!
+Am I wrong?!<00>
 
 --- S28.M008 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S28.M009 ---
 # JP | すべては あなたの
@@ -137,7 +137,7 @@ prove it!
 # JP | ・・・それ みろ！
 # JP | しょうこも ないのに
 # JP | ひとを うたがうなよな！
-See!? You
+See?! You
 can't accuse
 people with-
 {PAGE}
@@ -318,7 +318,7 @@ No "buts"!
 Are you re-
 ally a great
 {PAGE}
-detective!?
+detective?!
 
 --- S28.M029 ---
 # JP | まあ まあ たえこさん
@@ -339,9 +339,9 @@ Mizuho… I'm
 about to be
 made the
 {PAGE}
-culprit!?
+culprit?!
 How could I
-stay calm!?
+stay calm?!
 
 --- S28.M031 ---
 # JP | そうなのよね・・・
@@ -372,13 +372,13 @@ again…
 # JP | すいそく だと！？
 Quit it!!
 Still trying
-to guess!?
+to guess?!
 
 --- S28.M034 ---
 # JP | なにか しょうこでも
 # JP | あるんですか！？
 Do you have
-any proof!?
+any proof?!
 
 --- S28.M035 ---
 # JP | あなたがた ふたりは
@@ -394,7 +394,7 @@ the owner,
 {PAGE}
 You plotted
 and did it!
-Am I wrong!?
+Am I wrong?!
 
 --- S28.M036 ---
 # JP | おいおい めいたんてい
@@ -445,7 +445,7 @@ peaceful…
 # JP | おもってるんだ！？
 Whose fault
 do you think
-this is!?
+this is?!
 
 --- S28.M042 ---
 # JP | うわーっ！！

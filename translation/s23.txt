@@ -259,9 +259,9 @@ Uncle, um…
 # JP | なんだって！？
 # JP | セーフティ ガードに
 # JP | はものの あと！？
-What!? Knife
+What?! Knife
 marks on the
-seat belt!?
+seat belt?!
 
 --- S23.M020 ---
 # JP | フーム・・・
@@ -324,16 +324,16 @@ back!!
 --- S23.M027 ---
 # JP | ！？
 # JP | たむらが いないぞ！！
-!?
+?!
 Tamura's not
 here!!
 
 --- S23.M028 ---
 # JP | え！？
 # JP | い いったい どこへ！？
-Huh!?
+Huh?!
 Where did
-he go!?
+he go?!
 
 --- S23.M029 ---
 # JP | わからん！！ とにかく
@@ -356,7 +356,7 @@ T-Tamura…
 # JP | こんな ところに！？
 H-how did
 he get in
-here!?
+here?!
 
 --- S23.M032 ---
 # JP | ・・・ん？ なんだ？
@@ -415,7 +415,7 @@ fell there!
 # JP | たむらの いしょ！？
 Is this…
 Tamura's
-will!?
+will?!
 
 --- S23.M038 ---
 # JP | わたしは オーナーの

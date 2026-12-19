@@ -440,7 +440,7 @@ the poster…
 # JP | なにかの あんごう！？
 M-maybe it's
 some sort of
-code!?
+code?!
 
 --- S24.M035 ---
 # JP | じゅうぶん ありえるな

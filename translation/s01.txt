@@ -128,7 +128,7 @@ underground.
 # JP | ひじょうぐちは！？
 What about
 the emergen-
-cy exits!?
+cy exits?!
 
 --- S01.M015 ---
 # JP | ひじょうぐちも ぜんぶ
@@ -188,7 +188,7 @@ that ghost!
 # JP | え！？
 # JP | だって これは
 # JP | さつじん じけん・・・
-Huh!? But
+Huh?! But
 this is a
 murder case…
 
@@ -303,7 +303,7 @@ doing here?!
 The others…?
 {T:01,01}
 They went to
-the arcade!?
+the arcade?!
 
 --- S01.M034 ---
 # JP | もう・・・ コナンくんは
@@ -343,7 +343,7 @@ is locked…
 # JP | きこえるか！？
 Hey, Conan!
 Can you hear
-me!?
+me?!
 
 --- S01.M039 ---
 # JP | うわっ！

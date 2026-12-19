@@ -24,7 +24,7 @@ you okay?
 
 --- S16.M003 ---
 # JP | ・・・！？
-…!?
+…?!
 
 --- S16.M004 ---
 # JP | お おい・・・
@@ -151,7 +151,7 @@ is dead!!
 
 --- S16.M017 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S16.M018 ---
 # JP | だから
@@ -339,7 +339,7 @@ stay here.
 # JP | えーっ！？
 # JP | いやだよ みんなと
 # JP | いっしょに いきたいよ
-Whaaat!?
+Whaaat?!
 No! I wanna
 go with you!
 

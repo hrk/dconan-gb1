@@ -86,7 +86,7 @@ cute, huh…
 # JP | ・・・！？
 # JP | い・・・ いま
 # JP | うごいた ような・・・
-…!?
+…?!
 D-did it
 just move…?
 
@@ -141,7 +141,7 @@ somethin'?
 # JP | こえが！？
 Whoa!!
 A voice from
-the well!?
+the well?!
 
 --- S33.M018 ---
 # JP | ・・・まったくー
@@ -170,7 +170,7 @@ woman…
 # JP | ・・・！？
 # JP | い・・・ いま え が
 # JP | わらったような・・・
-…!? The
+…?! The
 picture just
 smiled…
 
@@ -231,7 +231,7 @@ that mean?
 
 --- S33.M028 ---
 # JP | ！？ もしかして・・・
-!? Could it
+?! Could it
 be…?
 
 --- S33.M029 ---

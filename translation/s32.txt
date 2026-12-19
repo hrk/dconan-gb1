@@ -120,9 +120,9 @@ nice.
 # JP | な！？
 # JP | やって よかった
 # JP | だろ！？
-See!? Glad
+See?! Glad
 we did it,
-right!?
+right?!
 
 --- S32.M013 ---
 # JP | （や・・・ やっぱり
@@ -194,7 +194,7 @@ after the
 one I admire
 {R:0F}
 {R:02}
-…!?
+…?!
 
 --- S32.M020 ---
 # JP | やべえっ！
@@ -253,7 +253,7 @@ Whew, that
 was close…
 {R:0F}
 {R:02}
-…!?
+…?!
 {PAGE}
 Crap!
 Gotta hide
@@ -289,7 +289,7 @@ games!!
 
 --- S32.M029 ---
 # JP | なに！？
-What!?
+What?!
 
 --- S32.M030 ---
 # JP | こら まて コナン
@@ -378,8 +378,8 @@ calls him
 --- S32.M038 ---
 # JP | え！？
 # JP | 2だいめ！？
-What!?
-'Junior'!?
+What?!
+'Junior'?!
 
 --- S32.M039 ---
 # JP | ・・・なーんて

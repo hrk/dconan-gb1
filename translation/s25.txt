@@ -147,9 +147,9 @@ do it…)
 # JP | なんでよー！？
 # JP | わたしじゃ できないと
 # JP | おもってるのね！？
-Why!? You
+Why?! You
 think I
-can't!?
+can't?!
 
 --- S25.M014 ---
 # JP | へー あんごうの
@@ -271,7 +271,7 @@ talk to me!
 # JP |  うつさせて あげる
 # JP |  いやだ<0A>
 # JP | {R:00}
-What!? A
+What?! A
 coded note?
 Cool!!
 {PAGE}
@@ -295,7 +295,7 @@ Whatever…
 # JP | ぬかしやがったな！？
 Y-you…!! You
 dare tell ME
-no!?
+no?!
 
 --- S25.M027 ---
 # JP | ・・・おい コナン
@@ -440,7 +440,7 @@ FUNKY!
 # JP | え！？ こ この
 # JP | 2つの ぶんしょう って
 # JP | ・・・
-Huh!? These
+Huh?! These
 two lines
 are…
 

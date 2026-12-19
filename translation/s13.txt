@@ -365,7 +365,7 @@ you okay?
 
 --- S13.M031 ---
 # JP | ・・・！？
-…!?
+…?!
 
 --- S13.M032 ---
 # JP | ・・・？
@@ -386,11 +386,11 @@ He's dead!!
 
 --- S13.M034 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S13.M035 ---
 # JP | マ マジかよ！？
-F-for real!?
+F-for real?!
 
 --- S13.M036 ---
 # JP | ど・・・
@@ -450,9 +450,9 @@ wrong?
 # JP | たいへん！！
 # JP | はやく おとうさんに
 # JP | しらせなきゃ！！
-What!?
+What?!
 The owner's
-dead!?
+dead?!
 {PAGE}
 Oh no!! We
 have to tell
@@ -481,7 +481,7 @@ found dead!!
 
 --- S13.M045 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S13.M046 ---
 # JP | {R:0D}

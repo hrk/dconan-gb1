@@ -10,7 +10,7 @@ did it!
 --- S19.M001 ---
 # JP | ええっ！？
 # JP | もう わかったのかよ！？
-What!? You
+What?! You
 figured it
 out already?
 
@@ -24,7 +24,7 @@ Amazing!!
 # JP | い・・・ いったい
 # JP | だれ なんですか！？
 W-who could
-it be!?
+it be?!
 
 --- S19.M004 ---
 # JP | はんにんは
@@ -149,19 +149,19 @@ culprit is…
 
 --- S19.M018 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S19.M019 ---
 # JP | な なぜ！？
-W-why!?
+W-why?!
 
 --- S19.M020 ---
 # JP | どうして！？ そのひとが
 # JP | しんでるって いったの
 # JP | コナンくん でしょ！？
-Why!?
+Why?!
 You said
-they died!?
+they died?!
 
 --- S19.M021 ---
 # JP | ああ・・・ でも
@@ -354,7 +354,7 @@ It was you…
 
 --- S19.M041 ---
 # JP | え！？
-Huh!?
+Huh?!
 
 --- S19.M042 ---
 # JP | コナンくんが いうから

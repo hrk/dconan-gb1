@@ -4,26 +4,26 @@
 
 --- S12.M000 ---
 # JP | な なんだ！？
-Wh-what!?
+Wh-what?!
 
 --- S12.M001 ---
 # JP | いきなり かべが
 # JP | でてきたよ！？
 A wall just
-popped up!?
+popped up?!
 
 --- S12.M002 ---
 # JP | ボクたち
 # JP | とじこめられて
 # JP | しまったんですか！？
 Have we been
-trapped!?
+trapped?!
 
 --- S12.M003 ---
 # JP | そ そんな！！
 # JP | マジかよ！？
 N-no way!!
-For real!?
+For real?!
 
 --- S12.M004 ---
 # JP | ・・・なるほど

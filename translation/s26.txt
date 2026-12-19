@@ -368,7 +368,7 @@ contraption?
 # JP |  コースターでの うらみ
 # JP |  ぎじゅつの じまん<0A>
 # JP | {R:00}
-!? Maybe…
+?! Maybe…
  Ride grudge
  Skill boast<0A>
 {R:00}

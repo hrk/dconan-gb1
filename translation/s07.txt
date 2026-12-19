@@ -128,8 +128,8 @@ S-somebody!!
 # JP | らん！？
 # JP | なにか あったのか！？<03>
 # JP | {R:00}
-Ran!? What
-happened!?<03>
+Ran?! What
+happened?!<03>
 {R:00}
 
 --- S07.M012 ---
@@ -160,7 +160,7 @@ Okubo's…
 # JP | なに！？
 # JP | ということは
 # JP | おおくぼさんも・・・
-What!? Then
+What?! Then
 Okubo too…
 
 --- S07.M016 ---
@@ -515,7 +515,7 @@ Heave-ho…!
 # JP | かいだんが・・・！？
 S-stairs in
 a place like
-this…!?
+this…?!
 
 --- S07.M043 ---
 # JP | と とにかく

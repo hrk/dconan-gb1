@@ -191,7 +191,7 @@ D-Daddy!!
 --- S04.M018 ---
 # JP | な なんだ！？
 # JP | なにか あったのか！？
-W-what!? Did
+W-what?! Did
 something
 happen?!
 
@@ -217,7 +217,7 @@ curse…
 
 --- S04.M022 ---
 # JP | え！？
-Huh!?
+Huh?!
 
 --- S04.M023 ---
 # JP | や やっぱり これは
@@ -263,7 +263,7 @@ Actually…
 # JP | ウーム・・・
 # JP | まさか とは おもうが
 # JP | ・・・
-What!? Two
+What?! Two
 women have
 vanished?!
 {PAGE}
@@ -293,7 +293,7 @@ You don't
 mean one of
 them is the
 {PAGE}
-culprit!?
+culprit?!
 
 --- S04.M030 ---
 # JP | あるいは と
@@ -481,7 +481,7 @@ kinda weird…
 {R:0A}
 Ah! This is
 a real
-corpse…!?
+corpse…?!
 {PAGE}
 O-oh no!
 Somebody!
@@ -506,7 +506,7 @@ Taeko wore!!
 --- S04.M051 ---
 # JP | なんだって！？
 # JP | じゃあ・・・
-What!?
+What?!
 Then…
 
 --- S04.M052 ---

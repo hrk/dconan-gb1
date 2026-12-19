@@ -153,16 +153,16 @@ spirit…
 # JP | ユーレイ なの！？
 # JP | じゃあ いかない！！
 Whaaat?!
-A spirit!?
+A spirit?!
 I won't go!!
 
 --- S31.M013 ---
 # JP | え！？
 # JP | おばけと ユーレイって
 # JP | ちがうの！？
-Huh!? Ghosts
+Huh?! Ghosts
 and spirits
-do differ!?
+do differ?!
 
 --- S31.M014 ---
 # JP | テレビで いってたよ！！
@@ -313,7 +313,7 @@ Need me?
 # JP | なったんだな！！
 # JP | {PAGE}
 # JP | よーし いこうぜ！！
-Oh!? Finally
+Oh?! Finally
 up for ghost
 hunting!!
 {PAGE}

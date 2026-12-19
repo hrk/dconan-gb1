@@ -127,7 +127,7 @@ in one spot!
 # JP | おまえも くるんだ！！
 Conan! What
 are you do-
-ing!? Come!!
+ing?! Come!!
 
 --- S06.M012 ---
 # JP | どうしたの？ おとうさん
@@ -150,7 +150,7 @@ heads…
 
 --- S06.M014 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S06.M015 ---
 # JP | はんにんは まだ

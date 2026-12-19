@@ -164,9 +164,9 @@ is…
 # JP | た たいへんだ！！
 # JP | オーナーが どこかに
 # JP | ふっとばされた！！
-!? The seat
+?! The seat
 belt is
-broken!?
+broken?!
 {PAGE}
 O-oh no! The
 owner was
@@ -174,7 +174,7 @@ thrown off!!
 
 --- S22.M023 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S22.M024 ---
 # JP | らん！！ いそいで
@@ -325,7 +325,7 @@ someone?
 --- S22.M039 ---
 # JP | えっ！？
 # JP | そ そんな・・・
-Huh!?
+Huh?!
 N-no…
 
 --- S22.M040 ---
@@ -401,7 +401,7 @@ dead already
 # JP | なにしに きた！？
 …Conan!
 What are you
-doing here!?
+doing here?!
 
 --- S22.M049 ---
 # JP | まあ いい・・・

@@ -4,11 +4,11 @@
 
 --- S29.M000 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S29.M001 ---
 # JP | と とうさんが！？
-F-Father!?
+F-Father?!
 
 --- S29.M002 ---
 # JP | こんかいの じけんは
@@ -121,7 +121,7 @@ kept quiet…
 Enough!!
 {PAGE}
 Where's your
-proof!?
+proof?!
 
 --- S29.M010 ---
 # JP | あなた テキトーに
@@ -166,7 +166,7 @@ the police…
 # JP | どこにでも いって
 # JP | あげるわよ！！
 Do as you
-like!? I'll
+like?! I'll
 go anywhere!
 
 --- S29.M014 ---
@@ -186,7 +186,7 @@ again… who
 are you
 {PAGE}
 calling the
-culprit!?
+culprit?!
 
 --- S29.M015 ---
 # JP | と・・・ とにかく
@@ -359,15 +359,15 @@ prit. It is…
 --- S29.M027 ---
 # JP | え！？
 # JP | オ オレ！？
-Huh!?
-M-me!?
+Huh?!
+M-me?!
 
 --- S29.M028 ---
 # JP | ちょっと・・・
 # JP | ウ ウソでしょう！？
 Hold on…
 A-are you
-joking!?
+joking?!
 
 --- S29.M029 ---
 # JP | ウソじゃ ありません
@@ -501,7 +501,7 @@ cisive one…
 
 --- S29.M039 ---
 # JP | な・・・ なんだと！？
-W-what!?
+W-what?!
 
 --- S29.M040 ---
 # JP | あんたの いっている
@@ -517,4 +517,4 @@ isn't it?
 
 --- S29.M041 ---
 # JP | た たむらさんが！？
-T-Tamura!?
+T-Tamura?!

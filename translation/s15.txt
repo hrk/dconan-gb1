@@ -94,14 +94,14 @@ these here!!
 # JP | ざんねん でした！？
 # JP | なんで こんなもん
 # JP | おいとくんだよ！？
-'Too bad!?'
+'Too bad?!'
 Why put this
-here!?
+here?!
 
 --- S15.M012 ---
 # JP | くるのが はやいだと！？
 # JP | ふざけやがって！！
-'Too soon!?'
+'Too soon?!'
 Quit messing
 with us!!
 
@@ -203,7 +203,7 @@ then down…
 --- S15.M023 ---
 # JP | はあ！？
 # JP | ぜんぜん わかんねーよ！
-Huh!?
+Huh?!
 I don't get
 it at all!
 
@@ -366,7 +366,7 @@ you can too?
 
 --- S15.M040 ---
 # JP | ・・・はしごが！？
-…A ladder!?
+…A ladder?!
 
 --- S15.M041 ---
 # JP | さっきの しかけを

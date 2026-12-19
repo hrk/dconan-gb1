@@ -222,7 +222,7 @@ murdered…?
 
 --- S27.M019 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S27.M020 ---
 # JP | じゃあ なんで
@@ -262,7 +262,7 @@ Nap time for
 Uncle…
 {R:0F}
 {R:02}
-…Huh!?
+…Huh?!
 
 --- S27.M025 ---
 # JP | ハッハッハ！
@@ -280,7 +280,7 @@ It's you,
 
 --- S27.M027 ---
 # JP | ええっ！？
-What!?
+What?!
 
 --- S27.M028 ---
 # JP | はじめ わたしは
@@ -304,7 +304,7 @@ a staffer,
 # JP | そうでしょう！？
 know the
 inside too!!
-Right!?
+Right?!
 
 --- S27.M030 ---
 # JP | と いうわけで
@@ -326,16 +326,16 @@ Some great
 detective!
 {PAGE}
 Do you have
-any proof!?
+any proof?!
 Proof!!
 
 --- S27.M032 ---
 # JP | じょうだん でしょ！？
 # JP | どこに そんな
 # JP | しょうこが あるのよ！？
-Seriously!?
+Seriously?!
 Where's your
-proof!?
+proof?!
 
 --- S27.M033 ---
 # JP | ・・・その しょうこは？
@@ -394,7 +394,7 @@ huh…
 --- S27.M039 ---
 # JP | な なんだ！？
 # JP | いまの おとは！！
-W-what!?
+W-what?!
 That noise!!
 
 --- S27.M040 ---
@@ -402,16 +402,16 @@ That noise!!
 # JP | おと！？ い・・・
 # JP | いったい だれが！？
 That's the
-coaster!?
-Who is it!?
+coaster?!
+Who is it?!
 
 --- S27.M041 ---
 # JP | な・・・ なんだって！？<00>
-W-what!?<00>
+W-what?!<00>
 
 --- S27.M042 ---
 # JP | どうして！？
-Why!?
+Why?!
 
 --- S27.M043 ---
 # JP | どうして？

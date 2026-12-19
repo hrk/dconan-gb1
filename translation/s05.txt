@@ -18,7 +18,7 @@ Time to put
 Uncle out…
 {R:0F}
 {R:02}
-…Huh!?
+…Huh?!
 
 --- S05.M002 ---
 # JP | ハーッハッハ！
@@ -47,8 +47,8 @@ It's you!!
 --- S05.M004 ---
 # JP | な なんですって！？
 # JP | わたしが！？
-W-what!?
-Me!?
+W-what?!
+Me?!
 
 --- S05.M005 ---
 # JP | しらばっくれても むだだ
@@ -177,7 +177,7 @@ Huh?!
 
 --- S05.M019 ---
 # JP | なんで！？
-Why!?
+Why?!
 
 --- S05.M020 ---
 # JP | わたしの カンですが
@@ -388,7 +388,7 @@ the motive.
 No way!!
 But <08>
 {R:01}
-is dead!?
+is dead?!
 
 --- S05.M038 ---
 # JP | いえ いきています
@@ -485,4 +485,4 @@ of them!
 # JP | しんでるんだぜ！？
 No way!!
 But Mizuho
-is dead!?
+is dead?!
