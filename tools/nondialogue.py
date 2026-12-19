@@ -77,6 +77,24 @@ TILE_PATCHES = [
  ('mark glyph: handakuten (font 0x0A)', 0x3F5C9, '00000000000000000207050502070000', '00' * 16),
  ('config box: handakuten tile',      0x3F5E9, 'ffffff00ffff00000207050502070000', PLAIN_FRAME),
  ('config box: dakuten tile',         0x3F5F9, 'ffffff00ffff00000000050505050000', PLAIN_FRAME),
+ # ACCUSE screen: the 'やめる' button is a baked 32x16 picture (8 tiles), so it is patched as tiles. 'ESC' = glyph tiles E,S,C of the main font
+ # (the same 8x8 letters as the 'ACCUSE' title), 8 px pitch, rows 5-12 of the button, shifted 1 px right of centre and 1 px down (rows 6-12).
+ ('accuse button 1/8',            0x34210, '00017e017e0100ffff00800082028202',
+   '00017e017e0100ffff00800083038303'),
+ ('accuse button 2/8',            0x34220, '00017e017e0100ffff0000004040e2e2',
+   '00017e017e0100ffff000000f1f10303'),
+ ('accuse button 3/8',            0x34230, '00017e017e0100ffff00000083838181',
+   '00017e017e0100ffff000000e1e13333'),
+ ('accuse button 4/8',            0x34240, '00017e017e0100ffff00010081800100',
+   '00017e017e0100ffff000100e1e03130'),
+ ('accuse button 5/8',            0x34250, '810187078101800080008000ff00ff00',
+   '830383038303830383038000ff00ff00'),
+ ('accuse button 6/8',            0x34260, '535312122525858582820000ff00ff00',
+   '0303e1e100000303f1f10000ff00ff00'),
+ ('accuse button 7/8',            0x34270, 'e1e192921414111120200000ff00ff00',
+   '8383e3e373733333e1e10000ff00ff00'),
+ ('accuse button 8/8',            0x34280, 'c1c02120e1e02120c1c00100ff00ff00',
+   '0100010001003130e1e00100ff00ff00'),
 ]
 
 # ---- results rank layouts: 5 ranks (D,C,B,A,S) x 3 rows x 7 cells; byte<0x80 = char index in the rank
