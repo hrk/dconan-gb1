@@ -277,11 +277,11 @@ now.
 # JP | {R:00}
 Now then…
 Which phrase
-do I start?
+comes first?
 {PAGE}
 Which one?
- 'Book…'
- 'Fun…'<0A>
+ 'BOOK…'
+ 'FUN IS…'<0A>
 {R:00}
 
 --- S30.M021 ---
@@ -370,13 +370,13 @@ careful.
 # JP | ふざけやがって・・・
 # JP | そこまでして オレを
 # JP | はんにんに したいのか
-Hmph… you
-just typed
-random bits,
+Hmph… You
+ignored the
+numbers!
 {PAGE}
-Damn you…
-You want me
-as culprit?
+Screw you…
+That keen to
+frame me?
 
 --- S30.M029 ---
 # JP | ちょっと まってよ
@@ -386,13 +386,17 @@ as culprit?
 # JP | ばんごうどおり といても
 # JP | はんにんは おおくぼに
 # JP | なるわ
-Wait, I saw
-that, and I
-noticed too,
+Wait… Watch-
+ing that I
+noticed too…
 {PAGE}
-even typing
-by the code,
-it's Okubo.
+Even follow-
+ing the num-
+bers, it
+{PAGE}
+still spells
+"It is
+Okubo".
 
 --- S30.M030 ---
 # JP | たえこ！！ おまえ・・・
@@ -402,8 +406,8 @@ You…
 --- S30.M031 ---
 # JP | ・・・いいかげんに
 # JP | あきらめたら？
-…Why not
-give up now?
+…Why don't
+you give up?
 
 --- S30.M032 ---
 # JP | じぶんの しっぱいを

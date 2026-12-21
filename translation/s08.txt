@@ -499,7 +499,7 @@ House,
 # JP | みたものは・・・
 Horiguchi
 found stairs
-going bwloe.
+going below.
 {PAGE}
 And there,
 what we saw
@@ -569,7 +569,7 @@ D-dead!!
 # JP | {R:02}
 # JP | ・・・？
 The vanished
-guillotine…
+block…
 {R:0F}
 {R:02}
 …?

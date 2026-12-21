@@ -405,15 +405,18 @@ that way.
 --- S05.M039 ---
 # JP | カラクリは こうです
 Here's how
-it was done
+it was done…
 
 --- S05.M040 ---
 # JP | ここまでは すいり
 # JP | できたが ほかにも
 # JP | わからない なぞが ある
-That much I
-deduced, but
-more remain.
+I deduced
+this much,
+but more
+{PAGE}
+mysteries
+remain…
 
 --- S05.M041 ---
 # JP | それを <08>
@@ -421,9 +424,9 @@ more remain.
 # JP | せつめいして
 # JP | もらいましょう
 So <08>
-{R:01}
-will explain
-it to us.
+…
+explain the
+rest!
 
 --- S05.M042 ---
 # JP | さあ <08>

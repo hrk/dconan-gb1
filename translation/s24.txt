@@ -475,7 +475,7 @@ they mean?
 # JP | とりあえず このとおりに
 # JP | メモ しておいた
 # JP | ほうが いいな・・・
-Better note
+Better copy
 it down just
 as it is…
 

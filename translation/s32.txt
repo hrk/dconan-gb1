@@ -295,9 +295,9 @@ What?!
 # JP | こら まて コナン
 # JP | いちおう ひととおり
 # JP | みていくぞ
-Hey, Conan!
-Let's check
-everything.
+Hey, wait,
+Conan! Let's
+look around.
 
 --- S32.M031 ---
 # JP | でもね にいさまが
