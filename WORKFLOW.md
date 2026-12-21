@@ -388,7 +388,7 @@ It prints `translated N / 1565 messages`, every validation error, every non-dial
 python3 build_patch.py --speedhack          # writes conan_en_speedhack.gb / .ips, the plain files stay untouched
 ```
 
-`speedhack.py` is based on the [third-party]/https://www.romhacking.net/hacks/6405/) `dcgb1_speedhack.ips` (4 byte-level patches, each checked against the expected
+`speedhack.py` is based on the [third-party](https://www.romhacking.net/hacks/6405/) `dcgb1_speedhack.ips` (4 byte-level patches, each checked against the expected
 original bytes). The text engine waits `$C2BB` frames per character: original HI/MID/LOW = 2/3/4 (default 3), with the hack
 0/1/2 (default 1). The original IPS forgot the CONFIG-menu cursor placement (bank 0 `0x3020` compares the value with 2 and 3),
 so the cursor would sit on the wrong option; `speedhack.py` also changes those two compares to 0 and 1. The header checksum
@@ -625,3 +625,9 @@ Messages made of `{R:01}` + one line ended by `<00>` (S03.M000-2, S18.M000-2, S2
 They are as wide as the Japanese maximum, 15 glyphs, so `translate_tool.check_message` allows 15 for them (12 everywhere else).
 Earlier, a title over 12 was rejected by the build ("line of 15 glyphs > 12"), the message silently stayed Japanese, and the English font then drew it as garbage.
 Verified on S18.M002 ("Owner knew too?", exactly 15, fits the box edge to edge) with the state `THINK_15_chars_get_garbage_text`.
+
+
+### 7.11 ACCUSE screen button
+The 'やめる' button of the ACCUSE screen is not text but a baked 32x16 picture (8 tiles at ROM 0x34210). It is therefore patched in `nondialogue.py`
+as eight `TILE_PATCHES` entries ('accuse button n/8'). They draw "ESC" with the main-font glyph tiles of E, S, C (same letters as the 'ACCUSE' title).
+To change the word, regenerate the eight entries: blank rows 5-12 / columns 1-30 of the decoded 32x16 picture and copy the glyph tiles at 8 px pitch.
