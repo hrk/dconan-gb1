@@ -41,21 +41,38 @@ A sarcastic/accusatory さん is also dropped.
 **The tags are hexadecimal.**
 aa = character, bb = expression (or, for Agasa, which invention is shown).
 
+Standard bb values:
+
+| tag bb (hex) | decimal | expression |
+|--------------|---------|------------|
+| 00 | 0 | normal |
+| 01 | 1 | shocked |
+| 02 | 2 | smiling/laughing |
+
 | tag aa (hex) | decimal | portrait | notes |
 |--------------|---------|----------|-------|
-| 00 | 0 | Conan | default narrator/thoughts; bb 00-03 = expressions; 03 = bowtie |
-| 01 | 1 | Ran Mouri | |
-| 02 | 2 | Kogoro Mouri | |
+| 00 | 0 | Conan | default narrator/thoughts; bb 03-??; 03=bowtie, 04=pondering |
+| 01 | 1 | Ran Mouri | 03=angry |
+| 02 | 2 | Kogoro Mouri | 03=drowzy|
 | 03 | 3 | Genta Kojima | |
 | 04 | 4 | Ayumi Yoshida | |
 | 05 | 5 | Mitsuhiko Tsuburaya | |
+| 06 | 6 | Yasuo Tamura | 03=provocking, 04=flustered |
 | 07 | 7 | Genji Nobuhara (owner) | |
-| 0B | 11 | Taeko Fujimoto | |
+| 08 | 8 | Makoto Nobuhara | 02=sad |
+| 09 | 9 | Midori Nobuhara | 02=sad |
+| 0A | 10 | Eiji Okubo | 03=provocking |
+| 0B | 11 | Taeko Fujimoto | 03=provocking, 04=flustered |
 | 0C | 12 | Ken Horiguchi | |
-| 11 | 17 | Shinichi Kudo | juggling mini-game, bonus epilogue |
-| 12 | 18 | Ghost | Horror House mirror-game |
-| 14 | 20 | Agasa & inventions? | 02 = Detective Badge |
-| (letter icon) | | invitation letter text | shown when no tag is set after the letter messages |
+| 0D | 13 | Mizuho Shiraishi | |
+| 0E | 14 | Hiroshi Agasa | only bb=00 |
+| 0F | 15 | Inspector Megure | only bb=00 |
+| 10 | 16 | Sonoko Suzuki | only bb=00 |
+| 11 | 17 | Shinichi Kudo | juggling mini-game, bonus epilogue, only bb=00 |
+| 12 | 18 | Ghost | Horror House mirror-game, only bb=00 |
+| 13 | 19 | Letter | shown when no tag is set after the letter messages |
+| 14 | 20 | Agasa's inventions | 00=bowtie, 01=shoes, 02=badge, 03=watch&needle, 04=suspenders, 05=glasses |
+
 
 ## People (this game)
 | Name | Role | Voice / notes |
