@@ -218,21 +218,19 @@ Why…?
 # JP | できそうな じんぶつは
 # JP | {PAGE}
 # JP | いったい だれだ？
-Who could
-have rigged
-this early?
+…But who
+could've set
+this up
 {PAGE}
-Who…?
+in advance?
 
 --- S33.M027 ---
 # JP | どういう ことだ？
-What does
-that mean?
+Meanning…?
 
 --- S33.M028 ---
 # JP | ！？ もしかして・・・
-?! Could it
-be…?
+?! Maybe…
 
 --- S33.M029 ---
 # JP | なんで だろう？

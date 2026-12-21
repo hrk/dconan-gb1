@@ -20,7 +20,7 @@ You two are
 accomplices,
 aren't you?
 {PAGE}
-Come on, why
+Now, why
 don't you
 confess?!
 
@@ -28,36 +28,35 @@ confess?!
 # JP | ちょっと もうりさん
 # JP | それは ないんじゃ
 # JP | ない？
-Wait, Mouri,
-that's going
-too far…!
+Mr Mouri,
+that's a bit
+too much…
 
 --- S28.M004 ---
 # JP | そうですよ このコたち
 # JP | きょう はじめて
 # JP | ここに きたんですよ
-Yes! These
-kids got
-here today
+Right! These
+kids came
+here for the
 {PAGE}
-for the
-first time!
+first time
+today!
 
 --- S28.M005 ---
 # JP | ・・・ったく
 # JP | もうすこし マシな
 # JP | すいり できねーのか？
-…Honestly,
-can't you do
+…Geez. Can't
+you do any
 better?
 
 --- S28.M006 ---
 # JP | ・・・めいたんていも
 # JP | たいした こと
 # JP | ないんだな
-…Not much
-of a great
-detective…
+…Some great
+detective.
 
 --- S28.M007 ---
 # JP | な なに！？
@@ -84,11 +83,11 @@ plan.
 # JP | {PAGE}
 # JP | あなたが いちばん
 # JP | あやしいんだ！
-It's a guess
-but going by
-the odds,
+It's only a
+theory, but
+odds are…
 {PAGE}
-you're the
+You're the
 most likely
 suspect!
 
@@ -115,19 +114,17 @@ were running
 your mouth
 like that.
 {PAGE}
-Do you solve
-cases by
-guessing?
+Were all
+your cases
+guesswork?
 
 --- S28.M013 ---
 # JP | オレが はんにん だって
 # JP | いうんなら それなりの
 # JP | しょうこを みせてみろ！
-If you think
-I'm the cul-
-prit, then
-{PAGE}
-prove it!
+If I did it,
+then show me
+some proof!
 
 --- S28.M014 ---
 # JP | ・・・・・・・・・・
@@ -137,11 +134,11 @@ prove it!
 # JP | ・・・それ みろ！
 # JP | しょうこも ないのに
 # JP | ひとを うたがうなよな！
-See?! You
-can't accuse
-people with-
+See?! Don't
+accuse peo-
+ple without
 {PAGE}
-out proof!
+any proof!
 
 --- S28.M016 ---
 # JP | ・・・このあと オレは
@@ -294,17 +291,13 @@ disappeared…<00>
 # JP | {PAGE}
 # JP | ようするに しょうこが
 # JP | ないって ことでしょう？
-How insult-
-ing! Don't
-decide who's
+How rude!
+Don't pick
+culprits on
 {PAGE}
-guilty based
-on guess-
-work!
-{PAGE}
-In short,
-you have no
-evidence.
+a hunch! Do
+you have any
+proof?
 
 --- S28.M027 ---
 # JP | し しかし・・・
@@ -314,19 +307,17 @@ B-but…
 # JP | しかしも なにも
 # JP | ないでしょ！？ なにが
 # JP | めいたんていよ！！
-No "buts"!
-Are you re-
-ally a great
-{PAGE}
-detective?!
+No buts!
+Some great
+detective!!
 
 --- S28.M029 ---
 # JP | まあ まあ たえこさん
 # JP | そんなに どならなくても
 # JP | ・・・
 Now, now,
-Taeko, there
-is no need…
+Taeko, don't
+yell…
 
 --- S28.M030 ---
 # JP | みずほちゃん・・・
@@ -335,13 +326,13 @@ is no need…
 # JP | {PAGE}
 # JP | これが おこらずに
 # JP | いられると おもう！？
-Mizuho… I'm
-about to be
-made the
+Mizuho…
+I'm being
+accused!
 {PAGE}
-culprit?!
-How could I
-stay calm?!
+How can I
+not get
+angry?!
 
 --- S28.M031 ---
 # JP | そうなのよね・・・
@@ -351,11 +342,11 @@ stay calm?!
 # JP | たえこさん そんなこと
 # JP | する ひとじゃ
 # JP | ないんですよ・・・
-True…
+That's true…
 Mr Mouri,
 think again…
 {PAGE}
-Taeko isn't
+Taeko's not
 the type to
 do that…
 
@@ -363,16 +354,16 @@ do that…
 # JP | ・・・そ そうですね
 # JP | すこし かんがえ
 # JP | なおして みましょう
-…R-right.
-Let me think
-again…
+…Y-yes.
+I'll think
+it over.
 
 --- S28.M033 ---
 # JP | ふざけるな！！
 # JP | すいそく だと！？
-Quit it!!
-Still trying
-to guess?!
+Don't mess
+around!!
+A theory?!
 
 --- S28.M034 ---
 # JP | なにか しょうこでも
@@ -388,13 +379,13 @@ any proof?!
 # JP | きょうぼう して
 # JP | はんこうを おこなった！
 # JP | ちがいますか！？
-You two held
-a grudge vs
-the owner,
+You two had
+a grudge
+against the
 {PAGE}
-You plotted
-and did it!
-Am I wrong?!
+owner, and
+conspired to
+do it! No?!
 
 --- S28.M036 ---
 # JP | おいおい めいたんてい
@@ -403,21 +394,21 @@ Am I wrong?!
 # JP | みずほちゃん まで
 # JP | うたがう ことは
 # JP | ないだろう？
-Hey, sleuth!
-Never mind
-Horiguchi,
+Whoa, great
+detective!
+Horiguchi
 {PAGE}
-but doubting
-Mizuho too?
-Too far!
+maybe, but
+surely not
+Mizuho!
 
 --- S28.M037 ---
 # JP | おい・・・
 # JP | ほりぐちは ともかくって
 # JP | なんだ？
-Hey…
-'Never mind
-Horiguchi?'
+Hey… what's
+"Horiguchi
+maybe" mean?
 
 --- S28.M038 ---
 # JP | ちょっと・・・
@@ -429,29 +420,28 @@ Mizuho?
 
 --- S28.M039 ---
 # JP | え？ い いや・・・
-H-huh?
-N-no…
+Huh? W-well…
 
 --- S28.M040 ---
 # JP | ま・・・ まあ まあ
 # JP | ここは ひとつ
 # JP | おんびんに・・・
-Now, now…
-let's be
-peaceful…
+N-now, now…
+Let's keep
+it civil…
 
 --- S28.M041 ---
 # JP | ・・・だれの せいだと
 # JP | おもってるんだ！？
-Whose fault
-do you think
-this is?!
+…And whose
+fault is
+this?!
 
 --- S28.M042 ---
 # JP | うわーっ！！
 # JP | ごめんなさーい！！
 Waaah!!
-I'm sorry!!
+Sorryyy!!
 
 --- S28.M043 ---
 # JP | {R:08}

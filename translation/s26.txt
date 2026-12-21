@@ -6,8 +6,8 @@
 # JP | ジェットコースターで
 # JP | じけん・・・
 # JP | まさか な<00>
-On a coaster
-a murder…
+A murder…
+on a coaster
 Can't be<00>
 
 --- S26.M001 ---
@@ -30,25 +30,25 @@ don't know…<00>
 # JP | ・・・たむらが じさつ
 # JP | したことで じけんは
 # JP | かいけつ したのか？<00>
-Did Tamura's
-suicide end
+So Tamura's
+suicide ends
 the case?<00>
 
 --- S26.M004 ---
 # JP | あわてると ろくな
 # JP | ことに ならないからな
 # JP | もうすこし かんがえよう<00>
-Haste is no
-good. Let me
-think more.<00>
+Rushing only
+ends badly.
+Think more.<00>
 
 --- S26.M005 ---
 # JP | いや まて
 # JP | あんごう かいどくの
 # JP | ほうが さきだ<00>
 No, wait.
-The cipher
-comes first<00>
+The code
+comes first.<00>
 
 --- S26.M006 ---
 # JP | やっと わかったぞ！
@@ -75,7 +75,7 @@ Owner's seat<00>
 # JP | {R:01}
 # JP | たむらの じさつに ついて<00>
 {R:01}
-Tam. suicide<00>
+Tamura's death<00>
 
 --- S26.M010 ---
 # JP | {R:01}
@@ -95,11 +95,11 @@ Coaster trick<00>
 {R:02}
 Blade marks
 mean that
-accident was
+accident may
 {PAGE}
-planned from
-the start by
-someone…
+have been
+planned all
+along.
 
 --- S26.M012 ---
 # JP | ・・・だけど こんな
@@ -110,13 +110,13 @@ someone…
 # JP |  となりの せきの ひと
 # JP |  かかりの ひと<0A>
 # JP | {R:00}
-…Who could
-prep this in
-advance?
+…But who
+could've set
+this up
 {PAGE}
-Who is it?
+in advance?
  Seatmate
- Attendant<0A>
+ Ride staff<0A>
 {R:00}
 
 --- S26.M013 ---
@@ -136,8 +136,10 @@ if prepared
 in advance…
 {PAGE}
 Someone had
-to sit next
-and lure him
+to sit by
+him and lead
+{PAGE}
+him there.
 
 --- S26.M014 ---
 # JP | ・・・と いうことは
@@ -158,12 +160,13 @@ person.
 # JP | ひと だよな
 {R:0F}
 {R:05}
-I see! Only
-ride staff
-could set it
+Of course!
+Whoever set
+it up ahead
 {PAGE}
-So… a park
-employee.
+must be ride
+staff… park
+employees.
 
 --- S26.M016 ---
 # JP | ・・・でも オーナーが
@@ -173,12 +176,12 @@ employee.
 # JP | ・・・もしかして
 # JP | じこを おこす ことが
 # JP | ねらい だったのか？
-…But the
-owner could
-sit else-
+…But no one
+knew where
+he'd sit…
 {PAGE}
-where… Maybe
-the aim was
+…Maybe the
+aim was just
 an accident?
 
 --- S26.M017 ---
@@ -224,7 +227,7 @@ makes the
 case appear
 {PAGE}
 solved… but
-there are
+there'd be
 other ways
 {PAGE}
 to atone for
@@ -235,9 +238,9 @@ his crimes…
 # JP |  じつは ころされた
 # JP |  オーナーに うらみ<0A>
 # JP | {R:00}
-What's it?
+Meaning…?
  Was killed
- Had grudge<0A>
+ A grudge<0A>
 {R:00}
 
 --- S26.M025 ---
@@ -252,9 +255,7 @@ What's it?
 # JP | じけんの うらには
 Was Tamura
 actually
-killed by
-{PAGE}
-someone?
+murdered?
 {PAGE}
 {R:0F}
 {R:05}
@@ -270,15 +271,11 @@ case…
 # JP | そいつが たむらも
 # JP | ころしたって ことに
 # JP | なるんだけど・・・
-Did someone
-manipulate
-Tamura into
+Someone made
+Tamura kill
+the owner,
 {PAGE}
-killing the
-owner? That
-would mean
-{PAGE}
-he killed
+then killed
 Tamura as
 well…
 
@@ -287,10 +284,8 @@ well…
 # JP | いしょも そいつが
 # JP | かいたんだろうか？
 …Who was it?
-Did they al-
-so write the
-{PAGE}
-note?
+Was the note
+theirs too?
 
 --- S26.M028 ---
 # JP | ひょっとして たむらは
@@ -349,19 +344,15 @@ don't fit…
 # JP | しても あんな しかけを
 # JP | つくるなんて・・・
 {R:02}
-…Such a trap
-for a sui-
-cide makes
+…A setup
+this big for
+a suicide?
 {PAGE}
-no sense.
-Even if he
-was killed
+Even if it
+was murder,
+why such a
 {PAGE}
-by someone
-else, why
-build such a
-{PAGE}
-contraption?
+trick…?
 
 --- S26.M032 ---
 # JP | ！？ もしかして・・・
@@ -370,7 +361,7 @@ contraption?
 # JP | {R:00}
 ?! Maybe…
  Ride grudge
- Skill boast<0A>
+ Showing off<0A>
 {R:00}
 
 --- S26.M033 ---
@@ -427,7 +418,7 @@ technology?
 {R:0F}
 {R:05}
 I see! Then
-building a
+rigging it
 
 --- S26.M036 ---
 # JP | はんにんに とっては
@@ -437,8 +428,8 @@ building a
 # JP | そんな ふうに
 # JP | じぶんの ぎじゅつを
 # JP | ひけらかす ような・・・
-trap would
-be easy for
+was no big
+deal for
 them… But…
 {PAGE}
 Showing off

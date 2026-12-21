@@ -51,8 +51,8 @@ already?!
 # JP | たむらの ヤツ
 # JP | あじな マネを・・・
 Heh… That
-Tamura…quite
-a trick…
+Tamura… what
+clever move…
 
 --- S30.M005 ---
 # JP | この じけんは あんたの
@@ -66,13 +66,9 @@ Just as you
 said, it was
 all my plan.
 {PAGE}
-But the
-owner and
-Tamura were
-{PAGE}
-to blame in
-the first
-place!
+But they
+started it,
+twose two!
 
 --- S30.M006 ---
 # JP | オーナーは オレに
@@ -87,8 +83,8 @@ promised to
 fund my own
 {PAGE}
 design firm,
-but he never
-honoured it.
+but never
+delivered.
 
 --- S30.M007 ---
 # JP | たむらは オーナーの
@@ -98,19 +94,12 @@ honoured it.
 # JP | オレの ことを
 # JP | わらうんだぜ・・・
 # JP | アタマに くるよな
-Tamura
-couldn't do
-a thing
+And Tamura
+the owner's
+lapdog, he
 {PAGE}
-without hid-
-ing behind
-the owner…
-{PAGE}
-And yet he
-dared to
-laugh at me…
-{PAGE}
-It really
+laughed at
+me…It really
 got to me!
 
 --- S30.M008 ---
@@ -129,8 +118,8 @@ with some
 weird woman…
 {PAGE}
 See why I'd
-feel like
-killing 'em?
+want them
+dead?
 
 --- S30.M009 ---
 # JP | ・・・しかし しっぱい
@@ -140,13 +129,13 @@ killing 'em?
 # JP | しかけの せっけいを
 # JP | している うちに
 # JP | おもしろく なってきてさ
-…However I
+…Still, I
 messed up…
 Designing
 {PAGE}
-the coaster
-trick got so
-interesting
+the trick
+got so in-
+teresting
 {PAGE}
 that I got
 carried
@@ -160,17 +149,17 @@ away.
 # JP | あーあ・・・ なんか
 # JP | スッキリした・・・ さて
 # JP | けいさつでも まつか
-Clever, no?
-I've wanted
-to share it
+Well made,
+huh? I've
+wanted to
 {PAGE}
-for so long…
-Ahh… feels
-better now.
+share it for
+so long…Ahh…
+Feels good.
 {PAGE}
-Well, time
-to wait for
-the police.
+Guess I'll
+wait for the
+cops now.
 
 --- S30.M011 ---
 # JP | な・・・ なんて ヤツだ
@@ -202,9 +191,9 @@ Okubo…
 # JP | ホントに・・・
 # JP | どうしようも ない
 # JP | ひと よね・・・<00>
-Honestly… he
-is hopeless
-isn't he…?<00>
+Honestly…
+What a hope-
+less man…<00>
 
 --- S30.M015 ---
 # JP | これを みて ください
@@ -213,12 +202,11 @@ isn't he…?<00>
 # JP | たむらさんの ましたに
 # JP | おちていた ものです
 Take a look
-at this note
-that was
+at this.
 {PAGE}
-found right
-beneath
-Tamura.
+This note
+lay right
+under him.
 
 --- S30.M016 ---
 # JP | おそらく たむらさんは
@@ -227,9 +215,9 @@ Tamura.
 # JP | あなたに きづかれない
 # JP | ように よういして
 # JP | おいたのでしょう
-He probably
-readied this
-just in case
+Tamura must
+have made it
+as a backup,
 {PAGE}
 making sure
 you wouldn't
@@ -243,19 +231,16 @@ notice it.
 # JP | これは ポスターと
 # JP | メモを くみあわせた
 # JP | あんごう なのです
-There are
-all these
+All these
 numbers and
+"See the
 {PAGE}
-it says to
-look at the
-poster.
-{PAGE}
+posters".
 It's a code
-that com-
-bines both
+that pairs
 {PAGE}
-poster and
+the posters
+with the
 note.
 
 --- S30.M018 ---
@@ -266,16 +251,13 @@ note.
 # JP | あんごうの ときかたを
 # JP | しめす カギ
 # JP | だったんですよ
-And the mys-
-tery of the
-"!" that
+And the "!"
+riddle Taeko
+heard about
 {PAGE}
-Taeko knew
-about was
-also the key
-{PAGE}
-to solve the
-code.
+was also the
+key to crack
+the code.
 
 --- S30.M019 ---
 # JP | いまから これを

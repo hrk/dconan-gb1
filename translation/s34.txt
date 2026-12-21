@@ -56,37 +56,34 @@ pretty im-
 {PAGE}
 portant. It
 gives you
-hints that
+hints toward
 {PAGE}
-help solve
-the case.
+solving the
+case.
 
 --- S34.M003 ---
 # JP | ・・・それに 3つの
 # JP | こうもくの せんたくしを
 # JP | ただしく こたえれば
-…Also, get
-all 3 choic-
-es right and
+…Get all 3
+topics right
+and you
 
 --- S34.M004 ---
 # JP | かんぜん かいけつを
 # JP | みることの できる
 # JP | かのうせいが あるんだ
-you can see
+might see
 the complete
-solution.
+solution!
 
 --- S34.M005 ---
 # JP | よく かんがえて
 # JP | ただしい すいりを
 # JP | して いこうぜ<00>
-Think care-
-fully and
-make the
-{PAGE}
-right deduc-
-tion.<00>
+Think hard
+and deduce
+correctly!<00>
 
 --- S34.M006 ---
 # JP | ・・・はんにん すいりを
@@ -97,12 +94,15 @@ tion.<00>
 # JP | ますいばりを つかって
 # JP | しまった あとなんだ
 …After you
-guess, you
+accuse, you
 can go back
 {PAGE}
-only if the
-last sleep
-is used up
+to the story
+only once:
+when you use
+{PAGE}
+the sleep
+dart.
 
 --- S34.M007 ---
 # JP | つぎに はんにん
@@ -112,13 +112,13 @@ is used up
 # JP | ひどいめに あうことも
 # JP | あるんだ
 # JP | きを つけような
-Next guess,
-the needles
-are gone,
+Next time
+you accuse,
+the dart's
 {PAGE}
-and you may
-get hurt.
-Be careful.
+done, and it
+may go bad.
+Be careful!
 
 --- S34.M008 ---
 # JP | ・・・だいじ なのは

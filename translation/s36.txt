@@ -46,8 +46,8 @@ restaurant…
 # JP | しかけの あとだ・・・
 # JP | こまかい しくみは
 # JP | けいさつが しらべるよな
-The remains
-of the trap…
+Remains of
+the trick…
 I'll let the
 {PAGE}
 police fig-
@@ -64,6 +64,6 @@ now.
 --- S36.M007 ---
 # JP | まずは みんなに
 # JP | はなしを きこう
-Let's first
-talk to ev-
-eryone.
+First, I'll
+talk to
+everyone.

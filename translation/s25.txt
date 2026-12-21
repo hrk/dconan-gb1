@@ -12,19 +12,19 @@
 # JP | おもったんだけどね
 …Tamura once
 told me
-about this…
+about it.
 {PAGE}
-I thought it
-was a riddle
-of sorts.
+I took it
+for a kind
+of riddle.
 
 --- S25.M001 ---
 # JP | ！マークは もうひとつの
 # JP | ぶんに いどうするって
 # JP | いみだ・・・ って
-"The ! moves
-to another
-sentence…"
+"The ! jumps
+to the other
+entence…"
 
 --- S25.M002 ---
 # JP | あら？ でも このメモ
@@ -42,11 +42,11 @@ they're even
 related…?
 {PAGE}
 Besides…
-"Look at the
-poster"… was
+"See the
+posters"…
 {PAGE}
-there even a
-poster?
+Where there
+any posters?
 
 --- S25.M003 ---
 # JP | ・・・ん？
@@ -56,26 +56,26 @@ poster?
 # JP | かいてある・・・
 # JP | なんなんだろうな・・・
 …Hm? You
-picked up
-a note?
+found a
+note?
 {PAGE}
 It's full of
-numbers…What
-could it be?
+numbers…
+What is it?
 
 --- S25.M004 ---
 # JP | わるい・・・
 # JP | オレ こういうの
 # JP | ニガテ なんだ・・・
-Sorry… I'm
-not good
-with this…
+Sorry…
+I'm no good
+at this…
 
 --- S25.M005 ---
 # JP | あら どうしたの？
 # JP | ・・・え？ メモ？
-What's up?
-…Huh?
+Oh, what is
+it? …Huh?
 A note?
 
 --- S25.M006 ---
@@ -84,7 +84,7 @@ A note?
 # JP | ごめんね
 …I'm hope-
 less at
-these…sorry.
+these…Sorry.
 
 --- S25.M007 ---
 # JP | ケンちゃんも しごとは
@@ -117,7 +117,7 @@ Hey, Conan…
 # JP |  いやだ<0A>
 # JP | {R:00}
 Let me try!
- Copy it
+ Here, copy
  No way<0A>
 {R:00}
 
@@ -125,15 +125,15 @@ Let me try!
 # JP | ありがと
 # JP | ・・・どれ どれ？
 Thanks…
-Let's see…
+Let's see.
 
 --- S25.M011 ---
 # JP | や やっぱり やめとくわ
 # JP | ・・・ホラ なんか
 # JP | イタズラがきっぽいしー
-Forget it…
-It must be a
-prank…
+I-I'll pass.
+Looks like
+scribbles…
 
 --- S25.M012 ---
 # JP | （できない なら
@@ -147,9 +147,9 @@ do it…)
 # JP | なんでよー！？
 # JP | わたしじゃ できないと
 # JP | おもってるのね！？
-Why?! You
-think I
-can't?!
+Why not?!
+You think I
+can't, huh?!
 
 --- S25.M014 ---
 # JP | へー あんごうの
@@ -161,13 +161,14 @@ can't?!
 # JP |  うつさせて あげる
 # JP |  いやだ<0A>
 # JP | {R:00}
-You found a
-coded note?
+Wow, you
+found a
+coded note!
 {PAGE}
 {R:0F}
 {R:02}
-Let me too!
- Copy it
+I wanna try!
+ Here, copy
  No way<0A>
 {R:00}
 
@@ -192,14 +193,15 @@ okay?
 --- S25.M017 ---
 # JP | ひどーい！
 # JP | コナンくんの ケチ！
-That's mean,
-Conan!
+No fair!
+Conan, you
+meanie!
 
 --- S25.M018 ---
 # JP | うーん うーん・・・
 # JP | コナンくん
 # JP | はなし かけないで・・・
-Hmm… hmm…
+Hmmm… hmmm…
 Conan, don't
 talk to me…
 
@@ -220,8 +222,8 @@ them!
 {PAGE}
 {R:0F}
 {R:02}
-Let me try!
- Copy it
+May I try?
+ Here, copy
  No way<0A>
 {R:00}
 
@@ -245,20 +247,19 @@ lose focus…
 # JP | ・・・また ひとりで
 # JP | といて あゆみちゃんの
 # JP | きを ひく つもりですね
-…You want to
-solve it
-alone to im-
+…Solving it
+alone again
+to impress
 {PAGE}
-press Ayumi,
-don't you?
+Ayumi, huh?
 
 --- S25.M023 ---
 # JP | ・・・・・・・・・・
 # JP | はなし かけないで
 # JP | くださいって いったのに
 …………………………
-I said don't
-talk to me!
+I asked you
+not to talk…
 
 --- S25.M024 ---
 # JP | なに！？ あんごうの
@@ -277,17 +278,17 @@ Cool!!
 {PAGE}
 {R:0F}
 {R:02}
-Me too!
- Copy it
+Lemme try!
+ Here, copy
  No way<0A>
 {R:00}
 
 --- S25.M025 ---
 # JP | チッ うつすのか・・・
 # JP | めんどーだが まあいいや
-Tch…Copying?
-What a pain…
-Whatever…
+Tch, copying
+is a pain,
+but fine.
 
 --- S25.M026 ---
 # JP | てっ てめー！！
@@ -316,9 +317,9 @@ my thing…
 # JP | でもね にいさまが
 # JP | そういうの とくいよ
 # JP | きいて みたら？
-My brother's
-good at them
-ask him…
+Ask Brother,
+he's good at
+them…
 
 --- S25.M030 ---
 # JP | え？ あんごうの メモを
@@ -333,12 +334,12 @@ ask him…
 # JP | {R:00}
 Oh? You got
 a code?
-Hmm…
+Wow…
 {PAGE}
 {R:0F}
 {R:02}
-May I see?
- Show
+can I see?
+ Show him
  No way<0A>
 {R:00}
 
@@ -379,12 +380,9 @@ that…
 {PAGE}
 {R:0F}
 {R:02}
-I think the
-message is
-made of two
-{PAGE}
-lines of
-characters.
+the message
+is made of
+two lines.
 
 --- S25.M033 ---
 # JP | ホラ 17とか 26とか
@@ -395,30 +393,28 @@ characters.
 # JP | あるし ポスターから
 # JP | もじを ひろうんだね
 See? 15, 26…
-They start
-with either
+First digit
+is 1 or 2.
 {PAGE}
-1 or 2. So
-we pick let-
-ters from
-{PAGE}
-the poster.
+So we pick
+letters off
+the posters.
 
 --- S25.M034 ---
 # JP | ・・・でも
 # JP | ポスター なんて
 # JP | どこに あったかな・・・
 …But where
-was there a
-poster…?
+are these
+posters…?
 
 --- S25.M035 ---
 # JP | ざんねん だな・・・
 # JP | ボクは そういうの
 # JP | とくい なんだけど・・・
 Too bad… I'm
-good at this
-kinda stuff…
+good at
+these…
 
 --- S25.M036 ---
 # JP | ぼくらの
@@ -448,15 +444,16 @@ are…
 # JP | この すうじの
 # JP | あんごうと てらし
 # JP | あわせて みると・・・
-If I compare
-the code
-with them…
+If I match
+them to tne
+number code…
 
 --- S25.M040 ---
 # JP | そ そうか！！
 # JP | わかったぞ！！
-I-I see!!
-I've got it!
+Th-that's
+it!!
+I get it!!
 
 --- S25.M041 ---
 # JP | コナンくん
@@ -464,15 +461,15 @@ I've got it!
 # JP | しないでね
 Conan, don't
 wander off
-too much…
+too much.
 
 --- S25.M042 ---
 # JP | オレが チョチョイの
 # JP | チョイで
 # JP | といて やるぜ！！
-I'll crack
-it, easy
-as pie!!
+I'll solve
+it in a
+jiffy!!
 
 --- S25.M043 ---
 # JP | ・・・・・・・・・・

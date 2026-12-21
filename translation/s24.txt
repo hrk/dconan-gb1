@@ -68,7 +68,7 @@ notice…
 # JP | らんの ところで
 # JP | おとなしく してろよ
 Conan, you
-stay quietly
+go sit tight
 with Ran.
 
 --- S24.M007 ---
@@ -79,38 +79,29 @@ with Ran.
 # JP | そのオレが いうのも
 # JP | なんだけど あの しかけ
 # JP | よく できてたよな
-I'm the one
-who designed
-that ride.
+I designed
+the coaster,
+you know.
 {PAGE}
-I shouldn't
-say it, but
-the mecha-
+Odd from me,
+but that
+trick was
 {PAGE}
-nism is re-
-ally well
-designed!
+well made.
 
 --- S24.M008 ---
 # JP | たむらも なかなか
 # JP | やるじゃん な？
-Tamura's
-quite some-
-thing too,
-{PAGE}
-right?
+Not bad for
+Tamura, eh?
 
 --- S24.M009 ---
 # JP | な？ ・・・って
 # JP | いわれてもなあ・・・
 # JP | なんなんだ？ このひと
-'Right?'…
-What am I
-supposed to
-{PAGE}
-say… What is
-it with this
-guy?
+"Eh?" he
+says… What's
+with him?
 
 --- S24.M010 ---
 # JP | みずほちゃんて
@@ -121,35 +112,35 @@ guy?
 # JP | ひとって ああいうのが
 # JP | すきなのかしら・・・
 Mizuho's a
-good girl…
-but I just
+nice girl,
+but… I just
 {PAGE}
-feel like
-teasing her.
+want to pick
+on her.
 {PAGE}
-…Do men re-
-ally like
+…I suppose
+men like
 that type…
 
 --- S24.M011 ---
 # JP | ああいう こが せいびし
 # JP | なんて してるんだから
 # JP | よのなかって ふしぎだわ
-Such a girl
-working as a
+A girl like
+that as a
 mechanic…
 {PAGE}
-The world is
-strange, is
-it not?
+The world's
+a strange
+place.
 
 --- S24.M012 ---
 # JP | ・・・しかし
 # JP | たむらさんが じさつ
 # JP | するとは・・・
-…That Tamura
-would commit
-suicide…
+…Tamura
+killing
+himself…
 
 --- S24.M013 ---
 # JP | ちょっと いがい
@@ -157,12 +148,12 @@ suicide…
 # JP | {PAGE}
 # JP | そういう タイプには
 # JP | みえなかったがな・・・
-It was a bit
-unexpected…
+That kinda
+surprised
+me…
 {PAGE}
-He didn't
-seem like
-that type…
+Didn't seem
+the type…
 
 --- S24.M014 ---
 # JP | たむらさんが じさつ
@@ -174,14 +165,11 @@ that type…
 # JP | あった でしょうに・・・
 I never saw
 Tamura as
-suicidal…
+the type…
 {PAGE}
-Surely there
-were other
-ways for him
-{PAGE}
-to atone for
-his crimes…
+He could've
+atoned some
+other way…
 
 --- S24.M015 ---
 # JP | ・・・なんか ここも
@@ -192,22 +180,19 @@ his crimes…
 # JP | はなしを してた
 # JP | みたい だけど・・・
 …Looks like
-this park
-has its own
+this place
+has problems
 {PAGE}
-issues. I
-think they
-were talking
-{PAGE}
-about the
-land…
+too. Some-
+thing about
+land, maybe…
 
 --- S24.M016 ---
 # JP | コナンくんには まだ
 # JP | わかんない はなしよね
-Conan can't
-follow this
-yet, right?
+Too grown-up
+for you yet,
+Conan.
 
 --- S24.M017 ---
 # JP | ハハ・・・ ボク
@@ -216,8 +201,9 @@ yet, right?
 Ha ha… I'm
 just a kid…
 {PAGE}
-(…I'm being
-looked down)
+(She sure
+underrates
+me…)
 
 --- S24.M018 ---
 # JP | ゲームも
@@ -238,9 +224,9 @@ again…
 # JP | ・・・ここに こうして
 # JP | いるのも なんか
 # JP | ヒマ ですね・・・
-Just sitting
-here is kind
-of boring…
+…Just sit-
+ting here is
+so boring…
 
 --- S24.M020 ---
 # JP | なんか たべものでも
@@ -265,12 +251,14 @@ ing! Tch!
 # JP | ひどいわよね
 # JP | パパに あれだけ せわに
 # JP | なって おいて・・・
-…I never re-
-ally liked
-Tamura… It's
+…I never
+could like
+Tamura…
 {PAGE}
-awful, after
-all Dad did
+How awful,
+after all
+Daddy did
+{PAGE}
 for him…
 
 --- S24.M022 ---
@@ -298,7 +286,7 @@ that…
 # JP | {R:00}
 About the
 note Tamura
-left…
+left behind…
 {PAGE}
 {R:0F}
 {R:02}
@@ -315,11 +303,12 @@ Remember?
 # JP | それが へんだなって
 # JP | おもってさ・・・
 Tamura wrote
-'Mr Makoto'
-at the end…
+"Mr Makoto"
+at the end?
 {PAGE}
-That seemed
-odd to me…
+I thought
+that was
+strange…
 
 --- S24.M025 ---
 # JP | あのひと ボクのこと
@@ -333,31 +322,31 @@ odd to me…
 # JP | なかったんだ・・・
 He always
 treated me
-like a child
+like a kid.
 {PAGE}
 {R:0F}
 {R:02}
 He never
 called me
-'Mr Makoto'…
+"Mr Makoto"…
 
 --- S24.M026 ---
 # JP | ・・・まあ
 # JP | たいした ことじゃ
 # JP | ないんだけどね・・・
-…Well,
-it's not a
-big deal…
+…Well, it's
+no big
+deal…
 
 --- S24.M027 ---
 # JP | よびかたが いしょでは
 # JP | かわって いた・・・？
 The way he
 addressed
-him was dif-
+him in the
 {PAGE}
-ferent in
-the will…?
+note had
+changed…?
 
 --- S24.M028 ---
 # JP | そんなことが あるのか？
@@ -366,12 +355,13 @@ the will…?
 # JP | この じけんには
 # JP | ふかかいな ことが
 # JP | たくさん ある・・・
-Could that
-really be?…
-Anyway, this
+Would that
+happen…?
+Either way,
 {PAGE}
-case is full
-of oddities…
+this case is
+full of odd-
+ities…
 
 --- S24.M029 ---
 # JP | オーナーの
@@ -382,8 +372,8 @@ of oddities…
 # JP | じさつした こと・・・
 # JP | いしょの ないよう・・・
 The owner's
-seat belt
-knife marks,
+cut safety
+belt…
 {PAGE}
 Tamura's
 suicide…
@@ -397,22 +387,21 @@ the note…
 # JP | おちついて かんがえて
 # JP | みる ひつようが
 # JP | あるな・・・
-The trick of
-the coaster
-is the most
+Strangest is
+the trick on
+the coaster.
 {PAGE}
-strange. I
-must think
+I must think
 it through…
 
 --- S24.M031 ---
 # JP | そう・・・
-Right…
+I see…
 
 --- S24.M032 ---
 # JP | ・・・ん？
 # JP | なんだ これ・・・
-…Hm? What is
+…Hm? What's
 this…?
 
 --- S24.M033 ---
@@ -424,23 +413,21 @@ this…?
 # JP | 1226 1211
 # JP | {PAGE}
 # JP | ・・・ポスターを みよ
-There are
-numbers all
-over it…
+It's covered
+in numbers…
 {PAGE}
 1526 2128 15
 16 2612 1428
 1226 1112
 {PAGE}
-…Look at
-the poster…
+…See the
+posters…
 
 --- S24.M034 ---
 # JP | も もしかして これは
 # JP | なにかの あんごう！？
-M-maybe it's
-some sort of
-code?!
+C-could this
+be a code?!
 
 --- S24.M035 ---
 # JP | じゅうぶん ありえるな
@@ -450,19 +437,17 @@ code?!
 # JP | とにかく ポスターか
 # JP | ・・・たしか コースター
 # JP | のりばで みたな・・・
-It's pretty
-likely… And
-it dropped
-{PAGE}
+Very likely,
+it was lying
 right under
-Tamura.
 {PAGE}
-A poster… I
-think I saw
-one by the
+Tamura. So,
+posters…
+there were
 {PAGE}
-boarding
-area…
+some at the
+coaster
+platform…
 
 --- S24.M036 ---
 # JP | ぼくらの
@@ -511,8 +496,8 @@ FUNKY!
 Hm?
 A code?
 {PAGE}
-Hmph… Could
-it be just a
+Hmph… Isn't
+it just a
 prank?
 
 --- S24.M041 ---
@@ -521,29 +506,29 @@ prank?
 # JP | {PAGE}
 # JP | みょうな ポスターが
 # JP | はって あるんだ
-Just now at
+Earlier, at
 the coaster
-entrance…
+entrance,
 {PAGE}
-There was an
-odd poster.
-Who put such
+there were
+odd posters…
+Who'd make
 
 --- S24.M042 ---
 # JP | だれだ？ あんな
 # JP | センスの ない ポスター
 # JP | ・・・オーナー かな
-a tasteless
-poster up?
+such lame
+posters?
 The owner…?
 
 --- S24.M043 ---
 # JP | あら？ その メモ・・・
 # JP | もしかして これの
 # JP | こと なのかしら？
-Oh? Is that
-note about
-this, maybe?
+Oh? That
+note… Is it
+about this?
 
 --- S24.M044 ---
 # JP | ・・・それと もういちど

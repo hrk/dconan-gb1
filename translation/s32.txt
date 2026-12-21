@@ -309,20 +309,21 @@ everything.
 # JP |  うん ありがとう
 # JP |  それよりも・・・<0A>
 # JP | {R:00}
-My brother
+But Brother
 is good at
-that stuff.
+them.
 {PAGE}
 {R:0F}
 {R:02}
 Ask him?
- Thanks
+ OK, thanks
  Actually…<0A>
 {R:00}
 
 --- S32.M032 ---
 # JP | いいえ
 # JP | どういたしまして
+Not at all!
 You're
 welcome.
 
@@ -334,12 +335,11 @@ welcome.
 # JP | よばれてたのか
 # JP | おねーさん しってる？
 By the way,
-what did Mr.
-Tamura call
+Miss, what
+did Tamura
 {PAGE}
-Makoto? Do
-you know,
-Miss?
+call your
+brother?
 
 --- S32.M034 ---
 # JP | え？ えーっとね・・・
@@ -348,51 +348,51 @@ Miss?
 # JP | {R:00}
 Huh? Um…
  Young sir
- Junior<0A>
+ The heir<0A>
 {R:00}
 
 --- S32.M035 ---
 # JP | たむらさん にいさまの
 # JP | こと いっつも
 # JP | ぼっちゃんて よんでたわ
-Tamura calls
-him 'young
-sir' always.
+Tamura only
+ever said
+"young sir."
 
 --- S32.M036 ---
 # JP | （なるほどね・・・
 # JP |  それで
 # JP |  コドモあつかい か）
 (I see… So
-he's treated
-like a kid)
+treated like
+a kid)
 
 --- S32.M037 ---
 # JP | たむらさんたら
 # JP | にいさまの こと
 # JP | 2だいめって よぶのよ
-That Tamura
-calls him
-'Junior'!
+Tamura calls
+Brother
+"the heir."
 
 --- S32.M038 ---
 # JP | え！？
 # JP | 2だいめ！？
-What?!
-'Junior'?!
+Huh?!
+"The heir"?!
 
 --- S32.M039 ---
 # JP | ・・・なーんて
 # JP | ウソ ウソ
 # JP | じょーだんよ
 …Kidding!
-It's a joke!
+Just a joke!
 
 --- S32.M040 ---
 # JP | （こっ
 # JP |  このひとって・・・）
-(Th-this
-person…)
+(Wh-what is
+with her…)
 
 --- S32.M041 ---
 # JP | はんにんが わかりました

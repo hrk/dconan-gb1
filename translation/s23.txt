@@ -4,20 +4,19 @@
 
 --- S23.M000 ---
 # JP | ほう・・・ それで？
-Hmm… And
+Oh? And
 then?
 
 --- S23.M001 ---
 # JP | な・・・ なにしろ
 # JP | とつぜんの ことで・・・
 # JP | どうしたら いいか・・・
-W-well, it
-happened so
-suddenly…
+W-well…
+It was all
+so sudden…
 {PAGE}
-I didn't
-know what to
-do…
+I don't know
+what to do…
 
 --- S23.M002 ---
 # JP | ・・・へんな はなしだ
@@ -26,14 +25,13 @@ do…
 # JP | {PAGE}
 # JP | どこも いじょう
 # JP | なかったのに・・・
-…Odd. When
+…Weird. When
 we inspected
 the coaster,
 {PAGE}
 nothing was
 wrong with
 it.
-
 
 --- S23.M003 ---
 # JP | ・・・あら ボウヤ
@@ -43,17 +41,16 @@ it.
 # JP | あの おねえさんに
 # JP | おこられるわよ
 # JP | はやく いきなさい
-…Oh, little
-boy. Is it
-ok for you
+…My, little
+boy, should
+you wander
 {PAGE}
-to be here?
-That young
-lady will
+around here?
+Your big sis
+will scold
 {PAGE}
-scold you.
-You'd better
-hurry along.
+you. Run
+along now.
 
 --- S23.M004 ---
 # JP | みずほちゃん・・・
@@ -68,12 +65,12 @@ if it's you,
 you're going
 {PAGE}
 to make me
-angry.
-Besides… who
+snap.
+Besides… the
 {PAGE}
-was checking
+one checking
 the coaster
-with me…?
+with me was
 
 --- S23.M005 ---
 # JP | キミの かれだろう？
@@ -83,17 +80,17 @@ with me…?
 # JP | ・・・しかし キミの
 # JP | オトコの シュミも
 # JP | かわってるよな・・・
-Your man,
+your guy,
 right? If
 something
 {PAGE}
-happened, he
-would never
-keep quiet.
+had been
+wrong, he'd
+speack up.
 {PAGE}
-…But your
-taste in men
-is odd, huh…
+…Your taste
+in men is
+weird, eh…
 
 --- S23.M006 ---
 # JP | おおくぼさん たら
@@ -122,12 +119,11 @@ I got so mad
 …"Aren't you
 the killer?"
 {PAGE}
-…And it was
-so cruel of
-him not to
+…And it's so
+cruel of him
+with no care
 {PAGE}
-consider
-Taeko's
+of Taeko's
 feelings…
 
 --- S23.M008 ---
@@ -138,26 +134,27 @@ feelings…
 # JP | ・・・とうさんは
 # JP | こういうの すごく
 # JP | すき でね・・・
-Games… I've
-not played
-much, but…
+Games, huh…
+I've barely
+played any,
 {PAGE}
-…Father
-loves these
-a lot…
+but… Dad
+loved stuff
+like this…
 
 --- S23.M009 ---
 # JP | ・・・よく てつやして
 # JP | ゲーム してたっけ・・・
-…He'd play
-all night…
+He'd often
+play all
+night long…
 
 --- S23.M010 ---
 # JP | ・・・もう そういう
 # JP | とうさんを みることも
 # JP | ないのか・・・
 …I'll never
-see him like
+see Dad like
 that again…
 
 --- S23.M011 ---
@@ -168,36 +165,36 @@ that again…
 # JP | パパったら いちども
 # JP | わたしに
 # JP | かてなくて・・・
-I used to
-play games
-with Daddy…
+Daddy and I
+often played
+games…
 {PAGE}
-And he could
-never beat
-me…
+He never
+beat me,
+not once…
 
 --- S23.M012 ---
 # JP | こんなことに なるのなら
 # JP | いちどくらい かたせて
 # JP | あげれば よかった・・・
-Had I known…
+Had I known,
 I'd have let
-him win once
+him win…
 
 --- S23.M013 ---
 # JP | ・・・ん？
 # JP | オーナーの せきの
 # JP | セーフティ ガード・・・
 …Hm? The
-owner's seat
-belt…
+safety belt
+on his seat…
 
 --- S23.M014 ---
 # JP | こ これは はものの
 # JP | あと・・・ すると
 # JP | あれは たさつ！？
-T-this is a
-knife mark…
+T-these are
+blade cuts…
 Then was…
 {PAGE}
 …was this a
@@ -216,7 +213,7 @@ an accident,
 the culprit
 {PAGE}
 may be among
-us. I must
+us. Gotta
 tell Uncle.
 {PAGE}
 Maybe I'll
@@ -237,12 +234,11 @@ new command.
 # JP | {PAGE}
 # JP | めを はなした スキに
 # JP | どこへ いったのか・・・
-Hey Conan!
-Have you
+Hey, Conan,
 seen Tamura?
 {PAGE}
-He vanished
-as soon as I
+He slipped
+off when I
 looked away…
 
 --- S23.M018 ---
@@ -259,9 +255,9 @@ Uncle, um…
 # JP | なんだって！？
 # JP | セーフティ ガードに
 # JP | はものの あと！？
-What?! Knife
-marks on the
-seat belt?!
+What?! The
+safety belt
+was cut?!
 
 --- S23.M020 ---
 # JP | フーム・・・
@@ -271,15 +267,15 @@ seat belt?!
 # JP | よし！
 # JP | たむらを さがして
 # JP | じんもん するぞ！
-Hmm…Tamura's
-looking more
+Hmm… Tamura
+looks more
 and more
 {PAGE}
 suspicious.
 Ok! Let's
 find Tamura
 {PAGE}
-and question
+and grill
 him!
 
 --- S23.M021 ---
@@ -288,51 +284,52 @@ T-Tamura!!
 
 --- S23.M022 ---
 # JP | ・・・ピッ ピッ
-…Beep beep
+…<beep beep>
 
 --- S23.M023 ---
 # JP | まて！！ たむら！！
-Wait!!
+Stop!!
 Tamura!!
 
 --- S23.M024 ---
 # JP | おじさん ここから
 # JP | にげられる わけないよ
 # JP | もどるのを まとう
-Uncle, there
-is no way to
-escape from
+Uncle, he
+can't escape
+from here.
 {PAGE}
-here. Let's
-wait until
-he's back.
+Let's wait
+until it's
+back.
 
 --- S23.M025 ---
 # JP | {R:02}
 # JP | ・・・まだかな・・・<00>
 {R:02}
-…Not yet?…<00>
+…Is it back
+yet?…<00>
 
 --- S23.M026 ---
 # JP | {R:02}
 # JP | あ！
 # JP | もどって きた！！
 {R:02}
-Ah! He's
+Ah! It's
 back!!
 
 --- S23.M027 ---
 # JP | ！？
 # JP | たむらが いないぞ！！
-?!
-Tamura's not
-here!!
+!?
+Tamura's
+gone!!
 
 --- S23.M028 ---
 # JP | え！？
 # JP | い いったい どこへ！？
 Huh?!
-Where did
+Wh-where'd
 he go?!
 
 --- S23.M029 ---
@@ -340,30 +337,30 @@ he go?!
 # JP | ぜんいんを あつめて
 # JP | なかに はいるぞ！！
 No idea!!
-Anyway, get
-everyone:
+Round up
+everyone!!
 {PAGE}
-we're going
-inside!!
+We're going
+in!!
 
 --- S23.M030 ---
 # JP | た・・・
 # JP | たむらさん・・・
-T-Tamura…
+T…
+Tamura…
 
 --- S23.M031 ---
 # JP | ど どうやって
 # JP | こんな ところに！？
-H-how did
-he get in
-here?!
+H-how'd he
+get up
+there?!
 
 --- S23.M032 ---
 # JP | ・・・ん？ なんだ？
 # JP | この ヒモは・・・
-…Hm? What
-is this
-string…?
+…Hm? What's
+this string?
 
 --- S23.M033 ---
 # JP | おじさん これ
@@ -373,33 +370,28 @@ string…?
 # JP | よういして コースターに
 # JP | それを ひかせると
 Uncle, this
-is evidence
-of a trap!
+is part of a
+trick.
 {PAGE}
-If you place
-a string on
-the track
-{PAGE}
-and have the
-coaster pull
-it…
+A string set
+on the track
+gets pulled
 
 --- S23.M034 ---
 # JP | しかけが うごくように
 # JP | なってるんだ・・・
 # JP | こった つくりだな
-…it will ac-
-tivate and
-trigger…
+by the cars
+and sets off
+the trick…
 {PAGE}
-Quite an
-elaborate
-setup.
+Pretty elab-
+orate…
 
 --- S23.M035 ---
 # JP | この・・・ おまえは
 # JP | また そうやって・・・
-This… You…
+You…
 There you go
 again…
 
@@ -407,15 +399,17 @@ again…
 # JP | もうりさん！
 # JP | なにか おちてますよ！
 Mr Mouri!
-Something
-fell there!
+Something's
+down here!
 
 --- S23.M037 ---
 # JP | これは・・・
 # JP | たむらの いしょ！？
-Is this…
+This is…
+{PAGE}
 Tamura's
-will?!
+suicide
+note?!
 
 --- S23.M038 ---
 # JP | わたしは オーナーの
@@ -427,15 +421,14 @@ will?!
 # JP | ワイロを おくって
 On orders of
 the owner, I
-was involved
+committed
 {PAGE}
-in illegal
-dealings… to
-acquire this
-{PAGE}
+misdeeds.
+For this
 park's land,
+{PAGE}
 we bribed
-politicians…
+politicians
 
 --- S23.M039 ---
 # JP | むりに こうにゅう
@@ -445,16 +438,16 @@ politicians…
 # JP | うらみを かって
 # JP | おじょうさまにも ケガを
 # JP | させて しまいました
-We acquired
-the land by
-force and
+and forced
+the sale…
+But it bred
 {PAGE}
-this bred
-resentment…
-As a result
+grudges, and
+it led to
+the young
 {PAGE}
-Midori was
-injured too.
+miss getting
+hurt.
 
 --- S23.M040 ---
 # JP | これいじょう つみを
@@ -463,13 +456,13 @@ injured too.
 # JP | {PAGE}
 # JP | オーナーを ころして
 # JP | わたしも しにます
-I don't want
-to commit
-more crimes.
+I can no
+longer add
+to my sins.
 {PAGE}
-I'll kill
+I will kill
 the owner,
-then die.
+then myself.
 
 --- S23.M041 ---
 # JP | あとの ことは
@@ -479,19 +472,20 @@ then die.
 # JP | まことさん・・・
 # JP | おじょうさま・・・
 # JP | もうしわけ ありません
-I leave the
-rest to the
+All else I
+leave to the
 senior staff
 {PAGE}
 Mr Makoto…
-Miss Midori…
-forgive me.
+Young Miss…
+Forgive me.
 
 --- S23.M042 ---
 # JP | フーム・・・
 # JP | じさつ か・・・
 Hmm…
-A suicide…
+Suicide,
+then…
 
 --- S23.M043 ---
 # JP | ふせいの うわさは
@@ -504,25 +498,25 @@ true…
 # JP | おどろいたな・・・
 # JP | まさかとは おもって
 # JP | いたが・・・
-Shocking… I
-suspected as
-much, but…
+Wow… Never
+thought it'd
+be true…
 
 --- S23.M045 ---
 # JP | でも・・・ でも
 # JP | こんな やりかたを
 # JP | しなくても・・・
-But… but he
-didn't have
-to do it…
+But… but
+he didn't
+have to…
 
 --- S23.M046 ---
 # JP | みずほ きにするな
 # JP | こういうことも
 # JP | あるんだ・・・
 Mizuho don't
-let it both-
-er you…
+let it get
+to you…
 {PAGE}
 These things
 happen…
@@ -535,12 +529,11 @@ happen…
 # JP | ・・・とにかく みんなで
 # JP | でぐちを さがして
 Either way,
-we're stuck
-in here.
+we can't get
+out of here.
 {PAGE}
-…Well, let's
-all look for
-an exit.
+So let's all
+find an exit
 
 --- S23.M048 ---
 # JP | けいさつに れんらく
@@ -548,13 +541,12 @@ an exit.
 # JP | {PAGE}
 # JP | みなさんも いろいろ
 # JP | きかれると おもいますよ
-We must call
+and contact
 the police.
-You'll like-
 {PAGE}
-ly face lots
-of questions
-from them.
+Expect to
+be asked a
+lot, folks.
 
 --- S23.M049 ---
 # JP | しかし・・・
@@ -565,12 +557,12 @@ from them.
 # JP | しかけを つくらなくても
 # JP | よさそうなのに・・・
 But… that
-suicide
-seems odd…
+suicide's
+odd somehow…
 {PAGE}
-No need for
-a trap so
-elaborate…
+Why rig up
+something so
+elaborate…?
 
 --- S23.M050 ---
 # JP | ・・・すこし おちついて

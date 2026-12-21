@@ -10,15 +10,14 @@
 # JP | ひねりながら すごい
 # JP | はやさで はしるんですよ
 This is our
-main attrac-
-tion! It
+star attrac-
+tion, see.
 {PAGE}
-twists and
-turns as it
-races
-{PAGE}
+It twists
 through the
-darkness!
+dark at top
+{PAGE}
+speed!
 
 --- S22.M001 ---
 # JP | なにを してるんです？
@@ -30,38 +29,36 @@ go!
 --- S22.M002 ---
 # JP | さあ さあ
 # JP | どうぞ のって ください
-Come! Come!
-Please step
-aboard!
+Come, come!
+All aboard!
 
 --- S22.M003 ---
 # JP | ・・・よし
 # JP | いいぞ たむら
-…Good.
-Go ahead,
-Tamura.
+…All right.
+Go, Tamura.
 
 --- S22.M004 ---
 # JP | はい
 # JP | ・・・ピッ ピッ
-Yes…
-…Beep beep
+Yes, sir.
+<beep beep>
 
 --- S22.M005 ---
 # JP | ほお・・・
 # JP | リモコンで そうさ
 # JP | されるんですか
-Oh… so it's
-remote con-
-trolled?
+Oh? It runs
+by remote
+control?
 
 --- S22.M006 ---
 # JP | ええ わたし せんように
 # JP | とくべつに つくって
 # JP | もらったんです
 Yes, I had
-it made just
-for me.
+it custom-
+made for me.
 
 --- S22.M007 ---
 # JP | ・・・それより もう
@@ -72,24 +69,24 @@ to start!
 
 --- S22.M008 ---
 # JP | わーい！！
-Yay!!
+Yaaay!!
 
 --- S22.M009 ---
 # JP | う うわー！！
-W-whoa!!
+W-waaah!!
 
 --- S22.M010 ---
 # JP | け けっこー
 # JP | すげーじゃ ねーか！！
-W-wow! This
-is awesome!!
+Wh-whoa,
+this rocks!!
 
 --- S22.M011 ---
 # JP | ヒャッホー！！
 # JP | ・・・そういや らんは？
-Yahoo!!
-Hey… where's
-Ran?
+Woo-hoo!!
+…Wait, where
+is Ran?
 
 --- S22.M012 ---
 # JP | ・・・・・・・・・・
@@ -99,50 +96,50 @@ Ran?
 # JP | こえも でない
 # JP | じょうたい か・・・
 # JP | ・・・ん？
-Can't even
-scream, huh?
+She can't
+even scream…
 …Hm?
 
 --- S22.M014 ---
 # JP | うわあああっ！！
-Waaaah!!
+Waaaaaah!!
 
 --- S22.M015 ---
 # JP | あんなに おおげさに
 # JP | さけばなくても
 # JP | いいのに・・・
 No need to
-scream like
-that…
+ham it up
+like that…
 
 --- S22.M016 ---
 # JP | ・・・でも いま
 # JP | みょうな おとが
 # JP | したな・・・
-…But… I just
-heard an odd
-sound…
+…Still, I
+heard a
+weird sound…
 
 --- S22.M017 ---
 # JP | ふう・・・
 # JP | やっと ついたか
-Phew… we fi-
-nally made
-it.
+Phew…
+Made it at
+last.
 
 --- S22.M018 ---
 # JP | ・・・もう おわり？
 # JP | はやいんだね
-…Over al-
-ready? That
-was fast!
+…Over
+already?
+So quick!
 
 --- S22.M019 ---
 # JP | やれ やれ・・・
 # JP | おりると するか
-Good grief…
-Let's get
-off.
+Whew…
+Guess we
+get off now.
 
 --- S22.M020 ---
 # JP | あら？ オーナーは？
@@ -164,12 +161,12 @@ is…
 # JP | た たいへんだ！！
 # JP | オーナーが どこかに
 # JP | ふっとばされた！！
-?! The seat
-belt is
+?! The safe-
+ty belt is
 broken?!
 {PAGE}
-O-oh no! The
-owner was
+O-oh no!!
+He's been
 thrown off!!
 
 --- S22.M023 ---
@@ -209,15 +206,15 @@ the scene.
 # JP | いっしょに きてください
 I'll check
 the owner's
-condition.
+condition,
 {PAGE}
-Anyone with
-knowledge of
-the coaster,
+so would
+anyone who
+knows the
 {PAGE}
-come with
-me.
-
+coaster's
+layout come
+with me?
 
 --- S22.M027 ---
 # JP | ・・・みんな
@@ -227,13 +224,15 @@ me.
 # JP | めの とどかない
 # JP | ところに いっちゃ
 # JP | ダメよ いいわね？
-Everyone, a
-terrible
-thing hap-
+…Everyone,
+something
+awful just
 {PAGE}
-pened… Stay
-where I can
-see you, ok?
+happened, so
+stay where I
+can see you,
+{PAGE}
+okay?
 
 --- S22.M028 ---
 # JP | なるべく ここに いてね
@@ -254,9 +253,9 @@ you're gone…
 # JP | せっかく あそべると
 # JP | おもったのに・・・
 # JP | つまんねーの
-I thought we
-could play…
-Boring!
+Just when we
+got to play…
+What a drag.
 
 --- S22.M030 ---
 # JP | もういっかい くらい
@@ -276,8 +275,8 @@ tion…
 --- S22.M032 ---
 # JP | と・・・ とうさんが
 # JP | ・・・そんな・・・
-F-Father…
-…No way…
+D-Dad…
+This can't…
 
 --- S22.M033 ---
 # JP | ・・・パパ・・・
@@ -286,40 +285,41 @@ F-Father…
 --- S22.M034 ---
 # JP | コナンくん ダメだって
 # JP | いったでしょ？
-Conan…
-I said no,
-didn't I?
+Conan, I
+said no,
+remember?
 
 --- S22.M035 ---
 # JP | なんで こんなことに
 # JP | なったのかしら・・・
-Why did this
-happen…?
+How did it
+come to
+this…?
 
 --- S22.M036 ---
 # JP | きにすること ないわ
 # JP | あれは じこよ
 # JP | だれの せいでも ないわ
-Don't worry
-It was just
-an accident.
+Don't worry.
+It was an
+accident.
 {PAGE}
-Nobody is
-to blame.
+No one's to
+blame.
 
 --- S22.M037 ---
 # JP | そうだと いいけど・・・
 # JP | きがかり なのよ
-I hope so…
-but it still
-worries me.
+I hope so,
+but it
+bothers me…
 
 --- S22.M038 ---
 # JP | ・・・なにが？
 # JP | みずほちゃん あなた
 # JP | だれか うたがってるの？
-…What? Do
-you suspect
+…What does?
+You suspect
 someone?
 
 --- S22.M039 ---
@@ -337,12 +337,12 @@ N-no…
 # JP | まえで かれを わるく
 # JP | いうのは よしてよ
 I know who
-it is you
-suspect…
+you suspect
+already…
 {PAGE}
 …But don't
-speak ill of
-him to me.
+badmouth him
+around me.
 
 --- S22.M041 ---
 # JP | それに あなたの
@@ -352,18 +352,21 @@ him to me.
 # JP | あのひとと おなじく
 # JP | コースターの せいびを
 # JP | してたんだから・・・
-And your man
+And your guy
 is in the
-same boat.
+same boat,
 {PAGE}
-Like him, he
-maintained
-the coaster.
+isn't he? He
+serviced the
+coaster too,
+{PAGE}
+just like
+the other…
 
 --- S22.M042 ---
 # JP | そんな・・・
 # JP | たえこさん・・・
-No…
+That's…
 Taeko…
 
 --- S22.M043 ---
@@ -391,16 +394,16 @@ How'd it go?
 # JP | ああ オーナーは
 # JP | すでに しんでいたよ
 # JP | ・・・ん？
-Yeah, he was
-dead already
+Yeah. He was
+already dead
 …Hm?
 
 --- S22.M048 ---
 # JP | ・・・って コナン！
 # JP | おまえ こんなところまで
 # JP | なにしに きた！？
-…Conan!
-What are you
+…Hey, Conan!
+What're you
 doing here?!
 
 --- S22.M049 ---
@@ -411,20 +414,20 @@ doing here?!
 # JP | となりに すわっていた
 # JP | たむらさんには やまほど
 # JP | きくことが あるからな
-Oh well…I'll
-now question
-Tamura: he
+Never mind…
+Time to
+question
 {PAGE}
-sat beside
-him. I have
-a ton of
+Tamura. He
+sat right
+beside him,
 {PAGE}
-questions
-for him.
+so I've got
+plenty to
+ask him.
 
 --- S22.M050 ---
 # JP | みなさん じゅんびは
 # JP | よろしい ですね？
-Everyone,
-are you
-ready?
+Everyone
+all set?

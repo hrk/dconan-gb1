@@ -13,9 +13,9 @@ About where
 the owner
 was sitting…
 {PAGE}
-there were
-knife marks
-on the belt.
+His safety
+belt bore
+blade marks.
 
 --- S27.M001 ---
 # JP | これを じっこうし
@@ -25,16 +25,13 @@ on the belt.
 # JP | となりに すわっていた
 # JP | たむらさん しか
 # JP | いません
-The only one
-who could do
-it and lead
+Only Tamura,
+seated be-
+side him,
 {PAGE}
-the owner to
-that seat
-was Tamura,
-{PAGE}
-who sat be-
-side him.
+could rig it
+and lead the
+owner there.
 
 --- S27.M002 ---
 # JP | そんなことが できるのは
@@ -63,7 +60,7 @@ Actually,
 Tamura was
 murdered…
 {PAGE}
-…by the true
+…by the real
 culprit.
 
 --- S27.M005 ---
@@ -73,16 +70,16 @@ culprit.
 # JP | オーナーに たいしての
 # JP | うらみが あったんです
 # JP | ・・・たぶん あなたにも
-In addition
-to what he
-wrote in the
+Beyond what
+his note
+said,
 {PAGE}
-will, Tamura
-had a grudge
+Tamura held
+a grudge
 against the
 {PAGE}
 owner… and
-against you
+likely you
 too.
 
 --- S27.M006 ---
@@ -103,7 +100,7 @@ cide… why
 {PAGE}
 build such
 an elaborate
-trap?
+trick?
 
 --- S27.M007 ---
 # JP | おかしいとは
@@ -118,8 +115,8 @@ W-what…!
 --- S27.M009 ---
 # JP | やっぱり
 # JP | あんた だったのか・・・
-So it really
-was you…
+I knew it…
+It was you…
 
 --- S27.M010 ---
 # JP | そう・・・
@@ -128,24 +125,25 @@ was you…
 # JP | {PAGE}
 # JP | この はんこうは
 # JP | ふかのう です！
-Right…
-The man next
-to him alone
+Yes… Only
+Tamura, sit-
+ting beside
 {PAGE}
-could pull
-this off!
+him, could
+have done
+this!
 
 --- S27.M011 ---
 # JP | ち・・・ ちがう！
 # JP | いや・・・ その・・・
 # JP | と とにかく
-N-no!
-I… well…
-A-anyway
+N-no…!
+I mean… uh…
+A-anyway…
 
 --- S27.M012 ---
 # JP | わ わたしは・・・
-I… I…
+I-I…
 
 --- S27.M013 ---
 # JP | みなさん とにかく
@@ -154,10 +152,11 @@ I… I…
 # JP | かれを とりおさえて
 # JP | おきましょう！
 Everyone,
-until police
+until the
+police come,
 {R:0C}
-come, let's
-hold him!
+let's hold
+him down!
 
 --- S27.M014 ---
 # JP | ・・・そのご
@@ -168,11 +167,11 @@ hold him!
 # JP | オレたちは たすけられた
 A guard soon
 noticed the
-secret room,
+locked park.
 {PAGE}
-police came,
-and we were
-rescued.
+The police
+came and
+rescued us.
 
 --- S27.M015 ---
 # JP | たむらは けいさつに
@@ -180,7 +179,7 @@ rescued.
 # JP | して いたが・・・
 Tamura was
 arrested and
-jailed, but
+jailed, but…
 
 --- S27.M016 ---
 # JP | たむらは しんだよ
@@ -189,13 +188,12 @@ jailed, but
 # JP | たむらが じょうびやくと
 # JP | して のんでいた
 # JP | いぐすりの ひとつに
-Tamura died
-in prison,
-you know.
+Tamura died…
+in prison.
 {PAGE}
 One of the
-pills Tamura
-took daily
+stomach meds
+he always
 
 --- S27.M017 ---
 # JP | せいさんカリが
@@ -205,18 +203,19 @@ took daily
 # JP | じさつか たさつか・・・
 # JP | ほんぶでも もんだいに
 # JP | なっている ところだよ
-was laced
-with cyanide
+took was
+laced with
+cyanide.
 {PAGE}
 Suicide or
-murder? HQ
-is debating.
+murder… HQ's
+debating it.
 
 --- S27.M018 ---
 # JP | ・・・たむらは
 # JP | ころされたのか・・・？
 # JP | {R:00}
-…Was he
+…Was Tamura
 murdered…?
 {R:00}
 
@@ -229,28 +228,28 @@ What?!
 # JP | このコが はんにんだ
 # JP | なんて いうのよ！
 Then why say
-this kid is
-the culprit!
+this kid's
+guilty?!
 
 --- S27.M021 ---
 # JP | それは・・・
 # JP | わたしの カン です！
-That…
-is my hunch!
+That's…
+my gut!
 
 --- S27.M022 ---
 # JP | ふ・・・
 # JP | ふざけるなっ！！
-Don't mess
-with me!!
+D-don't mess
+with us!!
 
 --- S27.M023 ---
 # JP | やっぱりな・・・
 # JP | なんで オレ こんなこと
 # JP | いっちゃったんだろ・・・<00>
-I knew it…
-Why'd I say
-that…<00>
+Figures…
+Why'd I even
+say that…<00>
 
 --- S27.M024 ---
 # JP | よーし いつもどおり
@@ -258,8 +257,8 @@ that…<00>
 # JP | {R:0F}
 # JP | {R:02}
 # JP | ・・・え！？
-Nap time for
-Uncle…
+Ok! Nap time
+for Uncle…
 {R:0F}
 {R:02}
 …Huh?!
@@ -268,13 +267,15 @@ Uncle…
 # JP | ハッハッハ！
 # JP | そういう ことか！
 Ha ha ha!
-I see now!
+So that's
+how it is!
 
 --- S27.M026 ---
 # JP | はんにんは
 # JP | {R:08}
 # JP |  あなただ！
-It's you,
+The culprit
+is you…
 {R:08}
 !
 
@@ -294,25 +295,25 @@ At first I
 suspected
 Tamura…
 {PAGE}
-Thinking
-again, you,
-a staffer,
+But thinking
+more: you, a
+staff member
 
 --- S27.M029 ---
 # JP | なかの ことも
 # JP | よく しっている！！
 # JP | そうでしょう！？
 know the
-inside too!!
-Right?!
+ride well!!
+Am I Right?!
 
 --- S27.M030 ---
 # JP | と いうわけで
 # JP | わたしたちを ここから
 # JP | だして もらいましょう！
-So, let us
-out of here,
-please!
+So, kindly
+let us out
+of here!
 
 --- S27.M031 ---
 # JP | ふざけんなよ！！
@@ -321,13 +322,12 @@ please!
 # JP | {PAGE}
 # JP | しょうこが あるのかよ
 # JP | しょうこが！！
-Don't joke!!
+Screw that!!
 Some great
 detective!
 {PAGE}
-Do you have
-any proof?!
-Proof!!
+Got proof?
+Huh? Proof?!
 
 --- S27.M032 ---
 # JP | じょうだん でしょ！？
@@ -339,7 +339,8 @@ proof?!
 
 --- S27.M033 ---
 # JP | ・・・その しょうこは？
-…Proof?
+…And your
+proof?
 
 --- S27.M034 ---
 # JP | ・・・あの
@@ -348,12 +349,12 @@ proof?!
 # JP | なにか しょうこが
 # JP | あって そういうこと
 # JP | おっしゃってるんですか？
-…Um, Mr.
-Mouri?
+Um…
+Mr Mouri?
 {PAGE}
 Do you have
-proof for
-that claim?
+any proof
+for that?
 
 --- S27.M035 ---
 # JP | しょうこ・・・？
@@ -363,51 +364,54 @@ that claim?
 # JP | めいたんてい
 # JP | もうり こごろうの
 # JP | なに かけて
-Proof…?
-Well, if you
-insist…
+Proof…? Hmm…
+If you in-
+sist… on my
 {PAGE}
-On the honor
-of Kogoro
-Mouri…
+honor as the
+great detec-
+tive Mouri…
 
 --- S27.M036 ---
 # JP | かならずや しょうこを
 # JP | あげて みせましょう！
 # JP | ハッハッハ！！
-I'll surely
-show proof!
+I swear I'll
+find proof!
 Ha ha ha!!
 
 --- S27.M037 ---
 # JP | お・・・ おっちゃん
 # JP | だいじょうぶ かよ
 U-Uncle…
-Are you OK?
+You sure
+about this?
 
 --- S27.M038 ---
 # JP | ・・・でも
 # JP | しょうこ か・・・
-…Proof,
-huh…
+…Still,
+proof, huh…
 
 --- S27.M039 ---
 # JP | な なんだ！？
 # JP | いまの おとは！！
-W-what?!
-That noise!!
+Wh-what?!
+What was
+that noise?!
 
 --- S27.M040 ---
 # JP | いまのは コースターの
 # JP | おと！？ い・・・
 # JP | いったい だれが！？
-That's the
+That was the
 coaster?!
-Who is it?!
+Wh-who…?!
 
 --- S27.M041 ---
 # JP | な・・・ なんだって！？<00>
-W-what?!<00>
+Wh…
+What?!<00>
 
 --- S27.M042 ---
 # JP | どうして！？
@@ -419,10 +423,10 @@ Why?!
 # JP | {PAGE}
 # JP | じつは わたしにも
 # JP | わかりません！！
-'Why?' you
-asked, huh?
+"Why?" you
+ask…
 {PAGE}
-Honestly, I
+Truth is, I
 don't know!!
 
 --- S27.M044 ---
@@ -433,18 +437,21 @@ don't know!!
 # JP | た・・・ たむらさんが
 # JP | コースターの なかで
 # JP | くびを つって・・・！！
-T-terrible!!
+Th-this is
+bad!!
 {PAGE}
 {R:0F}
 {R:04}
-Tamura hung
-himself in
-the coaster!
+T-Tamura's
+hung himself
+inside the
+{PAGE}
+coaster!
 
 --- S27.M045 ---
 # JP | ・・・これは あなたが
 # JP | たむらさんに しじ した
 # JP | ことじゃ ないんですか？
-…Didn't you
-order Tamura
-to do this?
+…And wasn't
+it you who
+ordered him?

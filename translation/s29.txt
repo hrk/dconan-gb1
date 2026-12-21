@@ -8,7 +8,7 @@ What?!
 
 --- S29.M001 ---
 # JP | と とうさんが！？
-F-Father?!
+D-Dad?!
 
 --- S29.M002 ---
 # JP | こんかいの じけんは
@@ -21,15 +21,16 @@ F-Father?!
 # JP | したいを かくにんすれば
 # JP | わかる ことです
 All of this
-is <08>
+was <08>
 's
 staged act.
 {PAGE}
-Check again
-<08>
-'s
-{R:01}
-body to see.
+Examine his
+body again,
+and it'll
+{PAGE}
+become
+clear.
 
 --- S29.M003 ---
 # JP | さあ！ しらべて
@@ -84,7 +85,7 @@ responsible…<00>
 Much remains
 unclear…
 {R:0C}
-Why did they
+Why did you
 do this…?
 
 --- S29.M007 ---
@@ -132,22 +133,18 @@ proof?!
 # JP | ふざけるのも
 # JP | いいかげんに してよ！！
 You're just
-randomly ac-
-cusing some-
+accusing at
+random!
 {PAGE}
-one!
-What a great
+Some great
 detective!!
-{PAGE}
-Stop this
-ridiculous
-act!!
+Cut it ou!!
 
 --- S29.M011 ---
 # JP | （うわ・・・ そーとー
 # JP |  おこってるな・・・
 # JP |  えんぎ なのか？）
-(Whoa… so
+(Whoa… she's
 angry… Is it
 an act?)
 
@@ -155,19 +152,17 @@ an act?)
 # JP | と とにかく
 # JP | あとは けいさつで
 # JP | はなしを・・・
-W-we'll dis-
-cuss the
-rest with
-{PAGE}
+A-anyway,
+save it for
 the police…
 
 --- S29.M013 ---
 # JP | すきに すれば！？
 # JP | どこにでも いって
 # JP | あげるわよ！！
-Do as you
-like?! I'll
-go anywhere!
+Fine by me!!
+I'll go
+anywhere!!
 
 --- S29.M014 ---
 # JP | ふう・・・
@@ -182,11 +177,8 @@ detective
 you are…
 {PAGE}
 Say that
-again… who
-are you
-{PAGE}
-calling the
-culprit?!
+again… who's
+the culprit?
 
 --- S29.M015 ---
 # JP | と・・・ とにかく
@@ -198,13 +190,12 @@ the police…
 # JP | ・・・すきに しろ
 # JP | オレは やってない
 # JP | しらべれば わかることだ
-…Do as you
-please. It
-wasn't me.
+…Suit your-
+self. Wasn't
+me. Look
 {PAGE}
-You'll find
-out if you
-investigate.
+into it and
+you'll see.
 
 --- S29.M017 ---
 # JP | もうりさん・・・
@@ -225,11 +216,10 @@ saying?
 # JP | ええ・・・ あとは
 # JP | けいさつで はなしを
 # JP | して もらえますか？
-Yes… could
-we discuss
-the rest
+Yes… would
+you tell the
+rest to the
 {PAGE}
-with the
 police?
 
 --- S29.M019 ---
@@ -240,17 +230,16 @@ police?
 # JP | ・・・まあ いいわ
 # JP | けいさつが きちんと
 # JP | しらべて くれる ハズね
-But I… All I
-can say is
-that I don't
+But I… I can
+only say I
+don't know…
 {PAGE}
-know any-
-thing… Well,
-fine. The
+Well, fine.
+The police
+will inves-
 {PAGE}
-police will
-investigate
-properly.
+tigate
+properly.l
 
 --- S29.M020 ---
 # JP | ただ・・・ わたし
@@ -422,7 +411,7 @@ explain 'em,
 # JP | オーナーを ころさせた
 You forged
 Tamura's
-will while
+note while
 {PAGE}
 using its
 contents to
@@ -440,28 +429,24 @@ owner.
 # JP | コースターの トリックの
 # JP | おかげ ですよ
 I realized
-the suicide
+his suicide
 was actually
 {PAGE}
 murder due
 to the over-
 ly elaborate
 {PAGE}
-trick.
+trick. It'd
+take someone
+who knows a
 
 --- S29.M035 ---
 # JP | ああいう しかけは
 # JP | よほど コースターに
 # JP | くわしく なければ・・・
-You'd have
-to know an
-awful lot
-{PAGE}
-about coast-
-ers to de-
-vise such a
-{PAGE}
-trick.
+lot about
+coasters to
+devise it.
 
 --- S29.M036 ---
 # JP | めいたんていさん・・・
@@ -486,10 +471,8 @@ to make me
 the culprit…
 {PAGE}
 then bring
-me at least
-one piece of
-{PAGE}
-evidence!
+me some
+proof!
 
 --- S29.M038 ---
 # JP | しょうこは ありますよ
