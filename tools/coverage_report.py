@@ -6,6 +6,7 @@
     python3 coverage_report.py --missing --stream 24 # only stream 24
     python3 coverage_report.py --pending             # list messages seen in play but not revised yet
     python3 coverage_report.py --show S24M003        # print the English text of one id
+    python3 coverage_report.py --missing-and-pending # append a table of not-seen ids that lack a revision
 
 Defaults: --translation translation  --coverage translation-coverage.txt  --revised translation-revised.txt
 translation-coverage.txt = messages met while playing (written by dualPyBoy.py).
@@ -76,6 +77,8 @@ def main():
                     help="file of manually revised ids (SnnMnnn per line; missing file = empty)")
     ap.add_argument("--pending", action="store_true", help="list messages seen but not revised yet")
     ap.add_argument("--missing", action="store_true", help="list messages not seen yet")
+    ap.add_argument("--missing-and-pending", action="store_true",
+                    help="append a table of all ids not seen yet and not revised, sorted by id")
     ap.add_argument("--stream", type=int, help="restrict to one stream")
     ap.add_argument("--all", action="store_true", help="count control-only messages too")
     ap.add_argument("--show", metavar="SnnMnnn", help="print the translation of one message")
@@ -146,6 +149,25 @@ def main():
     if early:
         print("note: %d revised message(s) are not in the coverage file (revised without being logged): %s" % (
             len(early), ", ".join("S%02dM%03d" % k for k in early[:10]) + (" ..." if len(early) > 10 else "")))
+    if a.missing_and_pending:
+        print_missing_table(msgs, sorted(k for k in counted - seen - revised
+                                         if a.stream is None or k[0] == a.stream))
+
+
+def print_missing_table(msgs, keys, width=60):
+    """Table of ids (not seen, not revised) with a one-line preview of the English text."""
+    print()
+    print("not seen and not revised: %d message(s)" % len(keys))
+    if not keys:
+        return
+    print("%-8s | %s" % ("id", "text"))
+    print("-" * 9 + "+" + "-" * (width + 2))
+    for k in keys:
+        text = " ".join(l.strip() for l in msgs[k]
+                        if not (l.startswith("{") and not re.match(r"\{[0-9A-F]{2}\}", l)))
+        if len(text) > width:
+            text = text[:width - 1] + "…"
+        print("S%02dM%03d  | %s" % (k[0], k[1], text))
 
 
 if __name__ == "__main__":
