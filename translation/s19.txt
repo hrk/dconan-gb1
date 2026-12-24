@@ -160,8 +160,8 @@ W-why?!
 # JP | どうして！？ そのひとが
 # JP | しんでるって いったの
 # JP | コナンくん でしょ！？
-Why?!
-You said
+Why?! But
+you said
 they died?!
 
 --- S19.M021 ---
@@ -174,20 +174,21 @@ they died?!
 # JP | は！
 # JP | しんだふりを してるのさ
 Yeah… But
-we were
-totally had.
+we were all
+fooled.
 {PAGE}
-Still alive:
 {R:08}
-!
-Playing dead
+'s
+still alive,
+faking it!
 
 --- S19.M022 ---
 # JP | さあ みんなで
 # JP | {R:08}
 # JP | を
 # JP | つかまえようぜ！
-Let's catch
+C'mon, let's
+catch
 {R:08}
 !
 
@@ -199,12 +200,13 @@ Let's catch
 # JP | しかたなく おっちゃんに
 # JP | わけを はなしたが
 # JP | わらいとばされた
-…Then Ran
-caught us…
+…But then
+Ran caught
+us…
 {PAGE}
-We told him,
-but he just
-laughed.
+We told
+Uncle, but
+he laughed.
 
 --- S19.M024 ---
 # JP | そのうち みっしつに
@@ -215,7 +217,7 @@ laughed.
 # JP | たすけられたが
 A guard soon
 noticed the
-secret room,
+locked park.,
 {PAGE}
 They called
 the police,
@@ -229,11 +231,12 @@ rescuing us,
 # JP | めいきゅういりと
 # JP | なった・・・<00>
 but no body
-was found in
-the case,
+was ever
+found, and
 {PAGE}
-In the end,
-cold case…<00>
+the case
+remained
+unsolved…<00>
 
 --- S19.M026 ---
 # JP | たむらさん・・・
@@ -251,9 +254,9 @@ Huh?
 # JP | とぼけんなよ
 # JP | あんたが はんにん
 # JP | なんだろ？
-Don't play
-dumb! You're
-the culprit!
+Quit playing
+dumb. It was
+you, right?
 
 --- S19.M029 ---
 # JP | ぼうやたち
@@ -263,27 +266,31 @@ the culprit!
 # JP | ・・・でも しょうこも
 # JP | ないのに はんにんに
 # JP | されちゃ たまらんなあ
-Playing
-detective,
-boys? Fun!
+Playing de-
+tective,
+little ones?
 {PAGE}
-…But being
-accused with
-no proof?
+How fun.
+…But I'd
+rather not
+{PAGE}
+be accused
+without any
+proof.
 
 --- S19.M030 ---
 # JP | それに おじさんは いま
 # JP | いそがしいんだ
 # JP | じゃま しないで おくれ
 Besides, I'm
-busy now, so
-leave me be.
+busy now.
+Off you go.
 
 --- S19.M031 ---
 # JP | （チッ・・・
 # JP |  しょうこ か・・・）
 (Tch…
-Proof…)
+Proof, huh…)
 
 --- S19.M032 ---
 # JP | はんにんは
@@ -297,14 +304,15 @@ You did it!
 
 --- S19.M033 ---
 # JP | もう あきらめろ！
-Give up now!
+Give it up
+already!
 
 --- S19.M034 ---
 # JP | かんねんして
 # JP | じしゅ して ください！
-Give up and
-confess,
-please!
+Please give
+up and turn
+yourself in!
 
 --- S19.M035 ---
 # JP | わたしたちが
@@ -315,7 +323,7 @@ you escape!
 --- S19.M036 ---
 # JP | ふう・・・
 # JP | なんなんだ？ こいつら
-Sigh…
+Sheesh…
 What's with
 these kids?
 
@@ -324,24 +332,27 @@ these kids?
 # JP | たんてい ゴッコでも
 # JP | はやってるんじゃ ねーか
 Who knows…
-Maybe it's a
-sleuth fad?
+Playing de-
+tective must
+{PAGE}
+be the new
+craze.
 
 --- S19.M038 ---
 # JP | おい・・・
 # JP | コドモは おとなしく
 # JP | ホールに もどってろよ
-Hey… Kids,
-head back to
-the hall.
+Hey… Back to
+the Hall and
+sit tight.
 
 --- S19.M039 ---
 # JP | オレたちが
 # JP | つれてって やるよ
 # JP | ほら！
-We'll lead
+We'll take
 you there,
-come on!
+c'mon!
 
 --- S19.M040 ---
 # JP | ねえ はんにんは

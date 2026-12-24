@@ -64,7 +64,7 @@ ticed the
 # JP | じけんは たむらさんが
 # JP | はんにんと され
 # JP | かいけつ した・・・<00>
-locked doors
+locked park
 and called
 the police.
 {PAGE}

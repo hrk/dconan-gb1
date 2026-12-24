@@ -50,10 +50,10 @@ down Tamura
 as he raged.
 {PAGE}
 Eventually,
-the guards
+a guard
 noticed the
 {PAGE}
-locked doors
+locked park
 and called
 the police.
 
@@ -202,10 +202,10 @@ soon enough.
 # JP | みっしつに きづいて
 # JP | けいさつを よんでくれた
 Eventually,
-the guards
+a guard
 noticed the
 {PAGE}
-locked doors
+locked park
 and called
 the police.
 
