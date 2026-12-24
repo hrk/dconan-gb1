@@ -258,7 +258,7 @@ lost too!
 
 --- S13.M017 ---
 # JP | たからばこが ある・・・
-A treasure
+There's a
 chest…
 
 --- S13.M018 ---

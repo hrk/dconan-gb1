@@ -336,7 +336,7 @@ to me!
 # JP | {PAGE}
 # JP | はやく みんなの
 # JP | ところに もどれ！
-…Yosu again!
+…You again!
 {PAGE}
 Get back to
 the others,

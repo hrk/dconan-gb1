@@ -276,8 +276,8 @@ tive.
 # JP | って オーナーは
 # JP | もう しんでるぞ
 It's you…
-The owner is
-dead!
+…Wait, the
+owner died!
 
 --- S08.M024 ---
 # JP | ・・・・・・・・・・
@@ -356,12 +356,15 @@ No way!!
 # JP | なかだ
 …You and
 {R:0E}
- made
-this plan.
+ both
+planned it.
 {PAGE}
-Most dubious
-is in the
-wheelchair.
+What's sus-
+picious is
+the inside
+{PAGE}
+of that
+wheelchair!
 
 --- S08.M035 ---
 # JP | （・・・まてよ あんな
@@ -372,12 +375,12 @@ wheelchair.
 # JP |  くむには じかんが
 # JP |  かかりすぎる・・・）
 (…Wait. If
- it was put
- there…)
+it was hid-
+den there…)
 {PAGE}
-(Assembling
- it takes
- too long)
+(rebuilding
+it would
+take ages…)
 
 --- S08.M036 ---
 # JP | ごめんなさい
@@ -385,7 +388,7 @@ wheelchair.
 # JP | ナシに して！
 Sorry!
 Forget what
-I said!
+I just said!
 
 --- S08.M037 ---
 # JP | このあと オレたちは
@@ -403,7 +406,7 @@ police saved
 us, but…
 {PAGE}
 Uncle lost
-face for
+all face for
 a while…
 {PAGE}
 …Sorry,
@@ -415,9 +418,9 @@ Uncle…<00>
 # JP | でてきなさい！
 # JP | {PAGE}
 # JP | ・・・・・・・・・・
-Hiding is
-useless! Now
-come out!
+Hiding won't
+help. Come
+out quietly!
 {PAGE}
 …………………………
 
@@ -438,11 +441,11 @@ What is it?!
 # JP | おとこの ひとの
 # JP | したいが・・・！！
 Dad! It's
-awful!
+terrible!
 {PAGE}
-J-just now,
-a man's body
-was there!!
+Th-there's a
+man's body
+over there!!
 
 --- S08.M042 ---
 # JP | な なんだって！？<00>
@@ -455,17 +458,17 @@ What?!
 --- S08.M044 ---
 # JP | つまり
 # JP | こういうこと ですよ
-In other
-words, it's
-like this.
+So here's
+how it goes.
 
 --- S08.M045 ---
 # JP | じつは <08>
 # JP | は
 # JP | いきて いるんですよ
-Yes, <08>
+No, <08>
 {R:01}
-is alive!
+is actually
+alive!
 
 --- S08.M046 ---
 # JP | さあ でてきて
@@ -554,9 +557,9 @@ prit…<00>
 # JP | そうだよ！ オーナー
 # JP | だけは かんぺきに
 # JP | しんでたじゃ ねーか！<00>
-Right! Only
-the owner
-truly died!<00>
+Right! The
+owner was
+surely dead!<00>
 
 --- S08.M053 ---
 # JP | し しんでる！！
@@ -568,8 +571,8 @@ D-dead!!
 # JP | {R:0F}
 # JP | {R:02}
 # JP | ・・・？
-The vanished
-block…
+The missing
+block's the-
 {R:0F}
 {R:02}
 …?

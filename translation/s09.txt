@@ -20,63 +20,69 @@ completely
 fooled!
 {PAGE}
 You told of
-the scaffold
+the block
 to someone,
 
 --- S09.M002 ---
 # JP | わんりょくが なくとも
 # JP | ころせる しゅだんを
 # JP | ようい したのでは？
-and found a
-way to kill
-though weak?
+giving them
+a way to
+kill even if
+{PAGE}
+they lacked
+strength,
+didn't you?
 
 --- S09.M003 ---
 # JP | なに いってる！！
 # JP | オレが・・・ みずほを
 # JP | ころせる わけがない！！
-What're you
-saying!! Me,
-hurt Mizuho?
-{PAGE}
-Never!!
+Nonsense!!
+Me… kill
+Mizuho?!
 
 --- S09.M004 ---
 # JP | れんあいの もつれは
 # JP | じゅうぶん どうきに
 # JP | なりますよ
-Love tangles
-are motive
-enough.
+Love trouble
+makes a fine
+motive.
 
 --- S09.M005 ---
 # JP | いいかげんに しろ！！
 # JP | しょうこも ないのに
 # JP | ふざけたこと いうな！！
 Cut it out!!
-No evidence,
-don't joke!!
+Don't spout
+nonsense!
+{PAGE}
+You have no
+proof!!
 
 --- S09.M006 ---
 # JP | （しょうこ・・・
 # JP |  そういえば ないな）
-(Evidence…
- Right, we
- have none)
+(Evidence… I
+don't have
+any, right.)
 
 --- S09.M007 ---
 # JP | この たいへんな ときに
 # JP | つまらん じょうだんを
 # JP | いうなよ！！
-At a time
-like this,
-no jokes!!
+This is no
+time for bad
+jokes!!
 
 --- S09.M008 ---
 # JP | しまった！！
 # JP | はりが ねー！！
-Uh-oh!!
-No needles!!
+Damn
+I'm out of
+needles!!
 
 --- S09.M009 ---
 # JP | やっと わかりましたよ

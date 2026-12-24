@@ -405,7 +405,8 @@ that way.
 --- S05.M039 ---
 # JP | カラクリは こうです
 Here's how
-it was done…
+the trick
+worked.
 
 --- S05.M040 ---
 # JP | ここまでは すいり
@@ -413,7 +414,7 @@ it was done…
 # JP | わからない なぞが ある
 I deduced
 this much,
-but more
+but other
 {PAGE}
 mysteries
 remain…

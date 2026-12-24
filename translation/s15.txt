@@ -72,9 +72,13 @@ go and see!
 # JP | なんだよ コナン
 # JP | なぞが とけないから
 # JP | おとなに たよるのか？
-Hey Conan,
-stumped, so
-need adults?
+What, Conan?
+Can't solve
+the riddle,
+{PAGE}
+so you run
+to the
+adults?
 
 --- S15.M009 ---
 # JP | メモが
@@ -94,16 +98,16 @@ these here!!
 # JP | ざんねん でした！？
 # JP | なんで こんなもん
 # JP | おいとくんだよ！？
-'Too bad?!'
-Why put this
-here?!
+"Too bad"?!
+Why leave
+this here?!
 
 --- S15.M012 ---
 # JP | くるのが はやいだと！？
 # JP | ふざけやがって！！
-'Too soon?!'
-Quit messing
-with us!!
+"Too soon"?!
+Are you
+kidding me?!
 
 --- S15.M013 ---
 # JP | メモが はさまってる
@@ -307,9 +311,9 @@ your worth…?
 # JP | おい コナン
 # JP | あんまり ウロウロ
 # JP | するんじゃ ねーぞ
-Hey Conan,
-don't wander
-off, OK?
+Hey, Conan!
+Don't wander
+around!
 
 --- S15.M036 ---
 # JP | ちょっと きくけど・・・
@@ -319,20 +323,21 @@ off, OK?
 # JP | あの きつそーな
 # JP | おねーちゃんだよ・・・
 # JP | おぼえてるかな？
-Say, did you
-see Taeko?
+Quick ques-
+tion… Seen
+Taeko?
 {PAGE}
-The stern
-woman. You
-remember?
+That stern-
+looking gal…
+Remember?
 
 --- S15.M037 ---
 # JP | みかけたら オレの
 # JP | ところへ くるように
 # JP | いっておいて くれよ
-Spot her?
-Tell her to
-come to me.
+If you see
+her, send
+her to me.
 
 --- S15.M038 ---
 # JP | ・・・たむらさん
@@ -342,11 +347,12 @@ come to me.
 # JP | いったい なにを
 # JP | なくしたんだ？
 …Is Tamura
-still on his
-search…?
+still look-
+ing for
 {PAGE}
-What was it
-he lost?
+something…?
+What did he
+lose?
 
 --- S15.M039 ---
 # JP | このあと みんなで
@@ -358,11 +364,13 @@ he lost?
 # JP | のこったら？
 Everyone's
 off to look
-for an exit.
+for an exit…
 {PAGE}
 I'm staying
-here. Maybe
-you can too?
+here, so why
+don't you
+{PAGE}
+stay too?
 
 --- S15.M040 ---
 # JP | ・・・はしごが！？
@@ -472,6 +480,9 @@ new command!
 # JP | ひだりかどの こべやにて
 # JP | さいごに まつもの あり
 # JP | ・・・
-Left corner
-small room:
-something…
+In the small
+corner room
+{PAGE}
+on the left
+lies what
+awaits last…

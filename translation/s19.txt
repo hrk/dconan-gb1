@@ -10,7 +10,7 @@ did it!
 --- S19.M001 ---
 # JP | ええっ！？
 # JP | もう わかったのかよ！？
-What?! You
+Whaaat?! You
 figured it
 out already?
 
@@ -23,8 +23,9 @@ Amazing!!
 --- S19.M003 ---
 # JP | い・・・ いったい
 # JP | だれ なんですか！？
-W-who could
-it be?!
+Wh… Who
+could it
+be?!
 
 --- S19.M004 ---
 # JP | はんにんは
@@ -40,15 +41,15 @@ Nobody else!
 # JP | そーだったのか！
 # JP | なら はやいとこ
 # JP | つかまえよーぜ！
-I see! Let's
-grab 'em
-quickly!
+Whoa! Then
+let's nab
+'em, quick!
 
 --- S19.M006 ---
 # JP | ねえ ねえ
 # JP | どーして わかったの？
-Hey, hey,
-how'd you
+Hey, hey…
+How'd you
 know?
 
 --- S19.M007 ---
@@ -65,23 +66,23 @@ evidence?
 --- S19.M009 ---
 # JP | ・・・は？
 # JP | えーっと・・・
-…Huh?
-Um…
+…Wha?
+Um, well…
 
 --- S19.M010 ---
 # JP | ・・・おい コナン
 # JP | まさか・・・
-…Conan…
+…Hey, Conan…
 Don't tell
-me you…
+me…
 
 --- S19.M011 ---
 # JP | じょーだん でした！
 # JP | ・・・なんて
 # JP | いうんじゃ・・・
-'Kidding!'
-…You won't
-say that…
+…you'll say
+"Just
+kidding!"…?
 
 --- S19.M012 ---
 # JP | ハ・・・
@@ -96,8 +97,8 @@ Busted?
 # JP | うっそー！！
 # JP | しんじらんない
 # JP | コナンくん！！
-No way!!
-Unbelievable
+No way!! Un-
+believable,
 Conan!!
 
 --- S19.M014 ---
@@ -106,7 +107,7 @@ Conan!!
 # JP | じょーだん なんだよ！！
 Waah!!
 Sorry!! Just
-a joke!!
+kidding!!
 
 --- S19.M015 ---
 # JP | ・・・このあと オレは
@@ -115,13 +116,13 @@ a joke!!
 # JP | {PAGE}
 # JP | あとで けいさつに
 # JP | たすけられて からも
-…Then they
-beat me up
-good…
+…After that,
+they beat me
+up good…
 {PAGE}
 Even after
 the police
-saved us…
+rescued us…
 
 --- S19.M016 ---
 # JP | しばらく みんなに
@@ -132,10 +133,10 @@ saved us…
 # JP | だったのに・・・<00>
 Nobody would
 talk to me
-for a bit…
+for a while…
 {PAGE}
-It was only
-a joke…<00>
+And it was
+just a joke…<00>
 
 --- S19.M017 ---
 # JP | はんにんが わかったぞ！
