@@ -5,8 +5,21 @@ the very first Detective Conan video game, released on December 27th, 1996 for t
 
 I've been a long fan of the franchise, having started reading the manga in august 1998! This is a present to all worldwide fans!
 
+![The original plus the translation running on its grand-nephew](dconan-gb1-en.jpg)
+
 ## Current status
 The translation is **complete** and the game is **100% playable, start to end(s)**.
+
+### Screenshots
+
+![The title screen](screenshots/01_titlescreen.png)
+![The opening menu](screenshots/02_menu.png)
+![Everything starts from an invitation…](screenshots/03_intro.png)
+![The not-so-useful map](screenshots/04_map.png)
+![Translated case title screen](screenshots/05_doors.png)
+![The ACCUSE screen. Who's the culprit?](screenshots/06_accuse.png)
+![The soccer ball might really prove useful…](screenshots/07_soccerball.png)
+![The results screen with the RANK (depends only on time)](screenshots/08_results.png)
 
 ## Project contents
 
