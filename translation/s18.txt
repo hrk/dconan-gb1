@@ -301,7 +301,7 @@ knowing it
 {PAGE}
 well means…
  Aide too…
- A target<0A>
+ Targeted<0A>
 {R:00}
 
 --- S18.M020 ---
