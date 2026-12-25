@@ -3,9 +3,9 @@
 This is an unofficial English fan translation of **名探偵コナン 地下遊園地殺人事件** (*Meitantei Conan: Chika Yuuenchi Satsujin Jiken*, "The Underground Amusement Park Murder Case"),
 the very first Detective Conan video game, released on December 27th, 1996 for the Game Boy, with Super Game Boy support, by Bandai / Shogakukan.
 
-I've been a long fan of the franchise, having started reading the manga in august 1998! This is a present to all worldwide fans!
+I've been a longtime fan of the franchise, having started reading the manga in August 1998! This is a present to all worldwide fans!
 
-![The original plus the translation running on its grand-nephew](dconan-gb1-en.jpg)
+![The original cartridge running on a Game Boy plus the translation running on its grand-nephew, a New Nintendo 2DS XL](dconan-gb1-en.jpg)
 
 ## Current status
 The translation is **complete** and the game is **100% playable, start to end(s)**.
@@ -51,7 +51,7 @@ The header checksums are fixed by the patch.
 3. Play on an emulator or flash cart.
 
 ### Compatibility
-The translation was developed and playtested in a custom-wrapped **PyBoy** emulator, with everythig working 100%. The same resuls were observed with **GameYob v0.5.2** (Nintendo DS), **mGBA** (New Nintendo 2DS XL) and **Pizza Boy C** (Android).
+The translation was developed and playtested in a custom-wrapped **PyBoy** emulator, with everything working 100%. The same results were observed with **GameYob v0.5.2** (Nintendo DS), **mGBA** (New Nintendo 2DS XL) and **Pizza Boy C** (Android).
 
 Other accurate Game Boy emulators should work but are untested.
 
@@ -59,9 +59,9 @@ Some test runs were made on **Jagoomba Color v0.5** (built into SuperFW firmware
 
 ## What is translated
 
-* All dialogue: every story message in the 37 script streams (1544 of 1565 messages; the other 21 contain only control codes). Speaker names are Western order (Conan Edogawa, Shinichi Kudo, …  check `glossary.md`).
+* All dialogue: every story message in the 37 script streams (1544 of 1565 messages; the other 21 contain only control codes). Speaker names are Western order (Conan Edogawa, Shinichi Kudo, … check `glossary.md`).
 
-* Of the 1544 story messages, after an initial *machine-translation*, 1544 (100%) were manually revised (`translation-revised.txt`) with 1480 (96.5%) encountered via many playythroughs (`translation-coverage.txt`). The remaining 54 messages I couldn't encounter in the playthroughs are either unreachable, dropped, random or generally messages I could not find a way to trigger. They've been translated and revised taking into account their likely context, and they're all documented in `translation-missing-coverage.txt`.
+* Of the 1544 story messages, after an initial *machine-translation*, 1544 (100%) were manually revised (`translation-revised.txt`) with 1480 (96.5%) encountered via many playthroughs (`translation-coverage.txt`). The remaining 54 messages I couldn't encounter in the playthroughs are either unreachable, dropped, random or generally messages I could not find a way to trigger. They've been translated and revised taking into account their likely context, and they're all documented in `translation-missing-coverage.txt`.
 
 * An English font (letters, digits, punctuation) replacing the kana glyphs. Uppercase characters are kept from the original with lowercase and extra punctuation characters made to match the style.
 
@@ -93,11 +93,11 @@ This is my first ROM hacking project and I could not do it alone. At all. It was
 
 I supplied the ROM, the save states and the pixel art, tested everything in the emulator and on real playthroughs, decided on tone and wording, and corrected the AI along the way.
 
-The first draft of the script was entirely machine-written, then it was manually revised by me with multiple playthroughs in multipe emulators.
+The first draft of the script was entirely machine-written, then it was manually revised by me with multiple playthroughs in multiple emulators.
 
 ## Credits
 
-* Translation, ROM hacking, Python tools: Anthropic's Claude
+* Translation, ROM hacking, Python tools: Claude (Anthropic)
 * AI guidance, Python tools, Translation revision, playthrough, testing: [hrk](https://github.com/hrk)
 
 * Original game © Bandai / Shogakukan / Gosho Aoyama. This is a non-commercial fan project and is not affiliated with or endorsed by them.
@@ -113,7 +113,7 @@ python3 build_patch.py --speedhack           # -> conan_en_speedhack.gb / .ips
 ```
 
 The build reads the **original** ROM and `translation/s00.txt` … `s36.txt`, then writes the ROM and the IPS. It refuses messages that break the limits
-(message ≤ 128 bytes, ≤ 12 glyphs per line, ≤ 3 lines per page; the THINK titles allow 15 glyphs) and keeps the Japanese in place for those (will result as garbage when played), printing an `ERROR` line.
+(message ≤ 128 bytes, ≤ 12 glyphs per line, ≤ 3 lines per page; the THINK titles allow 15 glyphs) and keeps the Japanese in place for those (will show up as "garbage" when played), printing an `ERROR` line.
 
 Main files:
 
