@@ -1,0 +1,25 @@
+S00M026: Owner's tour; most likely dropped as there are the specific attraction lines.
+S00M040: Horror House ghost, doesn't seem to be when met again (calling out for him).
+S01M014: locked park dialogue; most likely dropped or random (but why?)
+S01M036: I could swear I met this on the very first run... then never again...
+S02M000: ACCUSE screen, possibly dropped?
+S02M003: ACCUSE screen, most likely after reprimanding Tamura, but never triggered in any scenario.
+S03M012: most likely dropped from the game, as the other THINK lack a corresponding line.
+S03M020: Horror House, most likely THINK related, couldn't trigger it.
+S03M021: (same as above)
+S04M040: most likely Tamura's reaction; unreachable as the path is blocked.
+S07M024: Horror Hour, comment on block/guillotine and entrance locations.
+S08M023-24,M28-54: failed deductions from the Horror House, I couldn't trigger them.
+S09M00-08: same as above
+S11M38-40: Shinichi's juggling game comments/score.
+S13M017: Giant maze; prop comment; random?
+S13M047: Giant Maze, seems a duplicate and isn't triggered when picking up Ran before Kogoro.
+S15M08,M011,M012,M035-M039: various Giant Maze lines.
+S16M029: random? dropped from the final game?
+S21M031: during Giant Maze escape, unable to trigger it; it doesn't appear hitting the entrance.
+S26M000: Possibly Jet Coaster initial ACCUSE text, but didn't appear.
+S28M011: most likely dropped from the final game; one of the many "Here's what happened".
+S29M003: most likely dropped from the final game; most likely was between S29M002 and S20M004
+S30M020: selecton of first poster in code cracking; most likely dropped from the final game.
+S32M029: generic "what" reaction
+S32M030: likely Genta in the Giant Maze
