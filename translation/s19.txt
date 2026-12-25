@@ -217,11 +217,11 @@ he laughed.
 # JP | たすけられたが
 A guard soon
 noticed the
-locked park.,
+locked park,
 {PAGE}
-They called
-the police,
-rescuing us,
+called the
+police and
+rescued us…
 
 --- S19.M025 ---
 # JP | じけんの ほうは
@@ -230,7 +230,7 @@ rescuing us,
 # JP | けっきょく
 # JP | めいきゅういりと
 # JP | なった・・・<00>
-but no body
+But no body
 was ever
 found, and
 {PAGE}
