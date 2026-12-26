@@ -1,4 +1,4 @@
-# Meitntei Conan: Chika Yuuenchi Satsujin Jiken — English Fan Translation Patch
+# Meitantei Conan: Chika Yuuenchi Satsujin Jiken — English Fan Translation Patch
 
 [![Downloads](https://img.shields.io/github/downloads/hrk/dconan-gb1/total?label=downloads)](../../releases)
 
