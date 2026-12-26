@@ -1,6 +1,8 @@
-# Detective Conan: Chika Yuuenchi Satsujin Jiken — English Fan Translation Patch
+# Neitntei Conan: Chika Yuuenchi Satsujin Jiken — English Fan Translation Patch
 
-This is an unofficial English fan translation of **名探偵コナン 地下遊園地殺人事件** (*Meitantei Conan: Chika Yuuenchi Satsujin Jiken*, "The Underground Amusement Park Murder Case"),
+[![Downloads](https://img.shields.io/github/downloads/hrk/dconan-gb1/total?label=downloads)](../../releases)
+
+This is an unofficial English fan translation of **名探偵コナン 地下遊園地殺人事件** (*Meitantei Conan: Chika Yuuenchi Satsujin Jiken*, "Detective Conan: The Underground Amusement Park Murder Case"),
 the very first Detective Conan video game, released on December 27th, 1996 for the Game Boy, with Super Game Boy support, by Bandai / Shogakukan.
 
 I've been a longtime fan of the franchise, having started reading the manga in August 1998! This is a present to all worldwide fans!
