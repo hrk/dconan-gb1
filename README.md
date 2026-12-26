@@ -44,6 +44,8 @@ The IPS files must be patched against an official dump. In order to ascertain yo
 The patched ROM is 512 KB (the game's text is moved into new banks to allow for more space). The patch makes the file bigger, which every common IPS patcher handles (Lunar IPS, Floating IPS, `flips`, and so on).
 The header checksums are fixed by the patch.
 
+[Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) is a valid online IPS patcher you can use without the need to install anything on your computer or smartphone.
+
 ### Applying
 
 1. Check your ROM against the table above.
@@ -55,7 +57,7 @@ The translation was developed and playtested in a custom-wrapped **PyBoy** emula
 
 Other accurate Game Boy emulators should work but are untested.
 
-Some test runs were made on **Jagoomba Color v0.5** (built into SuperFW firmware 0.24) on a GBA SP. Jagoomba Color has an issue with black screens, making the blackout scene and all the (bad) endings cover the dialogue. The game can still be played pressing A to move forward the story, but it's recommended you avoid this emulator.
+Some test runs were made on **Jagoomba Color v0.5** (relevant as built into SuperFW firmware 0.24) on a Game Boy Advance SP. The whole Goomba family of emulators (original, Goomba Color, Jagoomba, miGoomba) has an issue with black screens, making the blackout scene and all the (bad) endings cover the dialogue. The game can still be played pressing A to move forward the story, but it's recommended you avoid this emulator.
 
 ## What is translated
 
