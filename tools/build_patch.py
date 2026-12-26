@@ -13,7 +13,7 @@ def eng_enc(ch):
     return CODES[ch]
 
 def ips_make(orig, new):
-    out = bytearray(b'PATCH'); n = len(new); i = 0
+    out = bytearray(b'PATCH'); n = len(new); i = 0; last_end = 0
     o = bytes(orig) + bytes(max(0, n - len(orig)))
     while i < n:
         if o[i] == new[i]: i += 1; continue
@@ -32,6 +32,11 @@ def ips_make(orig, new):
             ch = data[p:p + 0xFFFF]
             out += (start + p).to_bytes(3, 'big') + len(ch).to_bytes(2, 'big') + ch
         i = j
+        last_end = start + len(data)
+    # an IPS patcher only grows the file up to the last record; the new ROM ends in unused (zero) banks, so without this
+    # the result would be ~322 KB instead of 512 KB (header says 512 KB, some emulators / flash carts complain)
+    if len(new) > len(orig) and last_end < n:
+        out += (n - 1).to_bytes(3, 'big') + (1).to_bytes(2, 'big') + new[n - 1:n]
     out += b'EOF'
     return bytes(out)
 
